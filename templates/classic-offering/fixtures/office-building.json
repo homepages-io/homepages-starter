@@ -1,0 +1,333 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "photo": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a long single-storey office building of red brick and pale cut stone under a grey shingled hip roof, taken outdoors in daylight under a blue sky with drifting white clouds. Two stone-faced gables with arched entry porches break the brick front; each porch shelters a black glazed door with a transom, and white dormers sit in the roof above. Windows along the front have white frames and dark red board shutters. A lawn, young shrubs and concrete walks lead to the doors from the sidewalk; a blue accessible-parking sign stands on a post at the right walk, and the leafy branches of a tree fill the upper left corner. A suite number on the left door, a number plaque on the right gable and a broker's sign on the lawn are blurred. A wide landscape shot from the sidewalk, the roofline filling the frame's middle and the sky its upper half.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "cover": {
+          "name": "Bristol Office Park",
+          "offer": "Six-suite office building for sale",
+          "headline": "10,588 square feet, every suite vacant and ready to lease"
+        },
+        "figures": [
+          {
+            "name": "Suites",
+            "figure": "6"
+          },
+          {
+            "name": "Square feet",
+            "figure": "10,588"
+          },
+          {
+            "name": "Asset class",
+            "figure": "Office"
+          },
+          {
+            "name": "Occupancy",
+            "figure": "Vacant"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "overview-1",
+      "slots": {
+        "heading": {
+          "title": "A brick office building in Bristol Office Park",
+          "intro": "Six vacant suites with their own entries, sold together for an owner-user or an investor to lease up."
+        },
+        "highlights": [
+          {
+            "lead": "Six suites",
+            "detail": "Each suite has its own entry, windowed offices and a restroom.",
+            "icon": "briefcase"
+          },
+          {
+            "lead": "Ready to occupy",
+            "detail": "Every suite is vacant, finished and available now.",
+            "icon": "key"
+          },
+          {
+            "lead": "Parking at the door",
+            "detail": "Surface parking runs along the front of the building.",
+            "icon": "car"
+          }
+        ],
+        "facts": [
+          {
+            "name": "Asking price",
+            "fact": "Upon request"
+          },
+          {
+            "name": "Building",
+            "fact": "1 story"
+          },
+          {
+            "name": "Suites",
+            "fact": "6"
+          },
+          {
+            "name": "Office area",
+            "fact": "10,588 SF"
+          },
+          {
+            "name": "Space use",
+            "fact": "Office"
+          },
+          {
+            "name": "Occupancy",
+            "fact": "Vacant"
+          },
+          {
+            "name": "Parking",
+            "fact": "Surface, at the door"
+          },
+          {
+            "name": "Setting",
+            "fact": "Landscaped office park"
+          }
+        ],
+        "photo_left": {
+          "url": "media/entrance.jpg",
+          "name": "entrance.jpg",
+          "alt": null,
+          "account": "A photograph of one entry to a single-storey red-brick office building, taken outdoors in daylight under a cloudy blue sky. A pale stone arch frames a recessed porch with a black glazed door and a transom; to its right a brick gable holds a tall white-framed window between dark red board shutters, with a small attic vent above. Clipped shrubs and young trees line the beds either side of a concrete walk across the lawn. In the foreground a green-and-white sign on a metal post reads \"RESERVED PARKING\" above the blue accessible-parking symbol. The suite numbers on this door and the next one along, a number plaque on the gable and a broker's sign on the lawn are blurred. A straight-on landscape shot from the lawn, the entry centred.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_top": {
+          "url": "media/s110-reception.jpg",
+          "name": "s110-reception.jpg",
+          "alt": null,
+          "account": "A photograph of a small reception room by the front entry, taken indoors in daylight and electric light. A dark stained wood door with a glazed upper half sits between two windows with dark wood blinds, under a long transom of divided panes; through them a brick porch, an iron railing and a parking lot show outside. A red fire extinguisher hangs on the left wall. Beside the door an interior window with a wide dark wood frame looks into an office, whose doorway is open at the right. Beige walls, dark wood crown moulding and trim, and a medium-brown wood plank floor. A wide-angle shot from inside facing the entry.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_bottom": {
+          "url": "media/s140-conference.jpg",
+          "name": "s140-conference.jpg",
+          "alt": null,
+          "account": "A photograph of a large empty room suited to conferences, taken indoors in daylight. A wide arched-top window with blinds lights the left wall and throws stripes of sun on the beige carpet; a smaller window is set in a short wall section beyond. Off-white walls with a jog, dark wood crown moulding and baseboards, and surface fluorescent fixtures in a textured ceiling. A wide-angle shot across the room.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "availability-1",
+      "slots": {
+        "photo_1": {
+          "url": "media/s130-office-1.jpg",
+          "name": "s130-office-1.jpg",
+          "alt": null,
+          "account": "A photograph of an empty office, taken indoors in daylight. A single window with dark wood blinds in the far wall casts a patch of light on the brown carpet. Beige walls, dark wood crown moulding and baseboards, and a textured ceiling with surface fluorescent fixtures. A wide-angle shot into a corner.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_2": {
+          "url": "media/s150-breakroom.jpg",
+          "name": "s150-breakroom.jpg",
+          "alt": null,
+          "account": "A photograph of a breakroom, taken indoors in electric light. Raised-panel dark stained wood upper and lower cabinets along the left wall hold a brown laminate counter with a stainless double sink and a black dishwasher; a recessed water outlet box is set low on the wall. The floor is brown ceramic tile. Off-white walls, dark wood crown moulding and a surface fluorescent fixture. A wide-angle shot from a corner.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_3": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a long single-storey office building of red brick and pale cut stone under a grey shingled hip roof, taken outdoors in daylight under a blue sky with drifting white clouds. Two stone-faced gables with arched entry porches break the brick front; each porch shelters a black glazed door with a transom, and white dormers sit in the roof above. Windows along the front have white frames and dark red board shutters. A lawn, young shrubs and concrete walks lead to the doors from the sidewalk; a blue accessible-parking sign stands on a post at the right walk, and the leafy branches of a tree fill the upper left corner. A suite number on the left door, a number plaque on the right gable and a broker's sign on the lawn are blurred. A wide landscape shot from the sidewalk, the roofline filling the frame's middle and the sky its upper half.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "suite-1-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "Four windowed offices, a reception, a file room, a kitchen and a restroom, in grey walls and white cabinets.",
+        "short": "Four offices, reception, file room, kitchen",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-2-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "Five private offices off a small wood-floored reception, with dark-stained trim, a kitchen and a restroom.",
+        "short": "Five offices, wood-floored reception",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-3-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "The same five-office plan as Suite 110: a wood-floored reception, dark-stained trim, a kitchen and a restroom.",
+        "short": "Five offices, wood-floored reception",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-4-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "The largest suite: five offices, a reception, a file room, a kitchen area and two restrooms.",
+        "short": "Five offices, file room, two restrooms",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-5-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "A long lobby behind a reception window, a front office, a conference room, two offices and a restroom.",
+        "short": "Lobby, conference room, two offices",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-6-1",
+      "slots": {
+        "available": "Now",
+        "term": "",
+        "about": "Six private offices, a breakroom, storage and a restroom, in the building's newest finish.",
+        "short": "Six offices, breakroom and storage",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "location-1",
+      "slots": {
+        "leads": [
+          {
+            "lead": "Access",
+            "detail": "West 33rd Street runs to the Broadway Extension and I-35, both minutes away by car.",
+            "icon": "car"
+          },
+          {
+            "lead": "Lunch nearby",
+            "detail": "Restaurants and cafés line Broadway and Danforth Road a short drive away.",
+            "icon": "utensils"
+          },
+          {
+            "lead": "Offices nearby",
+            "detail": "Bristol Office Park's other buildings house medical, legal and professional offices.",
+            "icon": "building"
+          },
+          {
+            "lead": "Workforce",
+            "detail": "Edmond and the University of Central Oklahoma bring an educated workforce.",
+            "icon": "users"
+          }
+        ],
+        "destinations": [
+          {
+            "id": "poi-1",
+            "place_id": "sample:downtown-oklahoma-city",
+            "name": "downtown Oklahoma City",
+            "address": null,
+            "lat": 35.46756,
+            "lng": -97.516428,
+            "distance_m": 17425,
+            "type_label": "Downtown"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "sample:memorial-road-corridor",
+            "name": "the Memorial Road corridor",
+            "address": null,
+            "lat": 35.61084,
+            "lng": -97.53947,
+            "distance_m": 3141,
+            "type_label": "Business district"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "sample:okc",
+            "name": "Will Rogers World Airport",
+            "address": null,
+            "lat": 35.393089,
+            "lng": -97.600733,
+            "distance_m": 27006,
+            "type_label": "Airport"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "back-1",
+      "slots": {
+        "photo": {
+          "url": "media/entrance.jpg",
+          "name": "entrance.jpg",
+          "alt": null,
+          "account": "A photograph of one entry to a single-storey red-brick office building, taken outdoors in daylight under a cloudy blue sky. A pale stone arch frames a recessed porch with a black glazed door and a transom; to its right a brick gable holds a tall white-framed window between dark red board shutters, with a small attic vent above. Clipped shrubs and young trees line the beds either side of a concrete walk across the lawn. In the foreground a green-and-white sign on a metal post reads \"RESERVED PARKING\" above the blue accessible-parking symbol. The suite numbers on this door and the next one along, a number plaque on the gable and a broker's sign on the lawn are blurred. A straight-on landscape shot from the lawn, the entry centred.",
+          "width": 1440,
+          "height": 1080,
+          "original": {
+            "width": 1440,
+            "height": 1080
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

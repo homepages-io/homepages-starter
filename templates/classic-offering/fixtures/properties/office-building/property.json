@@ -1,0 +1,1672 @@
+{
+  "listing_intent": "for_sale",
+  "description": "A single-storey red-brick and stone office building at 1925 West 33rd Street in Bristol Office Park, Edmond, offered for sale as a whole with all six of its suites vacant: 10,588 square feet for an owner-user or an investor to lease up. Each suite has its own entry, private offices with windows and a restroom, and all but Suite 140 a kitchen or breakroom; finishes run from grey walls and white cabinets in Suite 100 to dark-stained trim, wood-floored receptions and granite-pattern counters in the rest. Suite 100 has four offices; Suites 110 and 120 five offices each with a small reception; Suite 130 five offices, a file room and two restrooms; Suite 140 a long lobby with a reception window, a conference room and two offices; and Suite 150 six offices, a breakroom and storage. The building sits in a landscaped office park off West 33rd Street with surface parking at the door.",
+  "address": {
+    "street": "1925 West 33rd Street",
+    "city": "Edmond",
+    "state": "OK",
+    "postal": "73013",
+    "latitude": 35.624149,
+    "longitude": -97.508823
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the front of a long single-storey office building of red brick and pale cut stone under a grey shingled hip roof, taken outdoors in daylight under a blue sky with drifting white clouds. Two stone-faced gables with arched entry porches break the brick front; each porch shelters a black glazed door with a transom, and white dormers sit in the roof above. Windows along the front have white frames and dark red board shutters. A lawn, young shrubs and concrete walks lead to the doors from the sidewalk; a blue accessible-parking sign stands on a post at the right walk, and the leafy branches of a tree fill the upper left corner. A suite number on the left door, a number plaque on the right gable and a broker's sign on the lawn are blurred. A wide landscape shot from the sidewalk, the roofline filling the frame's middle and the sky its upper half.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "entrance",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/entrance.jpg",
+        "name": "entrance.jpg",
+        "alt": null,
+        "account": "A photograph of one entry to a single-storey red-brick office building, taken outdoors in daylight under a cloudy blue sky. A pale stone arch frames a recessed porch with a black glazed door and a transom; to its right a brick gable holds a tall white-framed window between dark red board shutters, with a small attic vent above. Clipped shrubs and young trees line the beds either side of a concrete walk across the lawn. In the foreground a green-and-white sign on a metal post reads \"RESERVED PARKING\" above the blue accessible-parking symbol. The suite numbers on this door and the next one along, a number plaque on the gable and a broker's sign on the lawn are blurred. A straight-on landscape shot from the lawn, the entry centred.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-office-1.jpg",
+        "name": "s100-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. The walls are painted a warm grey with white crown moulding and white baseboards; a white suspended ceiling holds long recessed fluorescent fixtures. A single white-framed double-hung window in the far wall looks out on daylight and parked cars. The floor is a brown patterned commercial carpet with a pale seam strip running across it. A wide-angle shot from a corner, looking toward the window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-office-2.jpg",
+        "name": "s100-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric and daylight. The walls are a warm grey with white trim; a white suspended tile ceiling holds square fluorescent troffers and air grilles. A white-framed double-hung window with divided panes is set in the far wall, and electrical outlets sit at baseboard height. The floor is brown patterned carpet. A wide-angle shot from a corner toward the window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-office-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-office-3.jpg",
+        "name": "s100-office-3.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. Warm grey walls meet white baseboards and a white suspended tile ceiling with square fluorescent troffers and a supply grille. A white-framed divided-pane window in the far wall shows trees and daylight outside. The floor is brown patterned carpet. A wide-angle shot from a corner, the window right of centre.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-office-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-office-4.jpg",
+        "name": "s100-office-4.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. The room has warm grey walls, white baseboards and a white suspended tile ceiling with square fluorescent troffers and air grilles. A glass door in a white frame with a long metal pull stands open at the right. Loose carpet offcuts and two small patches lie on the brown patterned carpet. A wide-angle shot from a corner across the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-reception",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-reception.jpg",
+        "name": "s100-reception.jpg",
+        "alt": null,
+        "account": "A photograph of an unfinished room without windows, taken indoors in electric light. Warm grey walls rise to white crown moulding and a smooth grey ceiling with two long fluorescent strip fixtures. White baseboards are fitted, but the floor is bare concrete, marked and patched, awaiting its finish. A straight-on wide-angle shot into the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-file-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-file-room.jpg",
+        "name": "s100-file-room.jpg",
+        "alt": null,
+        "account": "A photograph of a narrow file room, taken indoors in electric light. A long run of white base cabinets with a grey laminate counter lines the left wall; the right wall is bare warm grey. The floor is large cream ceramic tile. A white suspended tile ceiling holds a fluorescent troffer and air grilles. At the far end an open doorway leads into a corridor with patterned carpet. A wide-angle shot down the length of the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-kitchen.jpg",
+        "name": "s100-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a small kitchenette, taken indoors in electric light. White shaker-style upper and lower cabinets with a grey laminate L-shaped counter hold a stainless steel double sink and a dishwasher; a stainless French-door refrigerator with an ice dispenser stands at the end of the run, a small green poster held on its side by two red magnets, its print too small to read. Warm grey walls, a white crown moulding and a cream tile floor. A wide-angle shot from the corner of the counter.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s100-restroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s100-restroom.jpg",
+        "name": "s100-restroom.jpg",
+        "alt": null,
+        "account": "A photograph of an accessible restroom, taken indoors in electric light. A wall-hung white sink on a light counter sits below a wide mirror and a three-globe light bar; a white toilet with a seat-cover dispenser stands beside stainless grab bars, with a white wall cabinet above it. Cream tile wainscoting runs behind the fixtures and the floor is cream tile; a black metal bar frame stands in front of the sink. Warm grey walls and white crown moulding. A wide-angle shot from the door.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-reception",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-reception.jpg",
+        "name": "s110-reception.jpg",
+        "alt": null,
+        "account": "A photograph of a small reception room by the front entry, taken indoors in daylight and electric light. A dark stained wood door with a glazed upper half sits between two windows with dark wood blinds, under a long transom of divided panes; through them a brick porch, an iron railing and a parking lot show outside. A red fire extinguisher hangs on the left wall. Beside the door an interior window with a wide dark wood frame looks into an office, whose doorway is open at the right. Beige walls, dark wood crown moulding and trim, and a medium-brown wood plank floor. A wide-angle shot from inside facing the entry.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-office-1.jpg",
+        "name": "s110-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office without a window in view, taken indoors in electric light. Beige walls, dark stained wood crown moulding and baseboards, and a textured ceiling with two surface-mounted fluorescent fixtures and an air grille. The floor is brown commercial carpet. A wide-angle shot into a corner of the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-office-2.jpg",
+        "name": "s110-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty corner office, taken indoors in daylight. One wall holds a wide arched-top window with white blinds, the other a smaller window, both in dark stained wood frames. Beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures, and brown carpet with loose lengths of trim lying across it. A wide-angle shot from the corner opposite the windows.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-office-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-office-3.jpg",
+        "name": "s110-office-3.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark wood blinds is set in the far wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and brown carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-office-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-office-4.jpg",
+        "name": "s110-office-4.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office with a wall jog, taken indoors in daylight. A wide arched-top window with open white blinds shows a parking lot and trees; beige walls with a short projecting wall section at the left, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and brown carpet. A wide-angle shot toward the window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-office-5",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-office-5.jpg",
+        "name": "s110-office-5.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark wood blinds is set in the right wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures, and brown carpet. A wide-angle shot into the room from its corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-kitchen.jpg",
+        "name": "s110-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchenette and the file room beyond it, taken indoors in electric light. Raised-panel dark stained wood upper and lower cabinets carry a brown granite-pattern laminate counter with a stainless sink and a single-lever faucet. Through a dark wood cased doorway at the right a carpeted file room holds wall shelves and a wood-backed panel with wiring. Beige walls and brown carpet. A wide-angle shot from the end of the counter.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s110-restroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s110-restroom.jpg",
+        "name": "s110-restroom.jpg",
+        "alt": null,
+        "account": "A photograph of an accessible restroom, taken indoors in electric light. A wall-hung dark wood vanity with a brown laminate top and a white sink sits under a frameless mirror, beside a stainless grab bar and the edge of a white toilet; a dark wood wall cabinet hangs at the upper right. The floor is beige tile. An open dark-trimmed doorway at the left shows a carpeted corridor beyond. Beige walls and dark wood crown moulding. A wide-angle shot from inside the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-reception",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-reception.jpg",
+        "name": "s120-reception.jpg",
+        "alt": null,
+        "account": "A photograph of a small reception room at the front entry, taken indoors in daylight. A cream-painted glazed door with a closer sits between two windows with dark blinds, under a long divided transom; outside, an iron railing, a brick porch column, trees and a parking lot. A green thermostat-style panel and a light switch are on the left wall and a red fire extinguisher hangs right of the door. Beige walls, dark wood trim and crown moulding, and a medium-brown wood plank floor. A wide-angle shot from inside facing the entry.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-office-1.jpg",
+        "name": "s120-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office without a window in view, taken indoors in electric light. Beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and air grilles, and brown carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-office-2.jpg",
+        "name": "s120-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with raised white blinds shows a parked white vehicle outside. Beige walls, dark wood crown moulding and baseboards, a textured ceiling with a surface fluorescent fixture and grilles, and brown carpet. A wide-angle shot toward the window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-office-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-office-3.jpg",
+        "name": "s120-office-3.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with partly open white blinds in the far wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with a surface fluorescent fixture and grilles, and brown carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-office-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-office-4.jpg",
+        "name": "s120-office-4.jpg",
+        "alt": null,
+        "account": "A photograph of an empty corner office, taken indoors in daylight. A tall single window with white blinds and a wide arched-top window with blinds look out on a parking lot; beige walls, dark wood crown moulding and baseboards, a textured ceiling with a surface fluorescent fixture and grilles, and brown carpet. A wide-angle shot from the corner opposite the windows.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-office-5",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-office-5.jpg",
+        "name": "s120-office-5.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office with a wall jog, taken indoors in daylight. A wide arched-top window with raised blinds shows a parking lot, a parked car and trees; a short wall section projects at the right. Beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and grilles, and brown carpet. A wide-angle shot toward the window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:24.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-kitchen.jpg",
+        "name": "s120-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchenette beside the doorway to a file room, taken indoors in electric light. Raised-panel dark stained wood upper and lower cabinets carry a brown granite-pattern laminate counter with a stainless sink and faucet; one lower cabinet is open below the counter. Through a dark wood cased doorway at the left, a carpeted file room holds wall shelves, an electrical panel and a stepladder. Beige walls and brown carpet. A wide-angle shot from the corner of the counter.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s120-restroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:25.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s120-restroom.jpg",
+        "name": "s120-restroom.jpg",
+        "alt": null,
+        "account": "A photograph of an accessible restroom, taken indoors in electric light. A wall-hung dark wood vanity with a brown laminate top and a white sink sits under a frameless mirror; a stainless grab bar runs above a white toilet at the left, and a dark wood wall cabinet hangs above it. The floor is beige tile. An open doorway at the right shows a carpeted corridor and a lit room beyond. Beige walls and dark wood crown moulding. A wide-angle shot from inside the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-reception",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:26.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-reception.jpg",
+        "name": "s130-reception.jpg",
+        "alt": null,
+        "account": "A photograph of a reception room at the front entry, taken indoors in daylight and electric light. A dark stained wood door with a glazed upper half and a closer sits under a small divided transom, beside a window with dark wood blinds; above the door a red lit sign reads \"EXIT\". Beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures, and a medium-brown wood plank floor. A wide-angle shot from inside across the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:27.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-office-1.jpg",
+        "name": "s130-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with dark wood blinds in the far wall casts a patch of light on the brown carpet. Beige walls, dark wood crown moulding and baseboards, and a textured ceiling with surface fluorescent fixtures. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:28.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-office-2.jpg",
+        "name": "s130-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark wood blinds in the left wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and a grille, and brown carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-office-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:29.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-office-3.jpg",
+        "name": "s130-office-3.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with closed dark wood blinds in the far wall lets a small patch of light onto the brown carpet. Beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-office-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:30.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-office-4.jpg",
+        "name": "s130-office-4.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. An arched-top window with closed dark wood blinds in the right wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and a grille, and brown carpet. A wide-angle shot across the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-office-5",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:31.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-office-5.jpg",
+        "name": "s130-office-5.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark wood blinds in the right wall; beige walls, dark wood crown moulding and baseboards, a textured ceiling with surface fluorescent fixtures and a grille, and brown carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:32.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-kitchen.jpg",
+        "name": "s130-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen area with two restroom doors beyond it, taken indoors in electric light. In the foreground a brown granite-pattern laminate counter holds a stainless sink under a dark stained wood upper cabinet. Beyond, two dark wood six-panel doors stand open side by side on tiled restrooms, each door bearing a small restroom sign with a pictogram. Beige walls, dark wood trim and brown carpet. A wide-angle shot from the end of the counter.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-file-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:33.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-file-room.jpg",
+        "name": "s130-file-room.jpg",
+        "alt": null,
+        "account": "A photograph of a narrow file room, taken indoors in electric light. Long dark stained wood shelves on brackets run along both side walls at counter and upper height. Beige walls, dark wood crown moulding and baseboards, a single surface fluorescent fixture and brown carpet. A symmetrical wide-angle shot down the length of the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s130-service-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:34.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s130-service-closet.jpg",
+        "name": "s130-service-closet.jpg",
+        "alt": null,
+        "account": "A photograph of a service closet, taken indoors in electric light. A wall-mounted utility faucet with a hose bracket hangs over a white floor sink at the left; deeper in, two dark wood shelves and a wood-backed panel with an electrical box line the walls. Beige walls and a beige tile floor. A wide-angle shot into the closet from its door.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-lobby",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:35.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-lobby.jpg",
+        "name": "s140-lobby.jpg",
+        "alt": null,
+        "account": "A photograph of a long entry lobby, taken indoors in daylight and electric light. Rich red-brown wood plank flooring runs past a tall window with blinds and a dark wood glazed entry door at the left; on the right wall a wide interior window with a dark wood frame and a granite-pattern counter looks into an office. A doorway at the far end opens on a carpeted room. Off-white walls, dark wood crown moulding and trim, a flush-mount ceiling light and recessed lights. A wide-angle shot down the lobby.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-lobby-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:36.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-lobby-2.jpg",
+        "name": "s140-lobby-2.jpg",
+        "alt": null,
+        "account": "A photograph of the same lobby from its other end, taken indoors in daylight and electric light. The interior window with its granite-pattern counter is on the left; on the right a dark wood glazed entry door with a transom stands between tall windows with blinds, a red fire extinguisher on the wall beside it and a lit red exit sign above, too angled to read. A corridor continues to doorways at the far end. Off-white walls, dark wood crown moulding and trim, and red-brown wood plank flooring. A wide-angle shot down the length of the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-reception-window",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:37.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-reception-window.jpg",
+        "name": "s140-reception-window.jpg",
+        "alt": null,
+        "account": "A photograph of a reception window, taken indoors in electric light. A wide opening framed in dark stained wood is cut through an off-white wall, with a granite-pattern counter along its sill; through it an empty office with fluorescent ceiling fixtures and off-white walls. A straight-on shot of the opening.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-front-office",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:38.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-front-office.jpg",
+        "name": "s140-front-office.jpg",
+        "alt": null,
+        "account": "A photograph of a large front office, taken indoors in electric light. A long run of built-in dark wood desks with drawers and a granite-pattern top lines the left wall below the wide reception window into the lobby. Off-white walls, dark wood crown moulding and baseboards, surface fluorescent fixtures in a textured ceiling and beige carpet; a doorway at the far end opens to a corridor. A wide-angle shot down the length of the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-front-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:39.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-front-office-2.jpg",
+        "name": "s140-front-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of the same front office from across the room, taken indoors in electric light. The built-in run of dark wood desks with drawers and a granite-pattern top stands below the reception window, through which the lobby and a red fire extinguisher show. Two doorways open at the left. Off-white walls, dark wood crown moulding and baseboards, surface fluorescent fixtures and beige carpet. A wide-angle shot toward the reception window.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-conference",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:40.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-conference.jpg",
+        "name": "s140-conference.jpg",
+        "alt": null,
+        "account": "A photograph of a large empty room suited to conferences, taken indoors in daylight. A wide arched-top window with blinds lights the left wall and throws stripes of sun on the beige carpet; a smaller window is set in a short wall section beyond. Off-white walls with a jog, dark wood crown moulding and baseboards, and surface fluorescent fixtures in a textured ceiling. A wide-angle shot across the room.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:41.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-office-1.jpg",
+        "name": "s140-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. An arched-top window with closed dark blinds is centred in the far wall; sunlight falls across the beige carpet in the foreground. Off-white walls, dark wood crown moulding and baseboards, and surface fluorescent fixtures. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:42.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-office-2.jpg",
+        "name": "s140-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with dark blinds in the right wall; off-white walls, dark wood crown moulding and baseboards, a surface fluorescent fixture with a grille, and beige carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s140-restroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:43.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s140-restroom.jpg",
+        "name": "s140-restroom.jpg",
+        "alt": null,
+        "account": "A photograph of an accessible restroom, taken indoors in electric light. A dark wood vanity with a brown laminate top and a white sink sits under a frameless mirror, beside stainless grab bars and a white toilet with its seat raised; a dark wood wall cabinet hangs above. The floor is brown tile. The edge of a dark wood door stands open at the left. Off-white walls and dark wood crown moulding. A wide-angle shot from the doorway.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-hall",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:44.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-hall.jpg",
+        "name": "s150-hall.jpg",
+        "alt": null,
+        "account": "A photograph of a long corridor, taken indoors in electric light. Off-white walls with dark stained wood door casings run either side; several doors stand open into rooms. Beige carpet runs the length of the hall under a row of surface fluorescent fixtures in a textured ceiling with dark wood crown moulding. A narrow wide-angle shot straight down the corridor.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-1",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:45.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-1.jpg",
+        "name": "s150-office-1.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with dark blinds in the far wall throws a striped patch of sun on the beige carpet. Off-white walls, dark wood crown moulding and baseboards, and surface fluorescent fixtures. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:46.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-2.jpg",
+        "name": "s150-office-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty corner office with two windows, taken indoors in electric light. A window with closed dark blinds is set in each of the two walls in view. Off-white walls, dark wood crown moulding and baseboards, surface fluorescent fixtures and grilles, and beige carpet. A wide-angle shot from the opposite corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:47.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-3.jpg",
+        "name": "s150-office-3.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with raised blinds in the right wall shows a brick building outside. Off-white walls, dark wood crown moulding and baseboards, surface fluorescent fixtures and beige carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:48.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-4.jpg",
+        "name": "s150-office-4.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark blinds in the left wall; off-white walls, dark wood crown moulding and baseboards, a surface fluorescent fixture and grille, and beige carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-5",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:49.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-5.jpg",
+        "name": "s150-office-5.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in daylight. A single window with dark blinds in the right wall casts striped sun on the beige carpet. Off-white walls, dark wood crown moulding and baseboards, and surface fluorescent fixtures. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-office-6",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:50.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-office-6.jpg",
+        "name": "s150-office-6.jpg",
+        "alt": null,
+        "account": "A photograph of an empty office, taken indoors in electric light. A single window with closed dark blinds in the right wall; off-white walls, dark wood crown moulding and baseboards, a surface fluorescent fixture and grille, and beige carpet. A wide-angle shot into a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-breakroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:51.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-breakroom.jpg",
+        "name": "s150-breakroom.jpg",
+        "alt": null,
+        "account": "A photograph of a breakroom, taken indoors in electric light. Raised-panel dark stained wood upper and lower cabinets along the left wall hold a brown laminate counter with a stainless double sink and a black dishwasher; a recessed water outlet box is set low on the wall. The floor is brown ceramic tile. Off-white walls, dark wood crown moulding and a surface fluorescent fixture. A wide-angle shot from a corner.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-restroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:52.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-restroom.jpg",
+        "name": "s150-restroom.jpg",
+        "alt": null,
+        "account": "A photograph of an accessible restroom, taken indoors in electric light. A white toilet with its seat raised stands beside a stainless grab bar, a dark wood wall cabinet above it; a dark wood vanity with a brown laminate top and a white sink sits under a frameless mirror. The floor is brown tile, and a dark wood six-panel door stands open at the right. Off-white walls and dark wood crown moulding. A wide-angle shot from the doorway.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "s150-storage",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:53.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/s150-storage.jpg",
+        "name": "s150-storage.jpg",
+        "alt": null,
+        "account": "A photograph of an empty storage closet, taken indoors in electric light. White painted shelving runs along the left wall at two heights; a few flat packages lie on the beige carpet below. Off-white walls and a single surface fluorescent fixture. A wide-angle shot into the closet from its door.",
+        "width": 1440,
+        "height": 1080,
+        "original": {
+          "width": 1440,
+          "height": 1080
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-100",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:54.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-100.png",
+        "name": "plan-suite-100.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-110",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:55.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-110.png",
+        "name": "plan-suite-110.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-120",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:56.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-120.png",
+        "name": "plan-suite-120.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-130",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:57.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-130.png",
+        "name": "plan-suite-130.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-140",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:58.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-140.png",
+        "name": "plan-suite-140.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-suite-150",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:59.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-suite-150.png",
+        "name": "plan-suite-150.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "entrance"
+    },
+    {
+      "media": "s100-office-1"
+    },
+    {
+      "media": "s100-office-2"
+    },
+    {
+      "media": "s100-office-3"
+    },
+    {
+      "media": "s100-office-4"
+    },
+    {
+      "media": "s100-reception"
+    },
+    {
+      "media": "s100-file-room"
+    },
+    {
+      "media": "s100-kitchen"
+    },
+    {
+      "media": "s100-restroom"
+    },
+    {
+      "media": "s110-reception"
+    },
+    {
+      "media": "s110-office-1"
+    },
+    {
+      "media": "s110-office-2"
+    },
+    {
+      "media": "s110-office-3"
+    },
+    {
+      "media": "s110-office-4"
+    },
+    {
+      "media": "s110-office-5"
+    },
+    {
+      "media": "s110-kitchen"
+    },
+    {
+      "media": "s110-restroom"
+    },
+    {
+      "media": "s120-reception"
+    },
+    {
+      "media": "s120-office-1"
+    },
+    {
+      "media": "s120-office-2"
+    },
+    {
+      "media": "s120-office-3"
+    },
+    {
+      "media": "s120-office-4"
+    },
+    {
+      "media": "s120-office-5"
+    },
+    {
+      "media": "s120-kitchen"
+    },
+    {
+      "media": "s120-restroom"
+    },
+    {
+      "media": "s130-reception"
+    },
+    {
+      "media": "s130-office-1"
+    },
+    {
+      "media": "s130-office-2"
+    },
+    {
+      "media": "s130-office-3"
+    },
+    {
+      "media": "s130-office-4"
+    },
+    {
+      "media": "s130-office-5"
+    },
+    {
+      "media": "s130-kitchen"
+    },
+    {
+      "media": "s130-file-room"
+    },
+    {
+      "media": "s130-service-closet"
+    },
+    {
+      "media": "s140-lobby"
+    },
+    {
+      "media": "s140-lobby-2"
+    },
+    {
+      "media": "s140-reception-window"
+    },
+    {
+      "media": "s140-front-office"
+    },
+    {
+      "media": "s140-front-office-2"
+    },
+    {
+      "media": "s140-conference"
+    },
+    {
+      "media": "s140-office-1"
+    },
+    {
+      "media": "s140-office-2"
+    },
+    {
+      "media": "s140-restroom"
+    },
+    {
+      "media": "s150-hall"
+    },
+    {
+      "media": "s150-office-1"
+    },
+    {
+      "media": "s150-office-2"
+    },
+    {
+      "media": "s150-office-3"
+    },
+    {
+      "media": "s150-office-4"
+    },
+    {
+      "media": "s150-office-5"
+    },
+    {
+      "media": "s150-office-6"
+    },
+    {
+      "media": "s150-breakroom"
+    },
+    {
+      "media": "s150-restroom"
+    },
+    {
+      "media": "s150-storage"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-suite-100"
+    },
+    {
+      "media": "plan-suite-110"
+    },
+    {
+      "media": "plan-suite-120"
+    },
+    {
+      "media": "plan-suite-130"
+    },
+    {
+      "media": "plan-suite-140"
+    },
+    {
+      "media": "plan-suite-150"
+    }
+  ],
+  "commercial_spaces": [
+    {
+      "id": "suite_100",
+      "label": "Suite 100",
+      "use": "Office",
+      "sqft": 1620,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-100",
+          "image": {
+            "media": "plan-suite-100"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s100-office-1"
+        },
+        {
+          "media": "s100-office-2"
+        },
+        {
+          "media": "s100-office-3"
+        },
+        {
+          "media": "s100-office-4"
+        },
+        {
+          "media": "s100-reception"
+        },
+        {
+          "media": "s100-file-room"
+        },
+        {
+          "media": "s100-kitchen"
+        },
+        {
+          "media": "s100-restroom"
+        }
+      ]
+    },
+    {
+      "id": "suite_110",
+      "label": "Suite 110",
+      "use": "Office",
+      "sqft": 1728,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-110",
+          "image": {
+            "media": "plan-suite-110"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s110-reception"
+        },
+        {
+          "media": "s110-office-1"
+        },
+        {
+          "media": "s110-office-2"
+        },
+        {
+          "media": "s110-office-3"
+        },
+        {
+          "media": "s110-office-4"
+        },
+        {
+          "media": "s110-office-5"
+        },
+        {
+          "media": "s110-kitchen"
+        },
+        {
+          "media": "s110-restroom"
+        }
+      ]
+    },
+    {
+      "id": "suite_120",
+      "label": "Suite 120",
+      "use": "Office",
+      "sqft": 1800,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-120",
+          "image": {
+            "media": "plan-suite-120"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s120-reception"
+        },
+        {
+          "media": "s120-office-1"
+        },
+        {
+          "media": "s120-office-2"
+        },
+        {
+          "media": "s120-office-3"
+        },
+        {
+          "media": "s120-office-4"
+        },
+        {
+          "media": "s120-office-5"
+        },
+        {
+          "media": "s120-kitchen"
+        },
+        {
+          "media": "s120-restroom"
+        }
+      ]
+    },
+    {
+      "id": "suite_130",
+      "label": "Suite 130",
+      "use": "Office",
+      "sqft": 2240,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-130",
+          "image": {
+            "media": "plan-suite-130"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s130-reception"
+        },
+        {
+          "media": "s130-office-1"
+        },
+        {
+          "media": "s130-office-2"
+        },
+        {
+          "media": "s130-office-3"
+        },
+        {
+          "media": "s130-office-4"
+        },
+        {
+          "media": "s130-office-5"
+        },
+        {
+          "media": "s130-kitchen"
+        },
+        {
+          "media": "s130-file-room"
+        },
+        {
+          "media": "s130-service-closet"
+        }
+      ]
+    },
+    {
+      "id": "suite_140",
+      "label": "Suite 140",
+      "use": "Office",
+      "sqft": 1440,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-140",
+          "image": {
+            "media": "plan-suite-140"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s140-lobby"
+        },
+        {
+          "media": "s140-lobby-2"
+        },
+        {
+          "media": "s140-reception-window"
+        },
+        {
+          "media": "s140-front-office"
+        },
+        {
+          "media": "s140-front-office-2"
+        },
+        {
+          "media": "s140-conference"
+        },
+        {
+          "media": "s140-office-1"
+        },
+        {
+          "media": "s140-office-2"
+        },
+        {
+          "media": "s140-restroom"
+        }
+      ]
+    },
+    {
+      "id": "suite_150",
+      "label": "Suite 150",
+      "use": "Office",
+      "sqft": 1760,
+      "price": "Vacant",
+      "floor": "Ground",
+      "floor_plans": [
+        {
+          "id": "plan-suite-150",
+          "image": {
+            "media": "plan-suite-150"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "s150-hall"
+        },
+        {
+          "media": "s150-office-1"
+        },
+        {
+          "media": "s150-office-2"
+        },
+        {
+          "media": "s150-office-3"
+        },
+        {
+          "media": "s150-office-4"
+        },
+        {
+          "media": "s150-office-5"
+        },
+        {
+          "media": "s150-office-6"
+        },
+        {
+          "media": "s150-breakroom"
+        },
+        {
+          "media": "s150-restroom"
+        },
+        {
+          "media": "s150-storage"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "walt-brannock"
+    },
+    {
+      "row_id": "june-harada"
+    }
+  ]
+}

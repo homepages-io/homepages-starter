@@ -1,0 +1,227 @@
+/* classic-offering's one root sheet: DM Sans throughout, capitals for titles, the classic
+   carousel's warm ink and white, hairlines, square corners.
+
+   THE UNIT. `--spacing: 1px`, so every numeric spacing utility is a CSS px, and Concrete
+   lays print out at 96 CSS px per inch: `w-1056` is 11 in, `h-816` 8.5 in. Type is set in
+   points through the tokens below (1pt = 1.3333px), never spelled in a section.
+
+   THE PAGE. One letter landscape page per template page, no bleed: the frame is the trim,
+   1056 x 816. The safe area, 1/2 in (48) inside every edge, holds twelve 65.33 px columns on 16 px gutters.
+
+   FONTS ARE LOCAL: a capture can't fetch a hosted font, and `concrete/css/external-url`
+   refuses one. The files have their OFL licence beside them (fonts/OFL.txt). */
+@import "tailwindcss";
+@import "@homepages/concrete/styles.css";
+
+/* DM Sans from this template's own bytes. Each subset is a variable font, so `100 1000`
+   interpolates the weights rather than synthesising bold. The ranges keep latin-ext off a
+   page that has no use for it. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: block;
+  src: url("./fonts/dm-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: block;
+  src: url("./fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --spacing: 1px;
+
+  /* The classic carousel's palette: warm ink and white, with its beiges. Copy is `grey`;
+     `ink` is the titles, figures and the dark panels. `ink-mid` is 60% ink on white, for a
+     map's second colour. Muted type is `mute`, or white at an alpha on ink. */
+  --color-grey: #413d3d;
+  --color-ink: #231f1f;
+  --color-ink-mid: #7b7979;
+  --color-mute: #6b6766;
+  --color-line: #ddd6cf;
+  --color-line-strong: #cabfb3;
+  --color-tint: #f4f2f0;
+  --color-stone: #eae5e1;
+  --color-on-dark: #f4f2f0;
+  --color-white: #ffffff;
+  --color-white-72: #ffffffb8;
+  --color-white-24: #ffffff3d;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 0px;
+  --radius-xs: 0px;
+
+  /* TYPE, in points (rules/print.md § 2), all DM Sans. Twelve styles, the limit.
+       display  32pt 600 UPPER   the property's name on the cover and contact
+       title    20pt 600         page headlines
+       head     10pt 600 UPPER   the page bar, names
+       figure   17pt 500         key numbers
+       big      26pt 500         a suite's size, the people within a mile
+       eyebrow  8pt 600 UPPER    kickers, buttons
+       label    7.5pt 600 UPPER  table heads, figure labels
+       lede     12pt 400        the line under a big number
+       body     10pt 400        reading text; strong, at 600, a highlight's lead
+       small    8.5pt 400       captions, sources, tables
+       fine     7pt 400         the legal text only */
+  --text-display: 42.667px;
+  --leading-display: 1.02;
+  --tracking-display: 0em;
+  --text-title: 26.667px;
+  --leading-title: 1.12;
+  --tracking-title: 0em;
+  --text-head: 13.333px;
+  --leading-head: 1.2;
+  --tracking-head: 0.08em;
+  --text-big: 34.667px;
+  --text-figure: 22.667px;
+  --leading-figure: 1.1;
+  --tracking-figure: 0em;
+  --text-lede: 16px;
+  --leading-lede: 1.5;
+  --text-body: 13.333px;
+  --leading-body: 1.55;
+  --text-strong: 13.333px;
+  --leading-strong: 1.4;
+  --text-small: 11.333px;
+  --leading-small: 1.45;
+  --text-eyebrow: 10.667px;
+  --leading-eyebrow: 1.2;
+  --tracking-eyebrow: 0.16em;
+  --text-label: 10px;
+  --leading-label: 1.25;
+  --tracking-label: 0.12em;
+  --text-fine: 9.333px;
+  --leading-fine: 1.5;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+  font-variant-numeric: lining-nums;
+  color: var(--color-grey);
+  background: var(--color-white);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Type roles ────────────────────────────────────────────────────────────────
+   One class per style above, so a section names a role and never a size. */
+.type-display {
+  font-size: var(--text-display);
+  font-weight: 600;
+  line-height: var(--leading-display);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.type-title {
+  color: var(--color-ink);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: var(--leading-title);
+  letter-spacing: -0.005em;
+  text-wrap: balance;
+}
+
+.type-head {
+  color: var(--color-ink);
+  font-size: var(--text-head);
+  font-weight: 600;
+  line-height: var(--leading-head);
+  letter-spacing: var(--tracking-head);
+  text-transform: uppercase;
+}
+
+.type-figure {
+  color: var(--color-ink);
+  font-size: var(--text-figure);
+  font-weight: 500;
+  line-height: var(--leading-figure);
+  letter-spacing: var(--tracking-figure);
+}
+
+.type-big {
+  color: var(--color-ink);
+  font-size: var(--text-big);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.type-lede {
+  font-size: var(--text-lede);
+  line-height: var(--leading-lede);
+  text-wrap: pretty;
+}
+
+.type-body {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  text-wrap: pretty;
+}
+
+.type-strong {
+  color: var(--color-ink);
+  font-size: var(--text-strong);
+  font-weight: 600;
+  line-height: var(--leading-strong);
+}
+
+.type-small {
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+}
+
+.type-eyebrow,
+.type-label {
+  color: var(--color-mute);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.type-eyebrow {
+  font-size: var(--text-eyebrow);
+  line-height: var(--leading-eyebrow);
+  letter-spacing: var(--tracking-eyebrow);
+}
+
+.type-label {
+  font-size: var(--text-label);
+  line-height: var(--leading-label);
+  letter-spacing: var(--tracking-label);
+}
+
+.type-fine {
+  color: var(--color-mute);
+  font-size: var(--text-fine);
+  line-height: var(--leading-fine);
+}
+
+.tabular {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* On the ink grounds the titles and figures turn white and the muted roles lighten. */
+.on-ink .type-title,
+.on-ink .type-head,
+.on-ink .type-figure,
+.on-ink .type-big,
+.on-ink .type-strong {
+  color: var(--color-white);
+}
+.on-ink .type-eyebrow,
+.on-ink .type-fine {
+  color: var(--color-on-dark);
+}
+.on-ink .type-label {
+  color: var(--color-white-72);
+}

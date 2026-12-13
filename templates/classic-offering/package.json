@@ -1,0 +1,27 @@
+{
+  "name": "classic-offering",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "homepages dev",
+    "check": "homepages check",
+    "build": "homepages build",
+    "test": "node --import tsx --test \"lib/**/*.test.ts\" \"sections/**/*.test.ts\" \"sections/**/*.test.tsx\""
+  },
+  "dependencies": {
+    "@homepages/concrete": "^16.5.0",
+    "mapbox-gl": "^3.35.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@homepages/cli": "^16.5.0",
+    "@types/node": "^22.20.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.23.13"
+  }
+}

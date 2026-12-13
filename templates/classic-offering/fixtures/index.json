@@ -1,0 +1,22 @@
+{
+  "format": 4,
+  "properties": [
+    "properties/office-building",
+    "properties/mixed-use",
+    "properties/triplex"
+  ],
+  "fixtures": [
+    {
+      "content": "office-building.json",
+      "property": "properties/office-building"
+    },
+    {
+      "content": "mixed-use.json",
+      "property": "properties/mixed-use"
+    },
+    {
+      "content": "triplex.json",
+      "property": "properties/triplex"
+    }
+  ]
+}

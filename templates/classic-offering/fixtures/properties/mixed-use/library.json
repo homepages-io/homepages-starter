@@ -1,0 +1,160 @@
+{
+  "org_contacts": [
+    {
+      "id": "harjit-sandhu",
+      "name": "Harjit Sandhu",
+      "title": "Commercial Leasing Manager",
+      "org_name": "Corbel Residential",
+      "bio": "Harjit Sandhu leases the shops and offices on the ground floors of the company's buildings in Royal Oak and Ferndale. He walks each prospective tenant through the space, the rate and the build-out, and drafts every commercial lease himself.",
+      "email": "harjit@corbelresidential.example",
+      "phone": "(248) 555-0147",
+      "address": {
+        "street": "414 South Main Street",
+        "unit": "Suite 300",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486992,
+        "longitude": -83.1445758
+      },
+      "headshot": {
+        "id": "contact:harjit-sandhu:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-harjit.jpg",
+          "name": "headshot-harjit.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:harjit-sandhu:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:harjit-sandhu:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "avery-lin",
+      "name": "Avery Lin",
+      "title": "Leasing Agent",
+      "org_name": "Corbel Residential",
+      "bio": "Avery Lin shows the building's apartments and answers every question about parking permits, the laundry room and the move-in checklist.",
+      "email": "avery@corbelresidential.example",
+      "phone": "(248) 555-0175",
+      "address": {
+        "street": "414 South Main Street",
+        "unit": "Suite 300",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486992,
+        "longitude": -83.1445758
+      },
+      "headshot": {
+        "id": "contact:avery-lin:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-avery.jpg",
+          "name": "headshot-avery.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:avery-lin:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:avery-lin:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "instances": [
+    {
+      "instance_id": "location-1",
+      "slots": {
+        "stations": [
+          {
+            "id": "poi-1",
+            "place_id": "trimet:station-84",
+            "name": "Kenton/N Denver Ave · MAX Yellow Line",
+            "address": null,
+            "lat": 45.58386,
+            "lng": -122.685925,
+            "distance_m": 3121,
+            "type_label": "Light rail station"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "trimet:station-85",
+            "name": "N Lombard TC · MAX Yellow Line",
+            "address": null,
+            "lat": 45.577113,
+            "lng": -122.682097,
+            "distance_m": 3362,
+            "type_label": "Light rail station"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "trimet:station-86",
+            "name": "Rosa Parks · MAX Yellow Line",
+            "address": null,
+            "lat": 45.569873,
+            "lng": -122.682153,
+            "distance_m": 3485,
+            "type_label": "Light rail station"
+          }
+        ],
+        "bus_stops": [
+          {
+            "id": "poi-1",
+            "place_id": "trimet:4497",
+            "name": "N Portsmouth & Princeton",
+            "address": null,
+            "lat": 45.579091,
+            "lng": -122.726467,
+            "distance_m": 123,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "trimet:4491",
+            "name": "N Portsmouth & Amherst",
+            "address": null,
+            "lat": 45.578279,
+            "lng": -122.727278,
+            "distance_m": 158,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "trimet:4498",
+            "name": "N Portsmouth & Syracuse",
+            "address": null,
+            "lat": 45.579725,
+            "lng": -122.726226,
+            "distance_m": 168,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-4",
+            "place_id": "trimet:4492",
+            "name": "N Portsmouth & Depauw",
+            "address": null,
+            "lat": 45.580348,
+            "lng": -122.725529,
+            "distance_m": 220,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-5",
+            "place_id": "trimet:4502",
+            "name": "N Portsmouth & Yale",
+            "address": null,
+            "lat": 45.577362,
+            "lng": -122.727758,
+            "distance_m": 226,
+            "type_label": "Bus stop"
+          }
+        ]
+      }
+    }
+  ]
+}

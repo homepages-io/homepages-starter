@@ -1,0 +1,409 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "photo": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. A small placard in one upper window and the marks on the canopy, the sign panel and the shop door are blurred or too small to read. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "cover": {
+          "name": "The Corbel",
+          "offer": "2,200 SF of retail and office for lease",
+          "headline": "A corner storefront and an office suite on West Sixth"
+        },
+        "figures": [
+          {
+            "name": "Square feet",
+            "figure": "950–2,200"
+          },
+          {
+            "name": "Asset class",
+            "figure": "Retail / Office"
+          },
+          {
+            "name": "Suites",
+            "figure": "2"
+          },
+          {
+            "name": "Condition",
+            "figure": "Move-in ready"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "overview-1",
+      "slots": {
+        "heading": {
+          "title": "Ground-floor space a block from Washington Avenue",
+          "intro": "A corner storefront with windows on two streets, and an office suite entered from the building's lobby."
+        },
+        "highlights": [
+          {
+            "lead": "Train and bus",
+            "detail": "The Royal Oak station is a five-minute walk; buses stop at the corner.",
+            "icon": "train"
+          },
+          {
+            "lead": "Corner frontage",
+            "detail": "Display windows on Sixth Street and on the side street.",
+            "icon": "store"
+          },
+          {
+            "lead": "Downtown dining",
+            "detail": "Restaurants, theatres and cafés on the next block.",
+            "icon": "utensils"
+          }
+        ],
+        "facts": [
+          {
+            "name": "Rental rate",
+            "fact": "Upon request"
+          },
+          {
+            "name": "Building",
+            "fact": "4 stories"
+          },
+          {
+            "name": "Available",
+            "fact": "2,200 SF"
+          },
+          {
+            "name": "Suites",
+            "fact": "2"
+          },
+          {
+            "name": "Space use",
+            "fact": "Retail / Office"
+          },
+          {
+            "name": "Parking",
+            "fact": "2 spaces"
+          },
+          {
+            "name": "Condition",
+            "fact": "Move-in ready"
+          },
+          {
+            "name": "Built",
+            "fact": "1930s"
+          }
+        ],
+        "photo_left": {
+          "url": "media/facade.jpg",
+          "name": "facade.jpg",
+          "alt": null,
+          "account": "A photograph of the upper floors of a four-storey brick apartment building, taken from street level looking steeply up, in bright daylight under a deep blue sky. Grey panelled bays frame black-framed French doors behind glass rails with green top rails; single windows with pale stone surrounds sit in the red brick between them. A streetlight rises in front of the facade, tree leaves show at the right edge, and the top of a yellow sign panel with no legible lettering runs along the bottom. A landscape shot in which the sky fills the upper half and the building cuts diagonally across the frame.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_top": {
+          "url": "media/lobby.jpg",
+          "name": "lobby.jpg",
+          "alt": null,
+          "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp and hung with two colourful painted panels; a corrugated metal wainscot runs beneath it above a marble base. The floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_bottom": {
+          "url": "media/suite-100-storefront.jpg",
+          "name": "suite-100-storefront.jpg",
+          "alt": null,
+          "account": "A photograph of a ground-floor shopfront, taken outdoors in bright daylight. Tall glass windows and a glass door with a long metal pull sit in a pale stone frame, under a band of frosted transom panes between two strips of dark wood-look cladding. Through the glass, the shop is dim and nearly empty, with curtains hung behind the right-hand windows. A grey metal light pole stands in front of the left window, a red fire hydrant stands on the sidewalk, and a yellow-painted curb runs along the bottom; red brick shows at the left edge and the bottom of a window with a glass rail at the top. A small card in the window and the marks on the door are blurred. A near-square shot taken straight on from across the street.",
+          "width": 608,
+          "height": 580,
+          "original": {
+            "width": 608,
+            "height": 580
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "availability-1",
+      "slots": {
+        "photo_1": {
+          "url": "media/suite-100-storefront.jpg",
+          "name": "suite-100-storefront.jpg",
+          "alt": null,
+          "account": "A photograph of a ground-floor shopfront, taken outdoors in bright daylight. Tall glass windows and a glass door with a long metal pull sit in a pale stone frame, under a band of frosted transom panes between two strips of dark wood-look cladding. Through the glass, the shop is dim and nearly empty, with curtains hung behind the right-hand windows. A grey metal light pole stands in front of the left window, a red fire hydrant stands on the sidewalk, and a yellow-painted curb runs along the bottom; red brick shows at the left edge and the bottom of a window with a glass rail at the top. A small card in the window and the marks on the door are blurred. A near-square shot taken straight on from across the street.",
+          "width": 608,
+          "height": 580,
+          "original": {
+            "width": 608,
+            "height": 580
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_2": {
+          "url": "media/lobby.jpg",
+          "name": "lobby.jpg",
+          "alt": null,
+          "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp and hung with two colourful painted panels; a corrugated metal wainscot runs beneath it above a marble base. The floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_3": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. A small placard in one upper window and the marks on the canopy, the sign panel and the shop door are blurred or too small to read. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "suite-1-1",
+      "slots": {
+        "available": "Now",
+        "term": "Negotiable",
+        "about": "The corner storefront: an open sales floor behind display windows on two streets, with a rear door to the lot.",
+        "short": "Corner storefront, windows on two streets",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "suite-2-1",
+      "slots": {
+        "available": "Now",
+        "term": "Negotiable",
+        "about": "A private office suite off the marble-stepped lobby, suited to a professional office or a studio.",
+        "short": "Office suite off the lobby",
+        "tour": null
+      }
+    },
+    {
+      "instance_id": "location-1",
+      "slots": {
+        "leads": [
+          {
+            "lead": "Transit",
+            "detail": "Amtrak's Wolverine stops at the Royal Oak station; SMART buses run from the transit center and stop at the corner.",
+            "icon": "train"
+          },
+          {
+            "lead": "On the doorstep",
+            "detail": "Restaurants, cafés and two theatres within a five-minute walk.",
+            "icon": "utensils"
+          },
+          {
+            "lead": "Foot traffic",
+            "detail": "Theatre and restaurant crowds pass the corner every evening.",
+            "icon": "store"
+          },
+          {
+            "lead": "Access",
+            "detail": "Woodward Avenue and I-696 are minutes away by car.",
+            "icon": "car"
+          }
+        ],
+        "stations": [
+          {
+            "id": "poi-1",
+            "place_id": "ChIJ6zHh30PPJIgRumj3GDrfX1s",
+            "name": "Royal Oak · Amtrak Wolverine",
+            "address": null,
+            "lat": 42.48844,
+            "lng": -83.14701,
+            "distance_m": 307,
+            "type_label": "Train station"
+          }
+        ],
+        "bus_stops": [
+          {
+            "id": "poi-1",
+            "place_id": "ChIJR0pc-kDPJIgRI1qoGuh-rhY",
+            "name": "S Washington & Sixth",
+            "address": null,
+            "lat": 42.48534,
+            "lng": -83.14661,
+            "distance_m": 45,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "ChIJ8Quf4EPPJIgRJItBA0KMbXo",
+            "name": "Royal Oak Transit Center",
+            "address": null,
+            "lat": 42.488516,
+            "lng": -83.14749,
+            "distance_m": 319,
+            "type_label": "Bus stop"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "ChIJUYCH4UfPJIgRpdmMZ6f4Zjg",
+            "name": "Woodward & W Sixth",
+            "address": null,
+            "lat": 42.48475,
+            "lng": -83.15407,
+            "distance_m": 594,
+            "type_label": "Bus stop"
+          }
+        ],
+        "destinations": [
+          {
+            "id": "poi-1",
+            "place_id": "sample:downtown-detroit",
+            "name": "downtown Detroit",
+            "address": null,
+            "lat": 42.331427,
+            "lng": -83.045754,
+            "distance_m": 19052,
+            "type_label": "Downtown"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "sample:troy-big-beaver",
+            "name": "the Big Beaver corridor in Troy",
+            "address": null,
+            "lat": 42.5617,
+            "lng": -83.1456,
+            "distance_m": 8454,
+            "type_label": "Business district"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "sample:dtw",
+            "name": "Detroit Metro Airport",
+            "address": null,
+            "lat": 42.216172,
+            "lng": -83.355384,
+            "distance_m": 34499,
+            "type_label": "Airport"
+          }
+        ],
+        "neighbors": [
+          {
+            "id": "poi-1",
+            "place_id": "ChIJk2aSBUHPJIgR2A_4VGQUMnI",
+            "name": "Rail & Anchor",
+            "address": "502 S Washington Ave",
+            "lat": 42.4861495,
+            "lng": -83.1468511,
+            "distance_m": 53,
+            "type_label": "General store"
+          },
+          {
+            "id": "poi-2",
+            "place_id": "ChIJuwprXKfPJIgRpn71mZkJ-Go",
+            "name": "Saab Sis Thai",
+            "address": "515 S Lafayette Ave",
+            "lat": 42.48574,
+            "lng": -83.14757,
+            "distance_m": 52,
+            "type_label": "Thai restaurant"
+          },
+          {
+            "id": "poi-3",
+            "place_id": "ChIJy7yzIkHPJIgRxNsLfGEvVwM",
+            "name": "Stagecrafters",
+            "address": "415 S Lafayette Ave",
+            "lat": 42.4864532,
+            "lng": -83.1474066,
+            "distance_m": 95,
+            "type_label": "Theater"
+          },
+          {
+            "id": "poi-4",
+            "place_id": "ChIJz7YgDEHPJIgRsOd__yxzKVk",
+            "name": "Café Muse",
+            "address": "418 S Washington Ave",
+            "lat": 42.48667,
+            "lng": -83.14694,
+            "distance_m": 110,
+            "type_label": "Breakfast restaurant"
+          },
+          {
+            "id": "poi-5",
+            "place_id": "ChIJ15VxDUHPJIgROjPz5_uUOAU",
+            "name": "Lily's Seafood Grill & Brewery",
+            "address": "410 S Washington Ave",
+            "lat": 42.486717,
+            "lng": -83.1467769,
+            "distance_m": 116,
+            "type_label": "Seafood restaurant"
+          },
+          {
+            "id": "poi-6",
+            "place_id": "ChIJ7yMBCkHPJIgRKaabMeXdM9A",
+            "name": "Trattoria Da Luigi",
+            "address": "415 S Washington Ave",
+            "lat": 42.48675,
+            "lng": -83.14624,
+            "distance_m": 132,
+            "type_label": "Italian restaurant"
+          },
+          {
+            "id": "poi-7",
+            "place_id": "ChIJn9IRakHPJIgRvSSfl3H-Y7A",
+            "name": "Royal Oak Music Theatre",
+            "address": "318 W 4th St",
+            "lat": 42.487293,
+            "lng": -83.1473855,
+            "distance_m": 183,
+            "type_label": "Event venue"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "back-1",
+      "slots": {
+        "photo": {
+          "url": "media/lobby.jpg",
+          "name": "lobby.jpg",
+          "alt": null,
+          "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp and hung with two colourful painted panels; a corrugated metal wainscot runs beneath it above a marble base. The floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

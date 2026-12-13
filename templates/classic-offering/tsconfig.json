@@ -1,0 +1,8 @@
+{
+  "extends": "@homepages/concrete/tsconfig",
+  "compilerOptions": {
+    "paths": { "@/*": ["./*"] }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules", ".concrete"]
+}

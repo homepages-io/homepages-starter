@@ -1,0 +1,132 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo model its Flickr page embeds (title, description, numeric licence, owner, dates and renditions) and Flickr's oEmbed response for the page, which names the licence and its deed.",
+  "captured": "2026-10-07",
+  "source_url": "https://www.flickr.com/photos/urbanelife/3182917823/",
+  "license": {
+    "id": 5,
+    "name": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "owner": {
+    "id": "34170343@N02",
+    "pathAlias": "urbanelife",
+    "username": "urbaneapts",
+    "realname": "Urbane Apartments"
+  },
+  "photo_page": {
+    "status": 200,
+    "photo": {
+      "id": "3182917823",
+      "title": "UrbaneApts / Studio / Washington",
+      "description": "Urbane on Washington\nUrbaneLobby.com\nUrbaneBlog.com\nBY: KENNY CORBIN\n",
+      "license": 5,
+      "safetyLevel": 0,
+      "sizes": {
+        "sq": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_s.jpg",
+          "width": 75,
+          "height": 75,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_s.jpg"
+        },
+        "q": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_q.jpg",
+          "width": 150,
+          "height": 150,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_q.jpg"
+        },
+        "t": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_t.jpg",
+          "width": 100,
+          "height": 61,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_t.jpg"
+        },
+        "s": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_m.jpg",
+          "width": 240,
+          "height": 147,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_m.jpg"
+        },
+        "n": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_n.jpg",
+          "width": 320,
+          "height": 197,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_n.jpg"
+        },
+        "w": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_w.jpg",
+          "width": 400,
+          "height": 246,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_w.jpg"
+        },
+        "m": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e.jpg",
+          "width": 500,
+          "height": 307,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e.jpg"
+        },
+        "z": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_z.jpg",
+          "width": 640,
+          "height": 393,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_z.jpg"
+        },
+        "c": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_c.jpg",
+          "width": 800,
+          "height": 492,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_c.jpg"
+        },
+        "l": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_b.jpg",
+          "width": 1024,
+          "height": 629,
+          "url": "//live.staticflickr.com/3435/3182917823_5e400f3c5e_b.jpg"
+        },
+        "h": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_dae1990181_h.jpg",
+          "width": 1600,
+          "height": 983,
+          "url": "//live.staticflickr.com/3435/3182917823_dae1990181_h.jpg"
+        },
+        "k": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_c3170a568b_k.jpg",
+          "width": 2048,
+          "height": 1259,
+          "url": "//live.staticflickr.com/3435/3182917823_c3170a568b_k.jpg"
+        },
+        "o": {
+          "displayUrl": "//live.staticflickr.com/3435/3182917823_02fe27cb1b_o.jpg",
+          "width": 3780,
+          "height": 2323,
+          "url": "//live.staticflickr.com/3435/3182917823_02fe27cb1b_o.jpg"
+        }
+      }
+    }
+  },
+  "oembed": {
+    "status": 200,
+    "response": {
+      "type": "photo",
+      "flickr_type": "photo",
+      "title": "UrbaneApts / Studio / Washington",
+      "author_name": "urbaneapts",
+      "author_url": "https://www.flickr.com/photos/urbanelife/",
+      "width": 1024,
+      "height": 629,
+      "url": "https://live.staticflickr.com/3435/3182917823_5e400f3c5e_b.jpg",
+      "web_page": "https://www.flickr.com/photos/urbanelife/3182917823/",
+      "thumbnail_url": "https://live.staticflickr.com/3435/3182917823_5e400f3c5e_q.jpg",
+      "thumbnail_width": 150,
+      "thumbnail_height": 150,
+      "web_page_short_url": "http://flic.kr/p/5Rghzv",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "license_id": "5",
+      "html": "<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/urbanelife/3182917823/\" title=\"UrbaneApts / Studio / Washington by urbaneapts, on Flickr\"><img src=\"https://live.staticflickr.com/3435/3182917823_5e400f3c5e_b.jpg\" width=\"1024\" height=\"629\" alt=\"UrbaneApts / Studio / Washington\"></a><script async src=\"https://embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "version": "1.0",
+      "cache_age": 3600,
+      "provider_name": "Flickr",
+      "provider_url": "https://www.flickr.com/"
+    }
+  }
+}

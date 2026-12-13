@@ -1,0 +1,126 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo model its Flickr page embeds (title, description, numeric licence, owner and renditions) and Flickr's oEmbed response for the page, which names the licence and its deed.",
+  "captured": "2026-12-12",
+  "source_url": "https://www.flickr.com/photos/okchomeseller/20498988488/",
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "owner": {
+    "id": "37213589@N08",
+    "pathAlias": "okchomeseller",
+    "username": "okchomeseller",
+    "realname": "Bill Wilson"
+  },
+  "photo_page": {
+    "status": 200,
+    "photo": {
+      "id": "20498988488",
+      "title": "Bristol Office Park | 1741 W 33rd #110 Edmond OK",
+      "description": "Office for lease. 4 offices , file room, kitchenette and restroom. Tenant pays utilities.",
+      "license": 4,
+      "safetyLevel": 0,
+      "sizes": {
+        "sq": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_s.jpg",
+          "width": 75,
+          "height": 75,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_s.jpg"
+        },
+        "q": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_q.jpg",
+          "width": 150,
+          "height": 150,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_q.jpg"
+        },
+        "t": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_t.jpg",
+          "width": 100,
+          "height": 75,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_t.jpg"
+        },
+        "s": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_m.jpg",
+          "width": 240,
+          "height": 180,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_m.jpg"
+        },
+        "n": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_n.jpg",
+          "width": 320,
+          "height": 240,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_n.jpg"
+        },
+        "w": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_w.jpg",
+          "width": 400,
+          "height": 300,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_w.jpg"
+        },
+        "m": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690.jpg",
+          "width": 500,
+          "height": 375,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690.jpg"
+        },
+        "z": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_z.jpg",
+          "width": 640,
+          "height": 480,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_z.jpg"
+        },
+        "c": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_c.jpg",
+          "width": 800,
+          "height": 600,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_c.jpg"
+        },
+        "l": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_07ba798690_b.jpg",
+          "width": 1024,
+          "height": 768,
+          "url": "//live.staticflickr.com/5704/20498988488_07ba798690_b.jpg"
+        },
+        "h": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_b0442355c2_h.jpg",
+          "width": 1440,
+          "height": 1080,
+          "url": "//live.staticflickr.com/5704/20498988488_b0442355c2_h.jpg"
+        },
+        "o": {
+          "displayUrl": "//live.staticflickr.com/5704/20498988488_421947d689_o.jpg",
+          "width": 1440,
+          "height": 1080,
+          "url": "//live.staticflickr.com/5704/20498988488_421947d689_o.jpg"
+        }
+      }
+    }
+  },
+  "oembed": {
+    "status": 200,
+    "response": {
+      "type": "photo",
+      "flickr_type": "photo",
+      "title": "Bristol Office Park | 1741 W 33rd #110 Edmond OK",
+      "author_name": "okchomeseller",
+      "author_url": "https://www.flickr.com/photos/okchomeseller/",
+      "width": 1024,
+      "height": 768,
+      "url": "https://live.staticflickr.com/5704/20498988488_07ba798690_b.jpg",
+      "web_page": "https://www.flickr.com/photos/okchomeseller/20498988488/",
+      "thumbnail_url": "https://live.staticflickr.com/5704/20498988488_07ba798690_q.jpg",
+      "thumbnail_width": 150,
+      "thumbnail_height": 150,
+      "web_page_short_url": "http://flic.kr/p/xeqF71",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_id": "4",
+      "html": "<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/okchomeseller/20498988488/\" title=\"Bristol Office Park | 1741 W 33rd #110 Edmond OK by okchomeseller, on Flickr\"><img src=\"https://live.staticflickr.com/5704/20498988488_07ba798690_b.jpg\" width=\"1024\" height=\"768\" alt=\"Bristol Office Park | 1741 W 33rd #110 Edmond OK\"></a><script async src=\"https://embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "version": "1.0",
+      "cache_age": 3600,
+      "provider_name": "Flickr",
+      "provider_url": "https://www.flickr.com/"
+    }
+  }
+}

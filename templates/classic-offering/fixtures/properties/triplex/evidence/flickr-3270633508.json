@@ -1,0 +1,630 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-07",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "3270633508"
+  },
+  "license": {
+    "id": 5,
+    "name": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "3270633508",
+      "secret": "7202894664",
+      "server": "1218",
+      "farm": 2,
+      "dateuploaded": "1234305700",
+      "isfavorite": 0,
+      "license": "5",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "aaa412caed",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "34170343@N02",
+        "username": "urbaneapts",
+        "realname": "Urbane Apartments",
+        "location": "Royal Oak, MI",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "urbanelife",
+        "noindexfollow": 0,
+        "ispro": 0,
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Urbane Apts / Two Bedroom / Crooks South"
+      },
+      "description": {
+        "_content": "Urbane on  Crooks South\nUrbaneLobby.com\nUrbaneBlog.com\nBY: KENNY CORBIN"
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1234305700",
+        "taken": "2009-02-09 12:11:05",
+        "takengranularity": 0,
+        "takenunknown": 0,
+        "lastupdate": "1257139854"
+      },
+      "views": "8239",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "34149995-3270633508-134020",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Urbane",
+            "_content": "urbane",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-3558",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Apartments",
+            "_content": "apartments",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5272",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Michigan",
+            "_content": "michigan",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-8709",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "troy",
+            "_content": "troy",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-82765",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Berkley",
+            "_content": "berkley",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-7671",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Royal",
+            "_content": "royal",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-2813",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "oak",
+            "_content": "oak",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-688936",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Clawson",
+            "_content": "clawson",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-42443",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Lofts",
+            "_content": "lofts",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-8122",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Lifestyle",
+            "_content": "lifestyle",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-66783",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Apts",
+            "_content": "apts",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-291",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Urban",
+            "_content": "urban",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-6613",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Go",
+            "_content": "go",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-586",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "green",
+            "_content": "green",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-9513",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Save",
+            "_content": "save",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-3188",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "energy",
+            "_content": "energy",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-707",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Ikea",
+            "_content": "ikea",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-2139",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "Design",
+            "_content": "design",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-2183",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "living",
+            "_content": "living",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-1197",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "loft",
+            "_content": "loft",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-8241",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "style",
+            "_content": "style",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-1568",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "studio",
+            "_content": "studio",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5717",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "space",
+            "_content": "space",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-191503",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "luxurious",
+            "_content": "luxurious",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-38531",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "residential",
+            "_content": "residential",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-58281",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "communities",
+            "_content": "communities",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-72405",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "renewal",
+            "_content": "renewal",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-253761",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "units",
+            "_content": "units",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5596",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "interior",
+            "_content": "interior",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-3810",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "exterior",
+            "_content": "exterior",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-7016",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "detroit",
+            "_content": "detroit",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-2854",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "model",
+            "_content": "model",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-2855",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "bedroom",
+            "_content": "bedroom",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-806",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "kitchen",
+            "_content": "kitchen",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5750",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "room",
+            "_content": "room",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-4874",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "crash",
+            "_content": "crash",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-7543",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "pad",
+            "_content": "pad",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-1883",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "bathroom",
+            "_content": "bathroom",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-1802",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "carpet",
+            "_content": "carpet",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-11518",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "couch",
+            "_content": "couch",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-1180",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "modern",
+            "_content": "modern",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-47022",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "luxury",
+            "_content": "luxury",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-4892",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "furniture",
+            "_content": "furniture",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-187761",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "designed",
+            "_content": "designed",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-108827",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "fabrics",
+            "_content": "fabrics",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-545",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "colour",
+            "_content": "colour",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5474",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "decorative",
+            "_content": "decorative",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-5439",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "contemporary",
+            "_content": "contemporary",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-15030",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "simplicity",
+            "_content": "simplicity",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-151906",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "elegance",
+            "_content": "elegance",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-165218",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "décor",
+            "_content": "décor",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-158227",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "sofas",
+            "_content": "sofas",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-101122",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "stylish",
+            "_content": "stylish",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          },
+          {
+            "id": "34149995-3270633508-10512",
+            "author": "34170343@N02",
+            "authorname": "urbaneapts",
+            "raw": "architectural",
+            "_content": "architectural",
+            "author_name": "urbaneapts",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "location": {
+        "latitude": "42.505752",
+        "longitude": "-83.153007",
+        "accuracy": "15",
+        "context": "0",
+        "query_string": {
+          "_content": "4312 W. 13 Mile Road, Royal Oak, MI 48073"
+        },
+        "locality": {
+          "_content": "Royal Oak",
+          "woeid": 2485459
+        },
+        "county": {
+          "_content": "Oakland",
+          "woeid": 12588776
+        },
+        "region": {
+          "_content": "Michigan",
+          "woeid": 2347581
+        },
+        "country": {
+          "_content": "United States",
+          "woeid": 23424977
+        },
+        "neighbourhood": {
+          "_content": "Forest Heights",
+          "woeid": 56022082
+        }
+      },
+      "geoperms": {
+        "ispublic": 1,
+        "iscontact": 0,
+        "isfriend": 0,
+        "isfamily": 0
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/urbanelife/3270633508/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}
