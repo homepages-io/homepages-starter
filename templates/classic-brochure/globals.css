@@ -1,0 +1,152 @@
+/* classic-brochure's design tokens: the classic carousel's look (DM Sans, its warm ink,
+   ground and beige) on the tri-fold's panels.
+
+   THE DESIGN-UNIT RULE. Every number in this template is the design's own px, drawn at 100
+   per inch: the sheet's trim is 1800 x 900, its bleed 12.5 on every side, so a page frame
+   (one printed side) is 1825 x 925, and a panel's trim is 600 x 900. Concrete lays a
+   physical document out at 96 CSS px per inch, so `--spacing: 0.96px` below is that
+   conversion, and type steps compute from it too: never a px, rem or em in a section; a
+   number off Tailwind's 0.25 steps is `h-[calc(0.58*var(--spacing))]`. */
+
+/* THE TRIM BOX. An outer panel section is its trim plus the outer bleed (612.5 wide), a
+   middle one its trim (600). Each draws in its 600 x 900 trim box, inset by the bleed on the
+   top, bottom and outer edge, never at a fold; a bleeding element reaches past the trim by
+   `bleed` (`-inset-x-bleed`) and each section clips at its own box, so nothing crosses a
+   fold. One plain `@theme`, each token spent as its utility; nothing layered. Fonts are
+   local: a capture is pinned to the download worker's loopback origin. */
+@import "tailwindcss";
+@import "@homepages/concrete/styles.css";
+
+/* DM Sans from this template's own bytes (SIL OFL, `fonts/OFL.txt`), the brochure's one
+   face. Each subset is a variable font, so `100 1000` draws the design's 300, 400 and 500
+   rather than synthesising them; the ranges keep latin-ext off an ASCII page. `block` so a
+   capture never paints a fallback face. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: block;
+  src: url("./fonts/dm-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: block;
+  src: url("./fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* A key is its utility: rename `ink-dim` and `text-ink-dim` silently resolves to nothing. */
+@theme {
+  --spacing: 0.96px;
+  /* The trim's inset inside the page frame, and the outset a bleeding element takes. */
+  --spacing-bleed: calc(12.5 * var(--spacing));
+
+  /* Grounds and ink. Secondary copy is ink at a fraction, never a separate grey. */
+  --color-ink: #231F1F;
+  --color-ground: #FAF9F7;
+  --color-beige: #CABFB3;
+  --color-white: #FFFFFF;
+  --color-ink-dim: rgba(35, 31, 31, 0.60);
+  --color-ink-soft: rgba(35, 31, 31, 0.40);
+  --color-ink-hairline: rgba(35, 31, 31, 0.16);
+  --color-ink-muted: rgba(35, 31, 31, 0.80);
+  --color-ink-rule: rgba(35, 31, 31, 0.20);
+  --color-ground-dim: rgba(250, 249, 247, 0.60);
+  --color-ground-hairline: rgba(250, 249, 247, 0.16);
+  --color-beige-mist: rgba(202, 191, 179, 0.50);
+  --color-white-dim: rgba(255, 255, 255, 0.60);
+  /* Ink at 40 % painted over a full-bleed photo. */
+  --color-scrim: rgba(35, 31, 31, 0.40);
+  /* The outside sheet is an ink ground: its labels, the flap paragraph and the link are
+     white at 80 %, its bios, titles and disclaimer the ground at 80 %, and every rule and
+     outline on it is at 20 %. */
+  --color-white-soft: rgba(255, 255, 255, 0.80);
+  --color-white-rule: rgba(255, 255, 255, 0.20);
+  --color-ground-soft: rgba(250, 249, 247, 0.80);
+  --color-ground-rule: rgba(250, 249, 247, 0.20);
+  /* An empty photograph's box on the ink ground: the ground at 8 % over ink, opaque because
+     it paints over the framework's near-white frame fill. */
+  --color-ground-well: #343030;
+  /* The cover photograph's radial shade: black at 20 % layer opacity. */
+  --color-shade: rgba(0, 0, 0, 0.20);
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-card: calc(2 * var(--spacing));
+  /* A place card, a floor pill, a banner. */
+  --radius-tile: calc(4 * var(--spacing));
+  /* An agent's portrait or headshot; the back cover's QR card and the QR's well. */
+  --radius-photo: calc(5 * var(--spacing));
+  --radius-qr: calc(5.331 * var(--spacing));
+  --radius-well: calc(3.335 * var(--spacing));
+
+  /* TYPE, in design px: each role's size, line height and tracking below, named for what it
+     sets (`title` a panel's display line, `eyebrow` the tracked uppercase line over it,
+     `caps` the tracked headings and footers, `wordmark` the cover's street and city). `font`
+     is the face's own line height (CSS `normal`), never Tailwind's `leading-normal` (1.5). */
+  --leading-font: normal;
+  --text-headline: calc(28 * var(--spacing));
+  --leading-headline: calc(30.8 * var(--spacing));
+  --text-body: calc(11 * var(--spacing));
+  --leading-body: calc(15.4 * var(--spacing));
+  --text-label: calc(11 * var(--spacing));
+  --leading-label: calc(13.2 * var(--spacing));
+  --text-caps: calc(8 * var(--spacing));
+  --leading-caps: calc(9.6 * var(--spacing));
+  --tracking-caps: calc(0.8 * var(--spacing));
+  --text-title: calc(40 * var(--spacing));
+  --leading-title: calc(46 * var(--spacing));
+  --tracking-title: calc(-1.54 * var(--spacing));
+  --text-eyebrow: calc(10 * var(--spacing));
+  --leading-eyebrow: calc(10 * var(--spacing));
+  --tracking-eyebrow: calc(4 * var(--spacing));
+  --text-row: calc(10 * var(--spacing));
+  --leading-row: calc(15 * var(--spacing));
+  --tracking-spec: calc(0.4 * var(--spacing));
+  --text-figure: calc(32 * var(--spacing));
+  --leading-figure: calc(38.4 * var(--spacing));
+  --text-place: calc(12 * var(--spacing));
+  --leading-place: calc(14.4 * var(--spacing));
+  --tracking-place: calc(-0.36 * var(--spacing));
+  --text-note: calc(14 * var(--spacing));
+  --leading-note: calc(21 * var(--spacing));
+  --text-residence: calc(20 * var(--spacing));
+  --leading-residence: calc(18.4 * var(--spacing));
+  --tracking-residence: calc(-0.19 * var(--spacing));
+  --text-marker: calc(8 * var(--spacing));
+  --text-wordmark: calc(32 * var(--spacing));
+  --leading-wordmark: calc(32 * var(--spacing));
+  --text-value: calc(24 * var(--spacing));
+  --tracking-value: calc(-0.35 * var(--spacing));
+  --text-name: calc(24 * var(--spacing));
+  --leading-name: 1.2;
+  --tracking-name: calc(-0.7 * var(--spacing));
+  --text-info: calc(14 * var(--spacing));
+  --leading-info: 1.4;
+  --tracking-info: calc(-0.1668 * var(--spacing));
+  --text-copy: calc(12 * var(--spacing));
+  --leading-copy: 1.5;
+  --text-fine: calc(9 * var(--spacing));
+  --leading-fine: 1.4;
+  --tracking-fine: calc(-0.1 * var(--spacing));
+  --text-link: calc(9.33 * var(--spacing));
+  --tracking-link: calc(1.0005 * var(--spacing));
+  --text-cell: calc(18 * var(--spacing));
+  --leading-cell: calc(21.6 * var(--spacing));
+  --tracking-cell: calc(-0.35 * var(--spacing));
+  --text-feature: calc(16 * var(--spacing));
+  --leading-feature: calc(24 * var(--spacing));
+  --tracking-feature: calc(-0.075 * var(--spacing));
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-ground);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+}

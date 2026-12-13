@@ -29,7 +29,7 @@ None of these is a fault; let them finish.
 
 ## Talking to your agent
 
-- **To look around:** "Show me the website example." "Show me the carousel."
+- **To look around:** "Show me the website example." "Show me the carousel." "Show me the brochure."
 - **To start your own:** say what you want to make and what it should feel like, for example
   "I want a website for a single luxury home, dark and elegant" or "A five-slide Instagram
   carousel for open houses". Share a design (an image, a PDF, a link) if you have one.
@@ -40,12 +40,13 @@ None of these is a fault; let them finish.
 
 ## What's inside
 
-Two finished templates, each a working example your agent copies from:
+Three finished templates, each a working example your agent copies from:
 
 | Example | What it is | Copy from |
 |---|---|---|
 | `templates/essential-website` | A building's website: available residences with floor plans, gallery, tours, amenities, neighborhood map, team and a contact form | its README's *What to copy* |
 | `templates/classic-carousel` | A ten-slide Instagram carousel at 1080×1350 | its README's *What to borrow* |
+| `templates/classic-brochure` | A folded print brochure, three panels a side (roll fold), printed as a PDF | its README's *What to copy* |
 
 Your own template becomes a new folder beside them, under `templates/`. That folder is all
 you send back.

@@ -1,0 +1,785 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "54963404337"
+  },
+  "license": {
+    "id": 11,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "54963404337",
+      "secret": "b15a748c9f",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1764896751",
+      "isfavorite": 0,
+      "license": "11",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "8e609b29f4",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "91873384@N04",
+        "username": "dalecruse",
+        "realname": "Dale Cruse - 12M views",
+        "location": "San Francisco, CA, USA",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "dalecruse",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "legacy",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Modern Architecture at Dusk: 616 20th Street, Dogpatch San Francisco"
+      },
+      "description": {
+        "_content": "Bold contemporary architecture makes a striking statement against the deep blue twilight sky at 616 20th Street in San Francisco's Dogpatch neighborhood. This six-story mixed-use building represents the new wave of development transforming this historically industrial waterfront area, standing in deliberate contrast to the century-old brick structures nearby at Pier 70.\nThe building's most distinctive feature is its dramatic black facade with an irregular pattern of rectangular window openings that create an almost pixelated effect as you look upward. The seemingly random arrangement of vertical and horizontal windows is actually a carefully considered design that maximizes views and natural light while creating visual interest from the street level. Some windows glow with warm interior light, others remain dark, and a few emit that cool blue-green light characteristic of electronic screens or LED fixtures.\nThe stepped-back upper floors create a dynamic silhouette that breaks up the building's mass and relates to San Francisco's tradition of modulating building heights to preserve light and air at street level. This cascading roofline, photographed from below, creates a sense of upward movement that draws your eye skyward. The dark cladding—likely metal panels or fiber cement—provides a sleek, modern aesthetic that's become increasingly common in contemporary urban infill projects.\nAt ground level, the building maintains good urbanism principles. The street-facing facade includes what appears to be retail or commercial space with floor-to-ceiling glazing bathed in green light, likely a storefront or lobby. Two small street trees provide a touch of nature and help soften the building's angular geometry. The white textured wall section and illuminated garage door opening on the right suggest residential parking access, a practical necessity in a city where off-street parking commands premium prices.\nThe surrounding context is quintessentially Dogpatch—a mix of old and new, industrial and residential, gritty and polished. Power lines crisscross the frame, a utility pole stands sentinel on the left, and lower-scale buildings flank either side. A blue Tesla is parked on the street, that Silicon Valley status symbol that's become ubiquitous in San Francisco neighborhoods undergoing gentrification. The orange traffic cone and various street fixtures remind us this is an active, lived-in neighborhood, not some sanitized rendering.\nPhotographing during blue hour was the right choice. The rich, saturated sky provides dramatic contrast to the building's black facade, while the interior and exterior lighting creates layers of illumination that reveal the structure's three-dimensional form. Without this lighting, the dark facade might disappear into the night sky. Instead, the glowing windows create a constellation pattern that gives the building presence and personality.\nThis type of contemporary residential development has become increasingly common in Dogpatch as the neighborhood's proximity to downtown, UCSF Mission Bay, and tech campuses makes it highly desirable despite its industrial past. Buildings like 616 20th Street cater to buyers and renters seeking modern amenities, contemporary design, and walkable urban living. They represent a very different San Francisco than the Victorian-lined streets of the city's older residential neighborhoods.\nFrom an architectural standpoint, this building embraces modernist principles—bold geometric forms, asymmetrical composition, emphasis on materials and structure over ornamentation, and integration with urban context while maintaining distinct identity. The irregular window pattern prevents monotony and creates a facade that reveals itself differently depending on viewing angle and lighting conditions.\nThe contrast between this sleek newcomer and the historic industrial buildings just blocks away encapsulates the tension inherent in neighborhood transformation. Both architectural languages have value—the historic structures connect us to San Francisco's working-class maritime past, while contemporary buildings like this one represent the city's evolution into a high-tech, high-cost metropolis. How these different eras coexist and relate to each other defines much of the contemporary urban design conversation in cities worldwide."
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1764896751",
+        "taken": "2025-10-19 14:32:13",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1790869972"
+      },
+      "views": "1739",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "91841245-54963404337-4074",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "United States",
+            "_content": "unitedstates",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-46",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco",
+            "_content": "sanfrancisco",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-114258",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Dogpatch",
+            "_content": "dogpatch",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-556393935",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "616 20th Street",
+            "_content": "61620thstreet",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-2529870",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary design",
+            "_content": "contemporarydesign",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-777863",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "residential building",
+            "_content": "residentialbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-705182",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "mixed use",
+            "_content": "mixeduse",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-11503563",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "twilight photography",
+            "_content": "twilightphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-23878",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "blue hour",
+            "_content": "bluehour",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-373458",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "architectural photography",
+            "_content": "architecturalphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-200511",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban photography",
+            "_content": "urbanphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-385866",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "new construction",
+            "_content": "newconstruction",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-6020136",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "black facade",
+            "_content": "blackfacade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-3007941",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "geometric design",
+            "_content": "geometricdesign",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-2787956",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "window pattern",
+            "_content": "windowpattern",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-7683",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street photography",
+            "_content": "streetphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-3643",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "cityscape",
+            "_content": "cityscape",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-50",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "California",
+            "_content": "california",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-114",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "night photography",
+            "_content": "nightphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-11310189",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern facade",
+            "_content": "modernfacade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-6656123",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban infill",
+            "_content": "urbaninfill",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-653691",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "residential architecture",
+            "_content": "residentialarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-58821",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "apartment building",
+            "_content": "apartmentbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-3169093",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "condo building",
+            "_content": "condobuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-318638",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street level",
+            "_content": "streetlevel",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-439065",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "retail space",
+            "_content": "retailspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-211313",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban development",
+            "_content": "urbandevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-28829",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "gentrification",
+            "_content": "gentrification",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-30153133",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "neighborhood transformation",
+            "_content": "neighborhoodtransformation",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-11423099",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary residential",
+            "_content": "contemporaryresidential",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-7136780",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "minimalist design",
+            "_content": "minimalistdesign",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-19529534",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "angular architecture",
+            "_content": "angulararchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-36931690",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "stepped facade",
+            "_content": "steppedfacade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-556393940",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "cascading roofline",
+            "_content": "cascadingroofline",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-3248642",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "metal cladding",
+            "_content": "metalcladding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-5851397",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "floor to ceiling windows",
+            "_content": "floortoceilingwindows",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-577915",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street trees",
+            "_content": "streettrees",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-113981",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban landscape",
+            "_content": "urbanlandscape",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-566243",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "city living",
+            "_content": "cityliving",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-9688579",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern urban",
+            "_content": "modernurban",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-59733",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "20th Street",
+            "_content": "20thstreet",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-12215",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "power lines",
+            "_content": "powerlines",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-38211",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "utility pole",
+            "_content": "utilitypole",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-95362",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Tesla",
+            "_content": "tesla",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-4837139",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban context",
+            "_content": "urbancontext",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-38865807",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "bay area architecture",
+            "_content": "bayareaarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-2983663",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco architecture",
+            "_content": "sanfranciscoarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-111603",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "evening light",
+            "_content": "eveninglight",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-4891",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "dusk",
+            "_content": "dusk",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-747783",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "exterior lighting",
+            "_content": "exteriorlighting",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-3751606",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "illuminated windows",
+            "_content": "illuminatedwindows",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-3055114",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "vertical living",
+            "_content": "verticalliving",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-445325",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "high density",
+            "_content": "highdensity",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-80402",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban planning",
+            "_content": "urbanplanning",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-9130146",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary urbanism",
+            "_content": "contemporaryurbanism",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-28173947",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "walkable neighborhood",
+            "_content": "walkableneighborhood",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-5960815",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "transit oriented",
+            "_content": "transitoriented",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-8523600",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "infill development",
+            "_content": "infilldevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-556393945",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "lot line development",
+            "_content": "lotlinedevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-24311463",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "narrow lot",
+            "_content": "narrowlot",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-41445",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban design",
+            "_content": "urbandesign",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-7375477",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street facade",
+            "_content": "streetfacade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-41206941",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "pedestrian scale",
+            "_content": "pedestrianscale",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-7162525",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "mixed income",
+            "_content": "mixedincome",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-5287863",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern materials",
+            "_content": "modernmaterials",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-4701",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "architectural detail",
+            "_content": "architecturaldetail",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-15180",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "city lights",
+            "_content": "citylights",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-82250",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban renewal",
+            "_content": "urbanrenewal",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-64685195",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "waterfront neighborhood",
+            "_content": "waterfrontneighborhood",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-76459829",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "emerging neighborhood",
+            "_content": "emergingneighborhood",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-60199385",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "tech boom",
+            "_content": "techboom",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-21535",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "silicon valley",
+            "_content": "siliconvalley",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54963404337-17079",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "bay area",
+            "_content": "bayarea",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-134675",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "garage door",
+            "_content": "garagedoor",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54963404337-151304225",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "vertical fins",
+            "_content": "verticalfins",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/dalecruse/54963404337/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

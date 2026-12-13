@@ -1,0 +1,83 @@
+{
+  "org_contacts": [
+    {
+      "id": "graham-keough",
+      "name": "Graham Keough",
+      "title": "Principal Broker",
+      "org_name": "Pennant Investment Realty",
+      "bio": "Graham Keough has bought, sold and managed small apartment buildings in North and Northeast Portland for twelve years, most of them duplexes to fourplexes. He underwrites every listing's rent roll himself and walks buyers through the leases, the utility bills and the deferred maintenance before they write an offer.",
+      "email": "graham@pennantrealty.example",
+      "phone": "(503) 555-0147",
+      "website": "https://pennantrealty.example/",
+      "linkedin": "https://linkedin.com/in/grahamkeough.example/",
+      "address": {
+        "street": "2210 N Lombard Street",
+        "city": "Portland",
+        "state": "OR",
+        "postal": "97217",
+        "latitude": 45.57684,
+        "longitude": -122.6894418
+      },
+      "headshot": {
+        "id": "contact:graham-keough:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-graham.jpg",
+          "name": "headshot-graham.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:graham-keough:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-pennant-dark.png",
+          "name": "logo-pennant-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:graham-keough:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-pennant-light.png",
+          "name": "logo-pennant-light.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

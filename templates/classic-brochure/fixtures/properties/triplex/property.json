@@ -1,0 +1,740 @@
+{
+  "listing_intent": "for_sale",
+  "description": "A 1948 one-storey triplex on a quiet University Park street in North Portland: three two-bedroom flats under one hipped roof, each with its own front door and brick chimney. Units A and B are renovated, with granite-topped kitchens open to their living rooms, laminate wood floors and refreshed baths; Unit A, the west end unit, adds a frosted-glass second bedroom, a washer and dryer and a sliding door to its patio. Unit C, the east end unit, is let month-to-month below market. All three are leased, tenants pay their own electric, and the University of Portland and the shops on N Lombard Street are a few blocks away.",
+  "site_url": "https://5241princeton.example",
+  "address": {
+    "street": "5241 N Princeton Street",
+    "city": "Portland",
+    "state": "OR",
+    "postal": "97203",
+    "latitude": 45.57838,
+    "longitude": -122.72525
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of a one-story building from the street, taken outdoors in daylight under a partly cloudy sky. The building has tan horizontal siding with dark trim, a dark shingled hipped roof and three brick chimneys. Three front doors, two dark and one red, each sit under a small roof overhang, reached by short steps with black iron railings. Shrubs, roses and irises grow along the front, and a sloped lawn with two sets of concrete steps leads down to the sidewalk and the street. Three blurred patches beside the doors hide whatever was mounted there. A wide landscape shot taken from across the street at a slight angle, with the asphalt street in the foreground and no people in view.",
+        "width": 2000,
+        "height": 1536,
+        "original": {
+          "width": 2000,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-living.jpg",
+        "name": "a-living.jpg",
+        "alt": null,
+        "account": "A photograph of an empty open living area and kitchen, taken indoors in daylight. A light wood-look plank floor fills the lower half of the frame. On the left, a white half wall with a speckled stone-look counter ledge on a black post separates the kitchen, which has gray painted cabinets, a black refrigerator, a black dishwasher, a side window with blinds, two pendant lights and a track light. On the right, a glass sliding door with vertical blinds opens onto an outdoor space with a brick wall and a black metal fence. A ceiling fan with lights hangs at the right, and white baseboard heaters run along the walls. A portrait shot at eye level from across the room, unfurnished, with no people in view.",
+        "width": 1328,
+        "height": 2048,
+        "original": {
+          "width": 1328,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-living-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-living-kitchen.jpg",
+        "name": "a-living-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an empty room facing a kitchen half wall, taken indoors in daylight. A light wood-look plank floor fills the lower half of the frame. A white half wall topped with a speckled stone-look counter ledge, supported at its end by a black post, separates the room from a kitchen with gray painted cabinets, a black refrigerator and a side window with blinds. Two pendant lights and a track light hang above the counter. White baseboard heaters run along the gray walls. A portrait shot at eye level, unfurnished, with no people in view.",
+        "width": 1331,
+        "height": 2047,
+        "original": {
+          "width": 1331,
+          "height": 2047
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-kitchen-bar",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-kitchen-bar.jpg",
+        "name": "a-kitchen-bar.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen seen from beside a half wall, taken indoors in daylight. A white half wall with a speckled stone-look counter ledge and a black support post stands in the foreground on a light wood-look plank floor. Behind it are gray painted upper and lower cabinets with long metal handles, a black refrigerator, a black range and a dark countertop. Two pendant lights and a track light hang from the ceiling, and a white baseboard heater runs along the gray wall. A portrait shot at eye level, unfurnished, with no people in view.",
+        "width": 1340,
+        "height": 2047,
+        "original": {
+          "width": 1340,
+          "height": 2047
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-kitchen.jpg",
+        "name": "a-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen seen over a counter, taken indoors in daylight. A speckled gray-and-white stone-look counter ledge runs across the foreground. Behind it, gray painted upper and lower cabinets with grooved doors and long metal handles line two walls around a black refrigerator, a black electric range, a black dishwasher and a stainless sink set in a gray speckled countertop below a window with blinds. Two metal pendant lights and a three-head track light hang from the ceiling. A landscape shot at eye level, empty, with no people in view.",
+        "width": 2047,
+        "height": 1341,
+        "original": {
+          "width": 2047,
+          "height": 1341
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-kitchen-wide",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-kitchen-wide.jpg",
+        "name": "a-kitchen-wide.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen wall, taken indoors in daylight. Gray painted upper and lower cabinets with grooved doors and long metal handles wrap an L-shaped corner. A black refrigerator, a black electric range with a black hood above it, a stainless sink in a gray speckled countertop and a black dishwasher stand in a row. A window with white blinds is at the right edge, and a strip of light wood-look floor shows at the bottom. A landscape shot straight on at eye level, empty, with no people in view.",
+        "width": 2047,
+        "height": 1316,
+        "original": {
+          "width": 2047,
+          "height": 1316
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-bedroom-2.jpg",
+        "name": "a-bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty room with a frosted-panel enclosure, taken indoors in daylight. On the right, a wall of translucent frosted panels in a metal frame, open above with a row of empty frames, encloses a space whose ceiling fan and window blinds show through the top. On the left, a gray wall leads to a short hallway with two dark doors, one with a deadbolt. A light wood-look plank floor fills the lower third of the frame. A landscape shot at eye level, unfurnished, with no people in view.",
+        "width": 2047,
+        "height": 1391,
+        "original": {
+          "width": 2047,
+          "height": 1391
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-bedroom.jpg",
+        "name": "a-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of an empty bedroom, taken indoors in daylight. Two pairs of white sliding closet doors fill the right wall. A tall narrow window with white blinds in the left corner looks onto green leaves. The walls are pale gray, the floor is beige carpet, and a white baseboard heater runs along the left wall. A landscape shot at eye level from a corner of the room, unfurnished, with no people in view.",
+        "width": 2047,
+        "height": 1376,
+        "original": {
+          "width": 2047,
+          "height": 1376
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-bedroom-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-bedroom-closet.jpg",
+        "name": "a-bedroom-closet.jpg",
+        "alt": null,
+        "account": "A photograph of an empty room with a closet, taken indoors in daylight. A white sliding closet door stands half open on the far wall, showing two white wire shelves inside. The walls are gray and a light switch is on the right wall. Brown-gray textured carpet fills the lower half of the frame. A portrait shot at eye level, unfurnished, with no people in view.",
+        "width": 1331,
+        "height": 2047,
+        "original": {
+          "width": 1331,
+          "height": 2047
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-bath.jpg",
+        "name": "a-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a bathtub and shower, taken indoors in daylight. A white tub sits below walls of small white square tile, with a chrome single-handle valve, a tub spout and a soap dish. A wide window with white blinds half lowered is set in the tiled wall above the tub, showing green leaves. Above it, exposed metal pipe runs along the ceiling to two shower heads, and a curved curtain rod spans the tub. The upper walls are painted gray. A portrait shot at eye level, empty, with no people in view.",
+        "width": 1361,
+        "height": 2048,
+        "original": {
+          "width": 1361,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "a-bath-vanity",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/a-bath-vanity.jpg",
+        "name": "a-bath-vanity.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom sink, taken indoors with lights on. A white oval sink with a brushed-nickel two-lever faucet is set in a gray speckled countertop with a matching backsplash. White square tile runs above the backsplash on two walls up to a wide mirror, which reflects a gray wall, a dark door, a towel bar and a curved curtain rod. A towel ring and an outlet are on the left wall. A landscape detail shot from just above counter height, with no people in view.",
+        "width": 2048,
+        "height": 1361,
+        "original": {
+          "width": 2048,
+          "height": 1361
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-kitchen.jpg",
+        "name": "b-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen seen over a counter, taken indoors with two pendant lights and a track light on. A speckled gray-and-white stone-look counter with a stainless sink and a chrome faucet fills the foreground. Behind it stand a black electric range with a black hood above it, a short stretch of gray speckled countertop over a gray flat-panel cabinet, and a black refrigerator, with two gray flat-panel upper cabinets with bar handles above the range and counter. The walls are gray. A landscape shot at eye level, empty, with no people in view.",
+        "width": 2047,
+        "height": 1393,
+        "original": {
+          "width": 2047,
+          "height": 1393
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-kitchen-peninsula",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-kitchen-peninsula.jpg",
+        "name": "b-kitchen-peninsula.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen with a peninsula, taken indoors with two pendant lights on. A peninsula with a speckled gray-and-white stone-look countertop, a stainless sink and a chrome faucet fills the foreground and right half. Behind it are a black electric range with a black hood, a gray flat-panel base cabinet with a gray speckled countertop, a black refrigerator and two gray flat-panel upper cabinets with bar handles. The walls are gray. A landscape shot at eye level, empty, with no people in view.",
+        "width": 2048,
+        "height": 1378,
+        "original": {
+          "width": 2048,
+          "height": 1378
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-kitchen-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-kitchen-living.jpg",
+        "name": "b-kitchen-living.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen peninsula opening onto a room beyond, taken indoors with two pendant lights on. A peninsula with a speckled gray-and-white stone-look countertop, a stainless sink, gray flat-panel cabinets with bar handles and a black dishwasher fills the lower left. Beyond it, an empty room with a light wood-look plank floor and gray walls has exposed conduit along one wall and a wall of gray panels with upper glass panes at the far end. Two metal pendant lights hang over the counter. A portrait shot at eye level, unfurnished, with no people in view.",
+        "width": 1348,
+        "height": 2048,
+        "original": {
+          "width": 1348,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-kitchen-range",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-kitchen-range.jpg",
+        "name": "b-kitchen-range.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen range seen across a sink, taken indoors with pendant lights and a track light on. A speckled gray-and-white stone-look countertop and a stainless sink with a chrome faucet fill the foreground. Behind it stand a black electric range with coil burners under a black hood, a gray flat-panel base cabinet with a gray speckled countertop, and part of a black refrigerator, with two gray flat-panel upper cabinets above. A portrait shot at eye level, empty, with no people in view.",
+        "width": 1361,
+        "height": 2048,
+        "original": {
+          "width": 1361,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-bedroom.jpg",
+        "name": "b-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of an empty bedroom, taken indoors in daylight. A white sliding closet door stands half open on the right, showing white wire shelves and a hanging rod inside. On the left, a dark door stands open to a hallway with a light wood-look floor, which leads to an open doorway into another carpeted room. The walls are pale gray, the floor is brown-gray textured carpet, and an exposed metal conduit runs across the ceiling. A portrait shot at eye level, unfurnished, with no people in view.",
+        "width": 1286,
+        "height": 2048,
+        "original": {
+          "width": 1286,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-bedroom-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-bedroom-closet.jpg",
+        "name": "b-bedroom-closet.jpg",
+        "alt": null,
+        "account": "A photograph of a closet, taken indoors in daylight. A white sliding closet door on the left stands open, showing a narrow closet with white wire shelves on a vertical white pole and a hanging rod. The walls are pale gray and an outlet is on the right wall. Brown-gray textured carpet covers the floor. A portrait shot at eye level, empty, with no people in view.",
+        "width": 1342,
+        "height": 2048,
+        "original": {
+          "width": 1342,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-bath.jpg",
+        "name": "b-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors in daylight. A gray vanity with a gray speckled countertop, a white oval sink and a brushed-metal two-lever faucet stands in the lower left beside a white toilet tank. White square tile runs halfway up the walls, and a wide mirror above it reflects a dark door, a towel ring and a light switch. A three-head track light is mounted on the wall above the mirror, and a towel ring and an outlet are on the left wall. A portrait shot from near the floor looking up, empty, with no people in view.",
+        "width": 1361,
+        "height": 2048,
+        "original": {
+          "width": 1361,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "b-bath-vanity",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/b-bath-vanity.jpg",
+        "name": "b-bath-vanity.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom sink, taken indoors in daylight and looking down. A white oval sink with a brushed-metal two-lever faucet is set in a gray speckled countertop with a matching backsplash, against white square tile. Below it a dark gray vanity has two doors with grooved trim and long metal handles, and a towel bar is mounted at the right. The floor is beige tile. A portrait detail shot from above, with no people in view.",
+        "width": 1361,
+        "height": 2048,
+        "original": {
+          "width": 1361,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-unit-a",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-unit-a.png",
+        "name": "plan-unit-a.png",
+        "alt": null,
+        "account": null,
+        "width": 1065,
+        "height": 1386,
+        "original": {
+          "width": 1065,
+          "height": 1386
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-unit-b",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-unit-b.png",
+        "name": "plan-unit-b.png",
+        "alt": null,
+        "account": null,
+        "width": 984,
+        "height": 1386,
+        "original": {
+          "width": 984,
+          "height": 1386
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "rent-roll",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/rent-roll.pdf",
+        "name": "rent-roll.pdf",
+        "account": "A one-page rent roll for “The Princeton Street Triplex”, a three-unit property.\nPage 1 holds a brokerage logo and the title, a table of the three units, an annualized summary, unit notes, a shaded note on units and utilities, and a contact footer.\nThe logo at the top left is a pennant flag in a square beside “Pennant” and “INVESTMENT REALTY · PORTLAND”; the top right reads “RENT ROLL”.\nThe Princeton Street Triplex\n5241 N Princeton Street, Portland, OR 97203 · Rent roll as of October 1, 2026\nUNIT | TYPE | SQ FT | TENANT SINCE | LEASE | CURRENT RENT | MARKET RENT | DEPOSIT\nUnit A | 2 bed / 1 bath | 860 | Aug 2024 | Lease to Jul 31, 2027 | $1,595 | $1,625 | $1,500\nUnit B | 2 bed / 1 bath | 820 | Dec 2025 | Lease to Nov 30, 2026 | $1,550 | $1,575 | $1,500\nUnit C | 2 bed / 1 bath | 890 | May 2017 | Month-to-month | $1,395 | $1,650 | $1,000\nTotal | 3 units | 2,570 | | | $4,540 | $4,850 | $4,000\nANNUALIZED\nScheduled rent, current (monthly × 12): $54,480\nScheduled rent at market (monthly × 12): $58,200\nLoss to lease: $3,720\nOccupancy: 3 of 3 units, 100%\nUNIT NOTES\nUnit A: End unit; in-unit washer and dryer; patio\nUnit B: Middle unit; renovated kitchen\nUnit C: End unit; original kitchen and bath\nEvery unit is a two-bedroom, one-bath flat on one level with its own entry. Tenants pay electric (Portland General Electric, separately metered); the owner pays water, sewer and garbage.\nCONTACTS\nGraham Keough · Principal Broker · (503) 555-0147 · graham@pennantrealty.example\nPennant Investment Realty · 2210 N Lombard Street, Portland, OR 97217",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 1,
+        "poster": null
+      }
+    },
+    {
+      "id": "offering-summary",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/offering-summary.pdf",
+        "name": "offering-summary.pdf",
+        "account": "A one-page offering summary for “The Princeton Street Triplex”, a three-unit property for sale.\nPage 1 holds a brokerage logo and the title, a wide photograph of the building, an offering line, pricing and property tables, an income and expenses table with a note, and a contact footer.\nThe logo at the top left is a pennant flag in a square beside “Pennant” and “INVESTMENT REALTY · PORTLAND”; the top right reads “OFFERING SUMMARY”.\nThe Princeton Street Triplex\n5241 N Princeton Street, Portland, OR 97203 · University Park\nThe photograph shows a one-story building with tan siding, a dark hipped roof, three brick chimneys and three front doors, seen from the street across a sloped lawn.\nOffered at $725,000 — three two-bedroom flats in a 1948 one-storey triplex, fully leased.\nPRICING\nPrice: $725,000\nPrice per unit: $241,667\nPrice per square foot: $282.10\nCurrent cap rate: 4.71%\nPro forma cap rate: 5.21%\nGross rent multiplier: 13.31\nPROPERTY\nUnits: 3\nUnit mix: 3 × 2 bed / 1 bath\nNet rentable area: 2,570 SF\nSF per unit: 857\nYear built: 1948\nLot: 5,000 SF (0.11 acres)\nZoning: R2.5\nParcel: R168440\nINCOME AND EXPENSES\n| CURRENT | PRO FORMA\nScheduled rent | $54,480 | $58,200\nVacancy (3%) | ($1,634) | ($1,746)\nEffective gross income | $52,846 | $56,454\nProperty taxes (2025–26) | $6,980 | $6,980\nInsurance | $2,160 | $2,160\nWater and sewer | $4,320 | $4,320\nGarbage and recycling | $1,020 | $1,020\nRepairs and maintenance | $2,700 | $2,700\nLandscaping | $780 | $780\nReserves | $750 | $750\nTotal expenses | $18,710 | $18,710\nNet operating income | $34,136 | $37,744\nPro forma lifts each unit to its market rent at turnover, Unit C's month-to-month tenancy first; expenses held at current. Taxes from the 2025–26 statement; utilities and repairs from the seller's trailing twelve months.\nCONTACTS\nGraham Keough · Principal Broker · (503) 555-0147 · graham@pennantrealty.example\nPennant Investment Realty · 2210 N Lombard Street, Portland, OR 97217",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 1,
+        "poster": null
+      }
+    },
+    {
+      "id": "fact-sheet",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/fact-sheet.pdf",
+        "name": "fact-sheet.pdf",
+        "account": "A one-page property fact sheet for “The Princeton Street Triplex”, a three-unit property.\nPage 1 holds a brokerage logo and the title, label-and-value tables for the site and building, the systems and the units, a bulleted list of updates, a neighborhood paragraph and a contact footer; it carries no photograph.\nThe logo at the top left is a pennant flag in a square beside “Pennant” and “INVESTMENT REALTY · PORTLAND”; the top right reads “PROPERTY FACT SHEET”.\nThe Princeton Street Triplex\n5241 N Princeton Street, Portland, OR 97203\nSITE AND BUILDING\nParcel ID: R168440 (state ID 1N1E07DC 06700)\nZoning: R2.5, residential; three units permitted\nLot: 5,000 SF (0.11 acres), 50 × 100 ft\nYear built: 1948\nBuilding: One storey over a crawlspace, wood frame with lap siding\nNet rentable area: 2,570 SF across 3 units\nRoof: Composition shingle, hipped, replaced 2019\nParking: Driveway for two cars; street parking\nSYSTEMS\nHeat: Electric baseboard in every room\nHot water: One electric tank per unit\nElectric: Separately metered, paid by tenants\nWater, sewer, garbage: One account, paid by the owner\nLaundry: Washer and dryer in Unit A\nTHE UNITS\nUnit A: 2 bed, 1 bath, 860 SF\nUnit B: 2 bed, 1 bath, 820 SF\nUnit C: 2 bed, 1 bath, 890 SF\nUPDATES\nUnits A and B: kitchens with granite counters, black appliances and a dishwasher; laminate wood floors; new bath vanities and tile\nUnit A: frosted-glass wall to the second bedroom; sliding patio door\nExterior paint 2022\nRoof 2019\nNEIGHBORHOOD\nUniversity Park in North Portland, on a quiet street of mid-century plexes and bungalows a few blocks from the University of Portland and the shops on N Lombard Street.\nCONTACTS\nGraham Keough · Principal Broker · (503) 555-0147 · graham@pennantrealty.example\nPennant Investment Realty · 2210 N Lombard Street, Portland, OR 97217",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 1,
+        "poster": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "a-living"
+    },
+    {
+      "media": "a-living-kitchen"
+    },
+    {
+      "media": "a-kitchen-bar"
+    },
+    {
+      "media": "a-kitchen"
+    },
+    {
+      "media": "a-kitchen-wide"
+    },
+    {
+      "media": "a-bedroom-2"
+    },
+    {
+      "media": "a-bedroom"
+    },
+    {
+      "media": "a-bedroom-closet"
+    },
+    {
+      "media": "a-bath"
+    },
+    {
+      "media": "a-bath-vanity"
+    },
+    {
+      "media": "b-kitchen"
+    },
+    {
+      "media": "b-kitchen-peninsula"
+    },
+    {
+      "media": "b-kitchen-living"
+    },
+    {
+      "media": "b-kitchen-range"
+    },
+    {
+      "media": "b-bedroom"
+    },
+    {
+      "media": "b-bedroom-closet"
+    },
+    {
+      "media": "b-bath"
+    },
+    {
+      "media": "b-bath-vanity"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-unit-a"
+    },
+    {
+      "media": "plan-unit-b"
+    }
+  ],
+  "property_documents": [
+    {
+      "media": "offering-summary"
+    },
+    {
+      "media": "fact-sheet"
+    },
+    {
+      "media": "rent-roll"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_a",
+      "label": "Unit A",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 860,
+      "price": "Leased at $1,595/mo",
+      "amenities": [
+        "End unit",
+        "In-unit washer and dryer",
+        "Patio"
+      ],
+      "floor_plans": [
+        {
+          "id": "plan-unit-a",
+          "image": {
+            "media": "plan-unit-a"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "a-living"
+        },
+        {
+          "media": "a-living-kitchen"
+        },
+        {
+          "media": "a-kitchen-bar"
+        },
+        {
+          "media": "a-kitchen"
+        },
+        {
+          "media": "a-kitchen-wide"
+        },
+        {
+          "media": "a-bedroom-2"
+        },
+        {
+          "media": "a-bedroom"
+        },
+        {
+          "media": "a-bedroom-closet"
+        },
+        {
+          "media": "a-bath"
+        },
+        {
+          "media": "a-bath-vanity"
+        }
+      ]
+    },
+    {
+      "id": "unit_b",
+      "label": "Unit B",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 820,
+      "price": "Leased at $1,550/mo",
+      "amenities": [
+        "Renovated kitchen"
+      ],
+      "floor_plans": [
+        {
+          "id": "plan-unit-b",
+          "image": {
+            "media": "plan-unit-b"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "b-kitchen"
+        },
+        {
+          "media": "b-kitchen-peninsula"
+        },
+        {
+          "media": "b-kitchen-living"
+        },
+        {
+          "media": "b-kitchen-range"
+        },
+        {
+          "media": "b-bedroom"
+        },
+        {
+          "media": "b-bedroom-closet"
+        },
+        {
+          "media": "b-bath"
+        },
+        {
+          "media": "b-bath-vanity"
+        }
+      ]
+    },
+    {
+      "id": "unit_c",
+      "label": "Unit C",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 890,
+      "price": "Month-to-month at $1,395/mo",
+      "amenities": [
+        "End unit"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "graham-keough"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-5038-n-vanderbilt",
+      "price": 745000,
+      "sale_date": "2026-05-11",
+      "beds": 6,
+      "baths": 6,
+      "sqft": 2698,
+      "address": {
+        "street": "5038 N Vanderbilt Street",
+        "city": "Portland",
+        "state": "OR",
+        "postal": "97203",
+        "latitude": 45.581748,
+        "longitude": -122.720218
+      }
+    },
+    {
+      "id": "comp-7555-n-portsmouth",
+      "price": 817000,
+      "sale_date": "2026-09-09",
+      "beds": 8,
+      "baths": 4,
+      "sqft": 3576,
+      "address": {
+        "street": "7555 N Portsmouth Avenue",
+        "city": "Portland",
+        "state": "OR",
+        "postal": "97203",
+        "latitude": 45.583124,
+        "longitude": -122.724125
+      }
+    },
+    {
+      "id": "comp-9533-n-leonard",
+      "price": 555000,
+      "sale_date": "2026-04-03",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1792,
+      "address": {
+        "street": "9533 N Leonard Street",
+        "city": "Portland",
+        "state": "OR",
+        "postal": "97203",
+        "latitude": 45.595894,
+        "longitude": -122.757846
+      }
+    },
+    {
+      "id": "comp-5420-ne-13th",
+      "price": 625000,
+      "sale_date": "2025-12-18",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1600,
+      "address": {
+        "street": "5420 NE 13th Avenue",
+        "city": "Portland",
+        "state": "OR",
+        "postal": "97211",
+        "latitude": 45.562495,
+        "longitude": -122.651851
+      }
+    }
+  ]
+}

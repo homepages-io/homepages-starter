@@ -1,0 +1,325 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-07",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "48057276021"
+  },
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "48057276021",
+      "secret": "bc25e9e889",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1560456014",
+      "isfavorite": 0,
+      "license": "4",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "5e732865be",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "167460542@N02",
+        "username": "Sightline Institute",
+        "realname": "Sightline Housing Solutions Photo Library",
+        "location": "",
+        "iconserver": "7886",
+        "iconfarm": 8,
+        "path_alias": "sightline_middle_housing",
+        "noindexfollow": 0,
+        "ispro": 0,
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Portland Triplex"
+      },
+      "description": {
+        "_content": "Missing middle homes, like ADUs, backyard cottages, mother-in-law suites, duplexes, triplexes, low-rise apartments or townhouses, have long fit into urban neighborhoods, often providing more affordable rental and purchase options than single, detached houses. \n\nSightline Institute Middle Homes Photo Library: <a href=\"http://www.sightline.org\" rel=\"noreferrer nofollow\">www.sightline.org</a>.\n\n<a href=\"http://creativecommons.org/licenses/by/4.0/\" rel=\"noreferrer nofollow\"></a>This work by <a href=\"www.sightline.org/urbanism\" rel=\"noreferrer nofollow\">Sightline Institute Modest Middle Homes Library</a> is licensed under a <a href=\"http://creativecommons.org/licenses/by/4.0/\" rel=\"noreferrer nofollow\">Creative Commons Attribution 4.0 International License</a>."
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1560456014",
+        "taken": "2019-04-01 00:00:00",
+        "takengranularity": 4,
+        "takenunknown": "0",
+        "lastupdate": "1563393933"
+      },
+      "views": "1400",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "167440194-48057276021-115568",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Triplex",
+            "_content": "triplex",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-1635",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Portland",
+            "_content": "portland",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-28313003",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "missingmiddle",
+            "_content": "missingmiddle",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-5744378",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "@Sightline",
+            "_content": "sightline",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-476513596",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "middlehomes",
+            "_content": "middlehomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-3203253",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "affordability",
+            "_content": "affordability",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-335158372",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "gentledensity",
+            "_content": "gentledensity",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-31959132",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "infillhomes",
+            "_content": "infillhomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-476517061",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "gentleinfill",
+            "_content": "gentleinfill",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-18772",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Housing",
+            "_content": "housing",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-478498347",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Missing Middle Homes",
+            "_content": "missingmiddlehomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-7159290",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Upzoning",
+            "_content": "upzoning",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-478499202",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Modest Middle Housing",
+            "_content": "modestmiddlehousing",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-11210948",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Affordable Homes",
+            "_content": "affordablehomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-709",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "home",
+            "_content": "home",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-397",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "House",
+            "_content": "house",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-475106547",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "middlehousing",
+            "_content": "middlehousing",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-155379",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Affordable Housing",
+            "_content": "affordablehousing",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-397427",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "affordable",
+            "_content": "affordable",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-963868",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "multi-family",
+            "_content": "multifamily",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-10156724",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Upzone",
+            "_content": "upzone",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-478700072",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Gentle Infill Homes",
+            "_content": "gentleinfillhomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-478690331",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "Modest Middle Homes",
+            "_content": "modestmiddlehomes",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          },
+          {
+            "id": "167440194-48057276021-2692435",
+            "author": "167460542@N02",
+            "authorname": "Sightline Institute",
+            "raw": "multiunit",
+            "_content": "multiunit",
+            "author_name": "Sightline Institute",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/sightline_middle_housing/48057276021/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

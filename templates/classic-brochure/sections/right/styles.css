@@ -1,0 +1,18 @@
+/* css-reason: the DOM Mapbox GL JS builds at runtime in the PlacesMap island's mount (its
+ * canvas and control container), which the class scanner never sees. These rules replace
+ * `mapbox-gl/dist/mapbox-gl.css`, not imported: its motion would fail `rendered-no-motion`
+ * for the whole template, so only the placement the engine needs is reproduced. */
+
+.places-map__canvas {
+  overflow: hidden;
+}
+.places-map__canvas .mapboxgl-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Built even with every control off; unstyled it would sit over the map. */
+.places-map__canvas .mapboxgl-control-container {
+  display: none;
+}

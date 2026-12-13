@@ -1,0 +1,134 @@
+{
+  "$comment": "The licence record of one Wikimedia Commons file, captured the day it was downloaded: the response of the Commons API's imageinfo query for the file page, whose `sha1` is the SHA-1 of the bytes downloaded and whose `extmetadata.LicenseShortName` is the licence the page states.",
+  "captured": "2026-10-06",
+  "request": {
+    "api": "https://commons.wikimedia.org/w/api.php",
+    "action": "query",
+    "prop": "imageinfo",
+    "titles": "File:Apartment building lobby.jpg"
+  },
+  "license": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "normalized": [
+        {
+          "from": "File:Apartment_building_lobby.jpg",
+          "to": "File:Apartment building lobby.jpg"
+        }
+      ],
+      "pages": {
+        "101219151": {
+          "pageid": 101219151,
+          "ns": 6,
+          "title": "File:Apartment building lobby.jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2021-03-08T07:01:13Z",
+              "user": "Sdkb",
+              "size": 4000872,
+              "width": 4608,
+              "height": 3456,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Apartment_building_lobby.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Apartment_building_lobby.jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=101219151",
+              "sha1": "f5bf5ee0c4c0348ec16dd71f3b06f68202934c50",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2021-03-08 07:01:13",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Apartment building lobby",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Apartment buildings in Washington, D.C.|Self-published work|Files with coordinates missing SDC location of creation|Images taken by Sdkb|Lobbies in the United States",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "GPSLatitude": {
+                  "value": "38.879435",
+                  "source": "commons-desc-page"
+                },
+                "GPSLongitude": {
+                  "value": "-77.005569",
+                  "source": "commons-desc-page"
+                },
+                "GPSMapDatum": {
+                  "value": "WGS-84",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Lobby of a contemporary apartment building in Washington, D.C.",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2019-07-14 18:40:52",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sdkb\" title=\"User:Sdkb\">Sdkb</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

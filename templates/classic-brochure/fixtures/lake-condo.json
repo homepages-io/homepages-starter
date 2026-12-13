@@ -1,0 +1,297 @@
+{
+  "instances": [
+    {
+      "instance_id": "flap-1",
+      "slots": {
+        "title": "A ground-floor lake condo on a quiet cove of Lake Martin.",
+        "paragraph": "Three bedrooms and three baths sit around an open living and dining room with a granite breakfast bar, and a covered patio opens straight onto the water. The primary suite has its own door to the patio, a soaking tub and a walk-in shower.\n\nA deeded boat slip waits a short walk down the lawn, and the association keeps the pool, the beach and the piers.",
+        "specs": [
+          {
+            "id": "bed-bath",
+            "spec": "bed-bath",
+            "figure": "3 / 3"
+          },
+          {
+            "id": "interior",
+            "spec": "interior",
+            "figure": "1,518"
+          },
+          {
+            "id": "outdoor",
+            "spec": "outdoor",
+            "figure": "Covered lakeside patio"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "back-1",
+      "slots": {
+        "contacts": [
+          {
+            "bio": "Sells lake homes around StillWaters, and shows waterfront listings from the water as often as from the road."
+          },
+          {
+            "bio": "Twenty years appraising lake property in Tallapoosa County; he prices each listing and sees it to closing."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "heroPhoto": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a three-story apartment or condominium building, taken outdoors in daylight under a blue sky. The building has a tan stucco ground floor and walls, tan shingle siding in three front-facing gables, a dark shingle roof, and columned covered walkways with dark metal railings on each floor. Open exterior stairways climb the two end wings. A stone path leads between rounded shrubs and two lamp posts to a ground-floor passage at the centre. A dark golf cart is parked in a marked space in an asphalt lot on the right. A large letter “E” is mounted on the building's centre between the upper floors, and the parking spaces are painted “E 302” and “E 301”. A wide landscape shot taken from across a broad asphalt drive, which fills the lower half of the frame, with the building centred and no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "tagline": "A ground-floor condo with a deeded boat slip on a quiet cove of Lake Martin."
+      }
+    },
+    {
+      "instance_id": "left-1",
+      "slots": {
+        "lead": {
+          "url": "media/living-dining.jpg",
+          "name": "living-dining.jpg",
+          "alt": null,
+          "account": "A photograph of an open living and dining room with a kitchen beyond, taken indoors with ceiling and lamp lights on. In the foreground a wooden chest coffee table sits on a gray patterned rug between a striped armchair and a white slipcovered sofa, with a television on a white cabinet at the left. Behind them a wooden dining table with six upholstered chairs stands under a lantern-style chandelier. At the back a kitchen with wood cabinets, a stainless steel refrigerator and microwave, and a dark countertop raised bar with stools. Doors and a hallway open off the left wall, and framed artwork hangs on the walls. A wooden-bladed ceiling fan hangs in the foreground. A wide landscape shot at eye level straight through the room toward the kitchen, furnished, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "wide": {
+          "url": "media/living-dining.jpg",
+          "name": "living-dining.jpg",
+          "alt": null,
+          "account": "A photograph of an open living and dining room with a kitchen beyond, taken indoors with ceiling and lamp lights on. In the foreground a wooden chest coffee table sits on a gray patterned rug between a striped armchair and a white slipcovered sofa, with a television on a white cabinet at the left. Behind them a wooden dining table with six upholstered chairs stands under a lantern-style chandelier. At the back a kitchen with wood cabinets, a stainless steel refrigerator and microwave, and a dark countertop raised bar with stools. Doors and a hallway open off the left wall, and framed artwork hangs on the walls. A wooden-bladed ceiling fan hangs in the foreground. A wide landscape shot at eye level straight through the room toward the kitchen, furnished, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoA": {
+          "url": "media/kitchen.jpg",
+          "name": "kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen, taken indoors with ceiling lights on. Wood cabinets with raised panels line the walls around a stainless steel side-by-side refrigerator, a stainless microwave above an electric range and a tan tile backsplash laid in a diagonal pattern. A dark speckled stone countertop forms a long peninsula bar on white corbels in the foreground, with four wooden saddle stools. A white door stands between the cabinets. To the left a tiled hallway leads to a glass door with blinds and a window. A wide landscape shot taken from the end of the bar, lightly furnished with a paper towel holder on the counter, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoB": {
+          "url": "media/primary-bath-tub.jpg",
+          "name": "primary-bath-tub.jpg",
+          "alt": null,
+          "account": "A photograph of a bathroom tub and shower, taken indoors with lights on. A white oval jetted tub with a chrome faucet is set in a deck of beige tile in the foreground. To the right a corner shower with beige tile walls and a framed glass door stands, its glass reflecting a vanity and a three-globe light. White towels hang on a bar at the left, a framed painting of sailboats hangs above the tub, and a small boat-shaped wooden shelf stands on the tub deck. A landscape shot at eye level from beside the vanity, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoC": {
+          "url": "media/patio-seating.jpg",
+          "name": "patio-seating.jpg",
+          "alt": null,
+          "account": "A photograph of the outside of a ground-floor covered patio, taken outdoors in daylight. The patio sits under a wide stucco arch at the base of a multi-story building, with stacked stone columns and balconies with curved dark railings on the floors above. On the patio, dark wicker furniture with light cushions and blue pillows — a sofa, an armchair with an ottoman, a chair and a coffee table — stands on a blue rug over stone paving, in front of a glass sliding door that shows a lamp-lit living room inside. A framed map of a lake hangs on the patio wall. Water and trees show past the left edge of the patio. A concrete walk, low shrubs and pine-straw beds fill the foreground, with leafy branches at the upper left. A landscape shot at eye level from the lawn outside the patio, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoD": {
+          "url": "media/primary-bedroom.jpg",
+          "name": "primary-bedroom.jpg",
+          "alt": null,
+          "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A large carved dark-wood bed with tall turned posts and a white coverlet stands against the right wall between two wooden nightstands with white lamps. The floor is beige carpet, and the edge of a wooden dresser shows at the left. A wide glass sliding door under gray fabric shades opens onto a covered patio with a stone column and wall, a wicker chair and stone paving; beyond it are water, a boathouse, a dock and trees. A ceiling fan with wooden blades hangs from the white ceiling. A wide landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "middle-1",
+      "slots": {
+        "title": "A lake-side condo with its own boat slip.",
+        "description": "A ground-floor condo at Harbor Pointe, its covered patio opening straight onto a quiet cove of Lake Martin. Three bedrooms and three baths sit around an open living and dining room with a granite breakfast bar, and the primary suite has its own door to the patio, a soaking tub and a walk-in shower. No stairs between the car, the condo and the water.",
+        "features": [
+          {
+            "id": "patio",
+            "icon": "trees",
+            "title": "Covered Patio",
+            "description": "A covered patio straight onto the cove."
+          },
+          {
+            "id": "slip",
+            "icon": "sailboat",
+            "title": "Deeded Boat Slip",
+            "description": "A deeded slip a short walk down the lawn."
+          },
+          {
+            "id": "suite",
+            "icon": "bed-double",
+            "title": "Patio Primary Suite",
+            "description": "The primary suite opens straight onto the patio."
+          },
+          {
+            "id": "bar",
+            "icon": "chef-hat",
+            "title": "Granite Breakfast Bar",
+            "description": "A granite bar between the kitchen and dining room."
+          },
+          {
+            "id": "tub",
+            "icon": "bath",
+            "title": "Soaking Tub",
+            "description": "A soaking tub in the primary suite."
+          },
+          {
+            "id": "shower",
+            "icon": "shower-head",
+            "title": "Walk-In Shower",
+            "description": "A walk-in shower in the primary suite."
+          },
+          {
+            "id": "pool",
+            "icon": "waves-ladder",
+            "title": "Community Pool",
+            "description": "The association's pool, beach and piers."
+          },
+          {
+            "id": "views",
+            "icon": "mountain",
+            "title": "Lake Views",
+            "description": "The lake from the living room and patio."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "right-1",
+      "slots": {
+        "title": "On a quiet cove of Lake Martin.",
+        "cafes": [
+          {
+            "id": "poi_4",
+            "place_id": "ChIJqce8AudvjIgRw0eeJaEf5Lk",
+            "name": "Wake House",
+            "address": "7051 AL-49, Dadeville, AL 36853",
+            "lat": 32.74181,
+            "lng": -85.78678,
+            "distance_m": 3154,
+            "rating": 4.9,
+            "review_count": 134,
+            "type_label": "Coffee Shop",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "http://www.facebook.com/wakehouse",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Wake%20House%2C%207051%20AL-49%2C%20Dadeville%2C%20AL%2036853"
+          }
+        ],
+        "restaurants": [
+          {
+            "id": "poi_1",
+            "place_id": "ChIJBTDairJvjIgR1BaXGkP07Kc",
+            "name": "Prime Steakhouse",
+            "address": "797 Moonbrook Dr, Dadeville, AL 36853",
+            "lat": 32.74653,
+            "lng": -85.80458,
+            "distance_m": 1672,
+            "rating": 4.6,
+            "review_count": 84,
+            "type_label": "Steak House",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "https://m.facebook.com/61561508211112/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Prime%20Steakhouse%2C%20797%20Moonbrook%20Dr%2C%20Dadeville%2C%20AL%2036853"
+          }
+        ],
+        "parks": [
+          {
+            "id": "poi_2",
+            "place_id": "ChIJGQt-zSFpjIgRQt9Bxq5Maio",
+            "name": "Stillwaters Moonbrook Park",
+            "address": "2129 Moonbranch Dr, Dadeville, AL 36853",
+            "lat": 32.75426,
+            "lng": -85.7934,
+            "distance_m": 3009,
+            "rating": 4.5,
+            "review_count": 10,
+            "type_label": "Park",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Stillwaters%20Moonbrook%20Park%2C%202129%20Moonbranch%20Dr%2C%20Dadeville%2C%20AL%2036853"
+          }
+        ],
+        "shops": [
+          {
+            "id": "poi_6",
+            "place_id": "ChIJkz-fMW1vjIgRmu2clTXjX2o",
+            "name": "Jim's Pharmacy at the Lake",
+            "address": "6378 AL-49, Dadeville, AL 36853",
+            "lat": 32.75152,
+            "lng": -85.78605,
+            "distance_m": 3478,
+            "rating": 4.8,
+            "review_count": 41,
+            "type_label": "Pharmacy",
+            "website_uri": "http://www.jimsatthelake.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Jim's%20Pharmacy%20at%20the%20Lake%2C%206378%20AL-49%2C%20Dadeville%2C%20AL%2036853",
+            "summary": "A locally owned pharmacy on Highway 49, open since 2016, offering prescriptions, compounding, vitamins and supplements, and local delivery."
+          }
+        ],
+        "transit": [],
+        "culture": [
+          {
+            "id": "poi_10",
+            "place_id": "ChIJU9MCAcNvjIgR5sFxNTMIJnc",
+            "name": "Dadeville Performing Arts Center",
+            "address": "128 N Broadnax St, Dadeville, AL 36853",
+            "lat": 32.83117,
+            "lng": -85.76352,
+            "distance_m": 11492,
+            "rating": 5,
+            "review_count": 5,
+            "type_label": "Non-Profit Organization",
+            "website_uri": "https://dadevilleperformingartscenter.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Dadeville%20Performing%20Arts%20Center%2C%20128%20N%20Broadnax%20St%2C%20Dadeville%2C%20AL%2036853",
+            "summary": "A nonprofit downtown venue that brings the Dadeville and Lake Martin community together through concerts, music classes and community ensembles."
+          }
+        ]
+      }
+    }
+  ]
+}

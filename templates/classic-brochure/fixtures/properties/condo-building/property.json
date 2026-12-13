@@ -1,0 +1,1377 @@
+{
+  "listing_intent": "for_sale",
+  "description": "618 Twentieth is a six-storey building of eleven condominium residences in Dogpatch, its black sawtooth façade stepping up 20th Street toward the bay. Studios, one-bedrooms and two- and three-bedroom flats fill floors two to four; two penthouses span the top two floors under the stepped roof, their upper bedrooms tucked beneath its slope. Residents share a lobby lounge with a see-through fireplace, a roof lounge with a kitchen and a deck, and a garage. Crane Cove Park, the Pier 70 waterfront and the T Third light rail are all within a five-minute walk.",
+  "site_url": "https://618twentieth.example",
+  "address": {
+    "street": "618 20th Street",
+    "city": "San Francisco",
+    "state": "CA",
+    "postal": "94107",
+    "latitude": 37.760712,
+    "longitude": -122.38799
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the street front of a six-storey building, taken outdoors at dusk. The building's upper floors are a black facade of tall narrow windows in vertical bays whose tops step up from left to right in a sawtooth roofline; many windows are lit or curtained. The ground floor holds a glazed corner with a green light inside, a door, a white wall and a garage door, with young street trees along the sidewalk. A blue car is parked at the left; overhead wires and a wooden utility pole cross the frame at the left, and lower neighbouring buildings stand on both sides. A blurred patch covers part of the ground-floor glass and a figure by an orange post. A small blue sign by the door reads “Pay here” and “Pay by License Plate”. A portrait view from across the street at eye level, under a deep blue evening sky with the street in the foreground.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "facade-detail",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/facade-detail.jpg",
+        "name": "facade-detail.jpg",
+        "alt": null,
+        "account": "A photograph of the upper floors of a building's facade, taken outdoors at dusk. Tall narrow windows in black vertical bays fill the frame, their tops stepping up from left to right in a sawtooth roofline against a deep blue sky. Some windows glow warm with interior light, some show white curtains or blinds, and plants and lamps are visible inside a few. Overhead wires cross the sky at the upper left and the facade at the lower part, and treetops show along the bottom edge. A close, slightly upward view with the facade filling a nearly square frame.",
+        "width": 2048,
+        "height": 1934,
+        "original": {
+          "width": 2048,
+          "height": 1934
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lobby",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lobby.jpg",
+        "name": "lobby.jpg",
+        "alt": null,
+        "account": "A photograph of a building lobby lounge, taken indoors. A see-through gas fireplace with flames, set in a black base under a grey board-textured chimney mass, stands at the centre-left. Two orange wingback chairs and a round white side table sit at the left; two black wire-frame chairs with wooden legs and a round white table stand on a grey rug at the right. Clusters of black pendant lights hang from the ceiling. Behind the fireplace are a wall of wood and dark tile strips, a long counter with three desktop computers and stools, a large colourful painting, and glass-walled rooms with a lit exit sign; a white column and a lit ceiling cove stand at the right. A blurred patch covers part of the glass wall behind. A landscape view at eye level from low in the room, in mixed daylight from curtained windows at the left and warm interior light; furnished, with no people.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-living.jpg",
+        "name": "ph501-living.jpg",
+        "alt": null,
+        "account": "A photograph of a living room, taken indoors in bright daylight. A white L-shaped sofa with yellow, blue, patterned and black-and-white cushions faces a glass-and-steel coffee table on a grey, white and teal chevron rug. At the right, a linear fireplace with a bed of pebbles is set in a white surround with a mantel holding blue vases, below a framed black-and-white print of birch trees and two smaller framed prints; a grey armchair with a blue cushion stands in the right foreground. A large teal table lamp on a round black side table fills the left foreground. Tall windows with grey curtains look out onto houses under construction. A doorway with a white double door opens at the far right. A wide landscape view at eye level from a corner; furnished and staged, with no people.",
+        "width": 2048,
+        "height": 1263,
+        "original": {
+          "width": 2048,
+          "height": 1263
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-fireplace",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-fireplace.jpg",
+        "name": "ph501-fireplace.jpg",
+        "alt": null,
+        "account": "A detail photograph of a fireplace, taken indoors in daylight. A white box surround with a projecting mantel shelf frames a black linear firebox at the lower right, its floor a bed of rounded grey and cream pebbles on glittering amber glass, with a black grille below; the glass front reflects a striped rug. Grey wall and white baseboard show at the left and a strip of wood floor along the bottom. A close landscape view from above at an angle, with the surround filling most of the frame; no flame is lit.",
+        "width": 2048,
+        "height": 1382,
+        "original": {
+          "width": 2048,
+          "height": 1382
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-dining.jpg",
+        "name": "ph501-dining.jpg",
+        "alt": null,
+        "account": "A photograph of a dining area, taken indoors in daylight. A round white pedestal table set with grey placemats, plates, teal napkins in wooden rings and wine glasses stands in a shallow bay of three tall white windows with grey curtains, looking out onto trees and a house. Four grey upholstered chairs on wooden legs and one clear acrylic armchair surround it, under a brass chandelier of glass globes. Teal glass decanters, tall teal and grey sculptural vases and a white-and-teal pierced bowl stand on a dark sideboard under the window. Pairs of framed abstract prints hang on the grey walls either side, with a floor lamp and part of a grey sofa at the left and the edge of a striped rug at the right. Dark wood floor. A symmetrical landscape view at eye level, staged, with sunlight falling across the floor.",
+        "width": 2048,
+        "height": 1285,
+        "original": {
+          "width": 2048,
+          "height": 1285
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-kitchen.jpg",
+        "name": "ph501-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen, taken indoors in daylight. Dark brown shaker-style cabinets run along two walls under white crown moulding, with a backsplash of grey, white and blue glass mosaic strips, a stainless chimney range hood over a gas cooktop, and a sink under a window with a grey valance. A stainless French-door refrigerator and a stacked stainless wall oven and microwave stand at the left. A white-topped island with a dark cabinet base and three white bar stools fills the foreground, holding a metal bowl of yellow pears, a cutting board and books; three pendant lights with amber glass shades hang above it. A stair rail and handrail lead down at the left edge, and a glazed door to a balcony opens at the right. Dark wood floor. A wide landscape view at eye level from a corner; staged, with no people.",
+        "width": 2048,
+        "height": 1314,
+        "original": {
+          "width": 2048,
+          "height": 1314
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-stair",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-stair.jpg",
+        "name": "ph501-stair.jpg",
+        "alt": null,
+        "account": "A photograph of a stairway inside a home, taken in daylight. A straight flight with grey walls, a white-capped half-wall and a wooden handrail rises from lower left to upper right. A black ribbon-like metal sculpture stands on a dark grey cylindrical pedestal in the corner below the upper landing. An exposed brick wall in grey, tan and red tones lines a recessed passage at the right, lit by one ceiling light. A doorway at the left opens onto a room with a blue geometric patterned wall, and the corner of a framed black-and-white artwork shows at the top of the stair. A landscape view at eye level, with white and grey planes filling most of the frame.",
+        "width": 2048,
+        "height": 1296,
+        "original": {
+          "width": 2048,
+          "height": 1296
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-primary-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-primary-bedroom.jpg",
+        "name": "ph501-primary-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight. A bed with a tall white upholstered headboard, grey and white bedding and patterned cushions stands against a wall covered in pale grey-and-cream patterned wallpaper, flanked by two wood nightstands with white-shaded tripod lamps and two mirrors framed in bevelled glass squares. A silver ceiling light with many glass globes hangs above. At the right, a recess holds three tall white-framed windows with grey curtains, two pale grey swivel armchairs and a round glass side table with books. Dark wood floor. A landscape view at eye level from the foot of the bed toward a corner; furnished and staged, with the windows bright.",
+        "width": 2048,
+        "height": 1521,
+        "original": {
+          "width": 2048,
+          "height": 1521
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-primary-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-primary-bath.jpg",
+        "name": "ph501-primary-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors in daylight. A long vanity with brown wood shaker cabinets and a speckled grey-and-white stone counter holds two undermount sinks with brushed-nickel faucets, a tray of toiletries and a tall vase of pussy-willow branches, under a wide mirror and a four-light brass wall fixture. A window with a white shade sits above the counter, looking out onto a white house and trees. White and grey towels hang on two bars on the grey wall below a framed grey landscape painting. A frameless glass shower enclosure with a brushed-nickel handle stands at the right, and the mirror reflects a tiled shower with a handheld shower head and body jets. Large grey floor tiles. One toiletry tube on the counter is labelled “DEAD SEA”. A landscape view at eye level along the vanity; staged, with no people.",
+        "width": 2048,
+        "height": 1338,
+        "original": {
+          "width": 2048,
+          "height": 1338
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-bedroom-2.jpg",
+        "name": "ph501-bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a small bedroom under a sloping ceiling, taken indoors in daylight. A bed with a dark grey upholstered headboard, white and grey pillows, a yellow cushion and a multicoloured triangle-patterned duvet stands at the right, where the ceiling slopes down. A yellow cord strung in a zigzag across the wall drops two bare-bulb pendant lights either side of the headboard. A window with white curtains is set in a recess at the back, above a dark grey wood dresser with a tripod table lamp, a small plant and picture frames. A large framed artwork leans on the left wall, a silver side table holds frames and a cup of pencils at the right, and a blue tufted ottoman sits at the lower right. Light carpet; a round flush ceiling light. A landscape view at eye level from the doorway corner; furnished and staged.",
+        "width": 2048,
+        "height": 1322,
+        "original": {
+          "width": 2048,
+          "height": 1322
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-bedroom-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-bedroom-3.jpg",
+        "name": "ph501-bedroom-3.jpg",
+        "alt": null,
+        "account": "A photograph of a child's bedroom under a sloping ceiling, taken indoors in daylight. A bed with a tall orange upholstered headboard, a quilt in bold orange, navy, blue, yellow, grey and white stripes, and plaid and striped pillows stands at the left. A low dark cube shelf unit runs beneath a wide white-framed window with a woven bamboo shade; its cubbies hold grey woven baskets, balls and a bicycle helmet, and its top holds glass jars of yellow and white balls, a picture frame and a water bottle. A table lamp, an alarm clock and frames stand on a nightstand behind the bed, and part of a blue chair and desk with blue headphones shows at the left edge. Trees and a neighbouring roof show through the window. Light carpet. A basketball is printed “Voit” and a volleyball “Spalding”. A landscape view at eye level; furnished and staged, with bright daylight.",
+        "width": 2048,
+        "height": 1648,
+        "original": {
+          "width": 2048,
+          "height": 1648
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "ph501-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/ph501-bath.jpg",
+        "name": "ph501-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors in daylight. A grey shaker-style vanity with a white counter, an undermount sink and brushed-nickel faucet and handles stands at the right under a frameless mirror, with a small window high above it. A tall glass cylinder of blue and orange bath sponges stands on the counter, and a teal towel hangs from a ring on the right wall beside the edge of a framed artwork. A white toilet sits at the left beside a tub with a white marble-look tile surround, a mosaic border strip and a shower curtain in orange, turquoise, grey and white blocks on a curved rod. The mirror reflects a doorway, a stair and a dark blue wall. A nearly square view at eye level; staged, with no people.",
+        "width": 2007,
+        "height": 2048,
+        "original": {
+          "width": 2007,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "r302-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/r302-kitchen.jpg",
+        "name": "r302-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an empty kitchen, taken indoors in daylight. Flat-front cabinets in a pale, horizontally grained wood finish run in an L along two walls under tan solid countertops, with a white textured tile backsplash. A stainless French-door refrigerator stands at the left, a stainless electric range sits under a stainless chimney hood in the corner, and a double stainless sink with a pull-down faucet sits under a large window looking out over rooftops, a pale blue house and trees. A dishwasher is at the right, and the edge of a light wood butcher-block table or island fills the lower right corner. A doorway at the far left opens onto a carpeted room. Light wood-look plank floor; recessed lights and a ceiling track light. A wide-angle landscape view at eye level from a corner; unfurnished and unstaged.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "r302-kitchen-window",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/r302-kitchen-window.jpg",
+        "name": "r302-kitchen-window.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen wall, taken indoors in daylight. A double stainless sink with a chrome pull-down faucet sits in a tan countertop under a large window with a white frame and a roller shade. Through the window are a flat roof, a pale blue house, trees, brick buildings and a building with a red roof under a cloudy blue sky. To the left, a stainless electric range with a lit digital display stands under a stainless chimney hood, against white textured tile; pale wood-grain flat-front cabinets flank both sides and a dishwasher shows at the lower right. A landscape view at eye level straight onto the window; empty and unstaged.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "r302-backsplash",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/r302-backsplash.jpg",
+        "name": "r302-backsplash.jpg",
+        "alt": null,
+        "account": "A detail photograph of a kitchen corner, taken indoors in daylight. Pale, horizontally grained flat-front upper and lower cabinets frame a white glossy tile backsplash with a raised woven pattern and three white electrical outlets. A tan solid countertop with a rounded corner meets a black glass cooktop and the control knobs of a stainless range at the lower right, with the underside of a stainless range hood at the upper right. A close landscape view at eye level, with cabinets and tile filling the frame; empty and unstaged.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "roof-lounge",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/roof-lounge.jpg",
+        "name": "roof-lounge.jpg",
+        "alt": null,
+        "account": "A photograph of a lounge on an upper floor, taken indoors at sunset. A corner of large windows with roller shades half drawn looks out over treetops and low rooftops toward a city skyline of tall towers, with the sun low at the right. A wooden spindle-back bench with patterned cushions, a round wood coffee table, a black-and-white sling chair, an orange upholstered rocking chair, a checked fabric pouf and a red side table are grouped on a dark blue patterned rug. Three faceted glass globe pendants hang above. At the left, a few steps with steel handrails lead up to a closed glass door through which a deck with woven outdoor seating shows. Potted plants stand by the windows and in the corners; the walls are dark green. A landscape view at eye level, furnished, with no people, in strong golden sunlight with lens flare.",
+        "width": 2048,
+        "height": 1366,
+        "original": {
+          "width": 2048,
+          "height": 1366
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lounge-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lounge-kitchen.jpg",
+        "name": "lounge-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a shared kitchen and dining room, taken indoors in warm late-day light. A long counter of stainless appliances — undercounter refrigerators, a range, a dishwasher and a wine cooler — with a dark countertop, a sink and a coffee maker runs along the back wall under white textured tile, with two open black metal shelf units holding colourful vases, plants and lamps. A long table with a pale glossy top and splayed plywood legs stands in front, with seven black-framed stools with black-and-white patterned cushions and a patterned bowl at its centre. Two large faceted glass pendant shades hang from the ceiling. A large wall-mounted television hangs on the right wall, which is covered in grey printed wallpaper striped with sunlight. A blurred patch covers an object on the counter. A wide landscape view at eye level from a corner, with no people.",
+        "width": 2048,
+        "height": 1339,
+        "original": {
+          "width": 2048,
+          "height": 1339
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lounge-table",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lounge-table.jpg",
+        "name": "lounge-table.jpg",
+        "alt": null,
+        "account": "A photograph of a shared kitchen, taken indoors in warm evening light, straight on across a long table. The table has a pale glossy top with a plywood edge and splayed legs, a patterned bowl at its centre and black-framed stools with black-and-white patterned cushions along both sides. Behind it, a counter with a stainless range, undercounter stainless appliances, a sink, a wood cutting board, a paper towel holder and a coffee maker runs under white textured tile, with two open black metal shelf units holding vases, plants, a lamp and small mirrors. Two framed botanical prints hang on a dark blue wall at the left, and sunlight falls on printed wallpaper at the right edge. A blurred patch covers an object on the counter. A symmetrical landscape view at seated eye level, with no people.",
+        "width": 2048,
+        "height": 1342,
+        "original": {
+          "width": 2048,
+          "height": 1342
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "roof-deck",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/roof-deck.jpg",
+        "name": "roof-deck.jpg",
+        "alt": null,
+        "account": "A photograph of a rooftop deck, taken outdoors at sunset. Grey woven outdoor furniture — a sofa with white, orange and yellow cushions, two high-backed armchairs and a lounge chair — is grouped around a round concrete fire bowl with a glass wind guard and dark stones, on a brown composite deck. Behind, a white table with chairs, a small wood stool and a white bar stool stand by a black metal railing. Beyond the railing, gravel roofs, treetops and brick buildings lead to a city skyline of tall towers under a sky of orange, yellow and blue clouds. A wide landscape view at eye level, furnished, with no people; the fire is unlit.",
+        "width": 2048,
+        "height": 1399,
+        "original": {
+          "width": 2048,
+          "height": 1399
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "crane-cove-park",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/crane-cove-park.jpg",
+        "name": "crane-cove-park.jpg",
+        "alt": null,
+        "account": "A photograph of a park beside a large industrial shed, taken outdoors at dusk. A long single-storey building clad in grey corrugated metal, with a raised roof monitor along its ridge, stands behind a wide lawn, its entrance lit; large dark letters are painted across its right end. A curving concrete path crosses the lower left, with street lamps, bollards and a small sandwich-board sign beside it. Wooden benches and a fenced area with a small excavator stand at the right, the corner of a modern apartment building shows at the right edge, and low industrial buildings and a tall chimney stack show at the far left. The wall reads “CRANE COVE” over “PORT OF SAN FRANCISCO”; a sign over the entrance reads “the Y” with “YMCA” on the Y; a red sign by a window reads “DOGPATCH PADDLE & KAYAK”. A wide panoramic landscape view at eye level under a deep blue sky fading to pink at the horizon.",
+        "width": 2048,
+        "height": 1024,
+        "original": {
+          "width": 2048,
+          "height": 1024
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "crane-cove-shore",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/crane-cove-shore.jpg",
+        "name": "crane-cove-shore.jpg",
+        "alt": null,
+        "account": "A photograph of a shoreline, taken outdoors at dusk. A dark sand and pebble beach fills the lower left and meets calm water at the right, edged by a rock embankment. Behind it run a landscaped path with small trees and grasses, a low grey corrugated-metal shed at the left and a long blue building at the centre, with a wooden pier, moored sailboat masts and a lit waterside deck at the right. Beyond rise large modern office and laboratory buildings with lit windows. A small green sign stands by the path. A wide panoramic landscape view at eye level under a clear pale blue sky, with lights reflecting in the water.",
+        "width": 2048,
+        "height": 1024,
+        "original": {
+          "width": 2048,
+          "height": 1024
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "pier-70-cranes",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/pier-70-cranes.jpg",
+        "name": "pier-70-cranes.jpg",
+        "alt": null,
+        "account": "A photograph of a steel crane tower on a paved waterfront promenade, taken outdoors at dusk. A tall riveted steel gantry with a platform on top stands astride a wide concrete walkway set with old rail tracks; a second, smaller steel tower stands behind it at the left. A white railing runs along the left edge above the water, a pale corrugated-metal shed with a roll-up door and a street lamp stand at the right, and lit apartment buildings, trees and an older arched building fill the distance. Puddles reflect the light on the paving. A portrait view at eye level down the centre of the walkway, under a clear deep blue sky.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "american-industrial-center",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/american-industrial-center.jpg",
+        "name": "american-industrial-center.jpg",
+        "alt": null,
+        "account": "A photograph of a large brick industrial building on a street corner, taken outdoors at night. The building is five storeys of red brick with cream piers and bands and many large multi-paned windows, with a fire escape on one side; its ground floor at the left is an open colonnade of cream columns over loading docks. Lettering runs along both faces above the corner. Streets with white crosswalks meet in the foreground, with traffic signals, a street lamp, parked cars and overhead wires. The lettering reads “AMERICAN INDUSTRIAL CENTER” on both faces. A wide landscape view from across the intersection at eye level, with the corner at the centre, under a dark night sky lit by street lamps.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "pier-70-power-house",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:24.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/pier-70-power-house.jpg",
+        "name": "pier-70-power-house.jpg",
+        "alt": null,
+        "account": "A photograph of a restored historic industrial building and its yard, taken outdoors at dusk. A tall white building with an ornate cornice and tall arched windows stands at the left behind a low annex with an upper terrace, a metal stair and a caged equipment enclosure. A large old flywheel machine is displayed on a concrete plinth at the centre. A longer white multi-storey building with lit windows closes the view at the right, and a parked electric scooter and bike racks stand by its wall. A red-tiled roof and green steel stairs show at the left edge, and an asphalt lot with a yellow curb fills the foreground. A landscape view at eye level from the lot, under a clear deep blue sky.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "pier-70-building-36",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:25.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/pier-70-building-36.jpg",
+        "name": "pier-70-building-36.jpg",
+        "alt": null,
+        "account": "A photograph of a long industrial shed, taken outdoors at night. The two-storey building is clad in cream corrugated metal with a dark band along its base, rows of large multi-paned steel windows, some lit from inside, and a ladder up its end wall. Large numbers are painted at the upper corner, a small sign is mounted by the door, and a convex safety mirror hangs on the end wall. An empty striped parking lot fills the left foreground and a sidewalk runs along the right, where a bright lamp glares and a yellow pedestrian crossing sign stands in front of a red fence. The upper corner reads “36” over “5”, and the small sign reads “MACHINE SHOP”. A wide landscape view from a low angle at a corner, under a dark night sky.",
+        "width": 2048,
+        "height": 1280,
+        "original": {
+          "width": 2048,
+          "height": 1280
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-s",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:26.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-s.png",
+        "name": "plan-s.png",
+        "alt": null,
+        "account": null,
+        "width": 950,
+        "height": 1118,
+        "original": {
+          "width": 950,
+          "height": 1118
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-a",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:27.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-a.png",
+        "name": "plan-a.png",
+        "alt": null,
+        "account": null,
+        "width": 1202,
+        "height": 1202,
+        "original": {
+          "width": 1202,
+          "height": 1202
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-b",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:28.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan-b.jpg",
+        "name": "plan-b.jpg",
+        "alt": null,
+        "account": null,
+        "width": 1799,
+        "height": 1299,
+        "original": {
+          "width": 1799,
+          "height": 1299
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-c",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:29.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan-c.jpg",
+        "name": "plan-c.jpg",
+        "alt": null,
+        "account": null,
+        "width": 1806,
+        "height": 1320,
+        "original": {
+          "width": 1806,
+          "height": 1320
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-d",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:30.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan-d.jpg",
+        "name": "plan-d.jpg",
+        "alt": null,
+        "account": null,
+        "width": 1876,
+        "height": 906,
+        "original": {
+          "width": 1876,
+          "height": 906
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-ph501-lower",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:31.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-ph501-lower.png",
+        "name": "plan-ph501-lower.png",
+        "alt": null,
+        "account": null,
+        "width": 1454,
+        "height": 1370,
+        "original": {
+          "width": 1454,
+          "height": 1370
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-ph501-upper",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:32.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-ph501-upper.png",
+        "name": "plan-ph501-upper.png",
+        "alt": null,
+        "account": null,
+        "width": 1454,
+        "height": 1370,
+        "original": {
+          "width": 1454,
+          "height": 1370
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-ph502-lower",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:33.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-ph502-lower.png",
+        "name": "plan-ph502-lower.png",
+        "alt": null,
+        "account": null,
+        "width": 1202,
+        "height": 1370,
+        "original": {
+          "width": 1202,
+          "height": 1370
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-ph502-upper",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:34.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-ph502-upper.png",
+        "name": "plan-ph502-upper.png",
+        "alt": null,
+        "account": null,
+        "width": 1202,
+        "height": 1370,
+        "original": {
+          "width": 1202,
+          "height": 1370
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "walkthrough",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:35.000Z",
+      "mime": "video/mp4",
+      "value": {
+        "url": "media/walkthrough.mp4",
+        "name": "walkthrough.mp4",
+        "alt": null,
+        "account": "A walkthrough video of a furnished flat, filmed indoors in daylight with a smoothly moving camera. It opens on an open-plan living room with a white sectional sofa, a wood coffee table and floor-to-ceiling windows, then pans to a kitchen with pale wood cabinets, a stainless range hood, a stone-topped island with black metal stools, and a round dining table with white chairs. It pulls back across the living room to show the whole open plan, then moves along the island and its sink toward a wall of tall windows looking out over water to industrial silos and a moored ship. It then enters a carpeted bedroom with a curved, studded upholstered headboard, white bedding, two table lamps and an armchair by a window, and ends in a bathroom with a pale wood vanity and white basin, a toilet and a glass-walled shower. The file has no audio track.",
+        "provider": null,
+        "width": null,
+        "height": null,
+        "duration_ms": 41959,
+        "captured_at": null,
+        "poster": {
+          "url": "media/walkthrough-poster.jpg",
+          "name": "walkthrough-poster.jpg",
+          "width": 1920,
+          "height": 1080,
+          "original": {
+            "width": 1920,
+            "height": 1080
+          }
+        }
+      }
+    },
+    {
+      "id": "dogpatch-condo-tour",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:36.000Z",
+      "url": "https://www.youtube.com/watch?v=bYSBW3Fbeqc",
+      "value": {
+        "url": "https://www.youtube.com/watch?v=bYSBW3Fbeqc",
+        "name": "www.youtube.com/watch?v=bYSBW3Fbeqc",
+        "alt": null,
+        "account": "A YouTube video titled “San Francisco Luxury Condo Tour with SF Realtor - 815 Tennessee St Dogpatch”.",
+        "provider": "youtube",
+        "width": null,
+        "height": null,
+        "duration_ms": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://i.ytimg.com/vi/bYSBW3Fbeqc/hqdefault.jpg"
+        }
+      }
+    },
+    {
+      "id": "tour-model-flat",
+      "kind": "tour",
+      "added_at": "2026-01-01T00:00:37.000Z",
+      "url": "https://my.matterport.com/show/?m=HRtW6kFuYxF",
+      "value": {
+        "url": "https://my.matterport.com/show/?m=HRtW6kFuYxF",
+        "name": "my.matterport.com/show/?m=HRtW6kFuYxF",
+        "alt": null,
+        "account": null,
+        "provider": "matterport",
+        "scan_count": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://my.matterport.com/api/v2/player/models/HRtW6kFuYxF/thumb/"
+        }
+      }
+    },
+    {
+      "id": "tour-penthouse",
+      "kind": "tour",
+      "added_at": "2026-01-01T00:00:38.000Z",
+      "url": "https://my.matterport.com/show/?m=SpGkLzN2wjH",
+      "value": {
+        "url": "https://my.matterport.com/show/?m=SpGkLzN2wjH",
+        "name": "my.matterport.com/show/?m=SpGkLzN2wjH",
+        "alt": null,
+        "account": null,
+        "provider": "matterport",
+        "scan_count": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://my.matterport.com/api/v2/player/models/SpGkLzN2wjH/thumb/"
+        }
+      }
+    },
+    {
+      "id": "brochure",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:39.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/brochure.pdf",
+        "name": "brochure.pdf",
+        "account": "A two-page sales brochure for a condominium building named 618 Twentieth, in Dogpatch, San Francisco.\nPage 1 holds a full-height dusk photograph of the building's black sawtooth façade at the left; at the right, the building's name, an introductory paragraph, a table of building figures and the two brokerages' logos.\nPage 2 holds three photographs (a living room with a linear fireplace, a kitchen with dark cabinets and an island, a lounge at sunset), a table of the eleven residences, two feature lists, five contacts and a legal disclaimer.\nDOGPATCH · SAN FRANCISCO\n618 Twentieth\nEleven condominium residences behind a black sawtooth façade on 20th Street, two blocks from the bay. Studios to three bedrooms on floors two to four, and two penthouses that span the top of the building under its stepped roof.\nResidences: 11\nFloors: 6\nSizes: 540 – 2,090 sq ft\nAvailable from: $739,000\nCompleted: 2026\nHOA dues: from $480 / month\nEXCLUSIVE SALES: Cutwater, RESIDENTIAL · NEW DEVELOPMENT\nCO-LISTING BROKERAGE: Haddad & Lowe, REALTY · SAN FRANCISCO\nThe residences\nRESIDENCE | PLAN | BEDS | BATHS | SQ FT | PRICE\n201 | S · studio | Studio | 1 | 540 | Sold\n202 | A · one bedroom | 1 | 1 | 760 | $949,000\n203 | C · corner three bedroom | 3 | 2 | 1,630 | $1,985,000\n301 | S · studio | Studio | 1 | 540 | $739,000\n302 · model | A · one bedroom | 1 | 1 | 760 | $965,000\n303 | D · three bedroom | 3 | 3 | 1,518 | Sold\n401 | B · two bedroom | 2 | 2 | 1,052 | Reserved\n402 | B · two bedroom | 2 | 2 | 1,052 | $1,425,000\n403 | A · one bedroom | 1 | 1 | 760 | Reserved\nPenthouse 501 · model | Two levels | 3 | 2.5 | 2,090 | $2,495,000\nPenthouse 502 | Two levels | 2 | 2.5 | 1,720 | Sold\nEVERY RESIDENCE\nWide-plank oak floors and nine-foot ceilings; tall casement windows in the sawtooth façade\nQuartz kitchens with stainless appliances and a wood-topped island\nIn-unit washer and dryer, central heat and air\nPenthouses: gas linear fireplace, owner's suite with double vanity and glass shower\nTHE BUILDING\nLobby lounge with a see-through fireplace and a work bar\nRoof lounge with a kitchen, a long table and a deck with fire table\nGround-floor garage; one deeded space per residence of two bedrooms or more\nCrane Cove Park, Pier 70 and the T Third light rail within a five-minute walk\nContacts\nMaren Solberg, Director of Sales, Cutwater Residential, (415) 555-0126\nJulian Arce, Sales Associate, Cutwater Residential, (415) 555-0148\nOwen Takeda, Sales Associate, Cutwater Residential, (415) 555-0163\nLeyla Haddad, Principal Broker, Haddad & Lowe Realty, (415) 555-0181\nDesmond Carrow, Broker Associate, Haddad & Lowe Realty, (415) 555-0194",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 2,
+        "poster": null
+      }
+    },
+    {
+      "id": "618-twentieth-logo-light",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:40.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/618-twentieth-logo-light.png",
+        "name": "618-twentieth-logo-light.png",
+        "alt": null,
+        "account": "618 Twentieth wordmark, white serif lettering beside a sawtooth-roof monogram on a transparent ground.",
+        "width": 1000,
+        "height": 180,
+        "original": {
+          "width": 1000,
+          "height": 180
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "618-twentieth-logo-dark",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:41.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/618-twentieth-logo-dark.png",
+        "name": "618-twentieth-logo-dark.png",
+        "alt": null,
+        "account": "618 Twentieth wordmark, black serif lettering beside a sawtooth-roof monogram on a transparent ground.",
+        "width": 1000,
+        "height": 180,
+        "original": {
+          "width": 1000,
+          "height": 180
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "larkspur-finch-logo-light",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:42.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/larkspur-finch-logo-light.png",
+        "name": "larkspur-finch-logo-light.png",
+        "alt": null,
+        "account": "Larkspur & Finch Builders logo, white serif lettering beside a white disc carrying an LF monogram, on a transparent ground.",
+        "width": 720,
+        "height": 200,
+        "original": {
+          "width": 720,
+          "height": 200
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "larkspur-finch-logo",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:43.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/larkspur-finch-logo.png",
+        "name": "larkspur-finch-logo.png",
+        "alt": null,
+        "account": "Larkspur & Finch Builders logo, green lettering beside an LF monogram on a plain ground.",
+        "width": 720,
+        "height": 200,
+        "original": {
+          "width": 720,
+          "height": 200
+        },
+        "crop": null,
+        "mobile": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "facade-detail"
+    },
+    {
+      "media": "lobby"
+    },
+    {
+      "media": "ph501-living"
+    },
+    {
+      "media": "ph501-fireplace"
+    },
+    {
+      "media": "ph501-dining"
+    },
+    {
+      "media": "ph501-kitchen"
+    },
+    {
+      "media": "ph501-stair"
+    },
+    {
+      "media": "ph501-primary-bedroom"
+    },
+    {
+      "media": "ph501-primary-bath"
+    },
+    {
+      "media": "ph501-bedroom-2"
+    },
+    {
+      "media": "ph501-bedroom-3"
+    },
+    {
+      "media": "ph501-bath"
+    },
+    {
+      "media": "r302-kitchen"
+    },
+    {
+      "media": "r302-kitchen-window"
+    },
+    {
+      "media": "r302-backsplash"
+    },
+    {
+      "media": "roof-lounge"
+    },
+    {
+      "media": "lounge-kitchen"
+    },
+    {
+      "media": "lounge-table"
+    },
+    {
+      "media": "roof-deck"
+    },
+    {
+      "media": "crane-cove-park"
+    },
+    {
+      "media": "crane-cove-shore"
+    },
+    {
+      "media": "pier-70-cranes"
+    },
+    {
+      "media": "american-industrial-center"
+    },
+    {
+      "media": "pier-70-power-house"
+    },
+    {
+      "media": "pier-70-building-36"
+    },
+    {
+      "media": "walkthrough"
+    },
+    {
+      "media": "dogpatch-condo-tour"
+    },
+    {
+      "media": "tour-model-flat"
+    },
+    {
+      "media": "tour-penthouse"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-s"
+    },
+    {
+      "media": "plan-a"
+    },
+    {
+      "media": "plan-b"
+    },
+    {
+      "media": "plan-c"
+    },
+    {
+      "media": "plan-d"
+    },
+    {
+      "media": "plan-ph501-lower"
+    },
+    {
+      "media": "plan-ph501-upper"
+    },
+    {
+      "media": "plan-ph502-lower"
+    },
+    {
+      "media": "plan-ph502-upper"
+    }
+  ],
+  "property_documents": [
+    {
+      "media": "brochure"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_201",
+      "label": "Residence 201",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 540,
+      "price": "Sold",
+      "floor": "2",
+      "floor_plans": [
+        {
+          "id": "plan-s",
+          "image": {
+            "media": "plan-s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_202",
+      "label": "Residence 202",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 760,
+      "price": "949000",
+      "floor": "2",
+      "floor_plans": [
+        {
+          "id": "plan-a",
+          "image": {
+            "media": "plan-a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_203",
+      "label": "Residence 203",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1630,
+      "price": "1985000",
+      "floor": "2",
+      "floor_plans": [
+        {
+          "id": "plan-c",
+          "image": {
+            "media": "plan-c"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_301",
+      "label": "Residence 301",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 540,
+      "price": "739000",
+      "floor": "3",
+      "floor_plans": [
+        {
+          "id": "plan-s",
+          "image": {
+            "media": "plan-s"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_302",
+      "label": "Residence 302",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 760,
+      "price": "965000",
+      "floor": "3",
+      "floor_plans": [
+        {
+          "id": "plan-a",
+          "image": {
+            "media": "plan-a"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "r302-kitchen"
+        },
+        {
+          "media": "r302-kitchen-window"
+        },
+        {
+          "media": "r302-backsplash"
+        }
+      ]
+    },
+    {
+      "id": "unit_303",
+      "label": "Residence 303",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1518,
+      "price": "Sold",
+      "floor": "3",
+      "floor_plans": [
+        {
+          "id": "plan-d",
+          "image": {
+            "media": "plan-d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_401",
+      "label": "Residence 401",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1052,
+      "price": "Reserved",
+      "floor": "4",
+      "floor_plans": [
+        {
+          "id": "plan-b",
+          "image": {
+            "media": "plan-b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_402",
+      "label": "Residence 402",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1052,
+      "price": "1425000",
+      "floor": "4",
+      "floor_plans": [
+        {
+          "id": "plan-b",
+          "image": {
+            "media": "plan-b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_403",
+      "label": "Residence 403",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 760,
+      "price": "Reserved",
+      "floor": "4",
+      "floor_plans": [
+        {
+          "id": "plan-a",
+          "image": {
+            "media": "plan-a"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_ph501",
+      "label": "Penthouse 501",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 2090,
+      "price": "2495000",
+      "amenities": [
+        "Gas linear fireplace"
+      ],
+      "floor": "5 to 6",
+      "floor_plans": [
+        {
+          "id": "plan-ph501-lower",
+          "image": {
+            "media": "plan-ph501-lower"
+          },
+          "floor": "Lower Level"
+        },
+        {
+          "id": "plan-ph501-upper",
+          "image": {
+            "media": "plan-ph501-upper"
+          },
+          "floor": "Upper Level"
+        }
+      ],
+      "photos": [
+        {
+          "media": "ph501-living"
+        },
+        {
+          "media": "ph501-fireplace"
+        },
+        {
+          "media": "ph501-dining"
+        },
+        {
+          "media": "ph501-kitchen"
+        },
+        {
+          "media": "ph501-stair"
+        },
+        {
+          "media": "ph501-primary-bedroom"
+        },
+        {
+          "media": "ph501-primary-bath"
+        },
+        {
+          "media": "ph501-bedroom-2"
+        },
+        {
+          "media": "ph501-bedroom-3"
+        },
+        {
+          "media": "ph501-bath"
+        }
+      ]
+    },
+    {
+      "id": "unit_ph502",
+      "label": "Penthouse 502",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1720,
+      "price": "Sold",
+      "amenities": [
+        "Gas linear fireplace"
+      ],
+      "floor": "5 to 6",
+      "floor_plans": [
+        {
+          "id": "plan-ph502-lower",
+          "image": {
+            "media": "plan-ph502-lower"
+          },
+          "floor": "Lower Level"
+        },
+        {
+          "id": "plan-ph502-upper",
+          "image": {
+            "media": "plan-ph502-upper"
+          },
+          "floor": "Upper Level"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "maren-solberg"
+    },
+    {
+      "row_id": "julian-arce"
+    },
+    {
+      "row_id": "owen-takeda"
+    },
+    {
+      "row_id": "leyla-haddad"
+    },
+    {
+      "row_id": "desmond-carrow"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-2177-721",
+      "price": 2750000,
+      "sale_date": "2026-08-25",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1470,
+      "address": {
+        "street": "2177 3rd Street",
+        "unit": "721",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.762106,
+        "longitude": -122.388856
+      }
+    },
+    {
+      "id": "comp-2177-322",
+      "price": 711500,
+      "sale_date": "2025-03-10",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 651,
+      "address": {
+        "street": "2177 3rd Street",
+        "unit": "322",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.762106,
+        "longitude": -122.388856
+      }
+    },
+    {
+      "id": "comp-950-311",
+      "price": 1436888,
+      "sale_date": "2026-06-22",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1073,
+      "address": {
+        "street": "950 Tennessee Street",
+        "unit": "311",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.759724,
+        "longitude": -122.389524
+      }
+    },
+    {
+      "id": "comp-950-415",
+      "price": 1095000,
+      "sale_date": "2026-05-15",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 908,
+      "address": {
+        "street": "950 Tennessee Street",
+        "unit": "415",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.759724,
+        "longitude": -122.389524
+      }
+    },
+    {
+      "id": "comp-900-116",
+      "price": 1604000,
+      "sale_date": "2026-07-23",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1244,
+      "address": {
+        "street": "900 Minnesota Street",
+        "unit": "116",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.758864,
+        "longitude": -122.390412
+      }
+    }
+  ]
+}

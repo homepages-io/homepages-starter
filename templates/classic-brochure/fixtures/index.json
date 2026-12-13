@@ -1,0 +1,27 @@
+{
+  "format": 4,
+  "properties": [
+    "properties/condo-building",
+    "properties/lake-condo",
+    "properties/triplex",
+    "properties/sparse-listing"
+  ],
+  "fixtures": [
+    {
+      "content": "condo-building.json",
+      "property": "properties/condo-building"
+    },
+    {
+      "content": "lake-condo.json",
+      "property": "properties/lake-condo"
+    },
+    {
+      "content": "triplex.json",
+      "property": "properties/triplex"
+    },
+    {
+      "content": "sparse-listing.json",
+      "property": "properties/sparse-listing"
+    }
+  ]
+}

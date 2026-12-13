@@ -1,0 +1,7 @@
+node_modules/
+.concrete/
+*.log
+# tools/compare.mjs writes its captures and diff images here.
+.compare/
+# The console key (CONCRETE_CONSOLE_KEY) and anything else local live here.
+.env

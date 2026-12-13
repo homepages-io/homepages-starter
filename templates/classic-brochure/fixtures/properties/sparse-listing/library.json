@@ -1,0 +1,13 @@
+{
+  "org_contacts": [
+    {
+      "id": "marisol-ferrer",
+      "name": "Marisol Ferrer",
+      "title": "Realtor",
+      "org_name": "Little River Realty Group",
+      "email": "marisol@littleriverrealty.example",
+      "phone": "(305) 555-0162",
+      "website": "https://littleriverrealty.example/"
+    }
+  ]
+}

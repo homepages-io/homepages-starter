@@ -1,0 +1,414 @@
+{
+  "org_contacts": [
+    {
+      "id": "maren-solberg",
+      "name": "Maren Solberg",
+      "title": "Director of Sales",
+      "org_name": "Cutwater Residential",
+      "bio": "Maren Solberg has run the sales programs for six new condominium buildings between Mission Bay and the Dogpatch waterfront. She leads the 618 Twentieth team and walks every buyer through the model residences, the finish schedule and the path to closing.",
+      "email": "maren@cutwaterresidential.example",
+      "phone": "(415) 555-0126",
+      "website": "https://cutwaterresidential.example/",
+      "instagram": "https://instagram.com/cutwaterresidential.example/",
+      "linkedin": "https://linkedin.com/in/marensolberg.example/",
+      "x": "https://x.com/cutwaterres.example",
+      "facebook": "https://facebook.com/cutwaterresidential.example/",
+      "address": {
+        "street": "2401 3rd Street",
+        "unit": "Suite 210",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.7592421,
+        "longitude": -122.3881634
+      },
+      "headshot": {
+        "id": "contact:maren-solberg:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-maren.jpg",
+          "name": "headshot-maren.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:maren-solberg:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-dark.png",
+          "name": "logo-cutwater-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:maren-solberg:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-light.png",
+          "name": "logo-cutwater-light.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "julian-arce",
+      "name": "Julian Arce",
+      "title": "Sales Associate",
+      "org_name": "Cutwater Residential",
+      "bio": "Julian Arce grew up in the Excelsior and has sold new construction across the eastern neighborhoods for nine years. He hosts the sales gallery on weekends and knows every residence's plan, outlook and parking assignment by heart.",
+      "email": "julian@cutwaterresidential.example",
+      "phone": "(415) 555-0148",
+      "website": "https://cutwaterresidential.example/",
+      "instagram": "https://instagram.com/julianarce.example/",
+      "linkedin": "https://linkedin.com/in/julianarce.example/",
+      "x": "https://x.com/cutwaterres.example",
+      "facebook": "https://facebook.com/cutwaterresidential.example/",
+      "address": {
+        "street": "2401 3rd Street",
+        "unit": "Suite 210",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.7592421,
+        "longitude": -122.3881634
+      },
+      "headshot": {
+        "id": "contact:julian-arce:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-julian.jpg",
+          "name": "headshot-julian.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:julian-arce:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-dark.png",
+          "name": "logo-cutwater-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:julian-arce:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-light.png",
+          "name": "logo-cutwater-light.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "owen-takeda",
+      "name": "Owen Takeda",
+      "title": "Sales Associate",
+      "org_name": "Cutwater Residential",
+      "bio": "Owen Takeda joined Cutwater in 2024 after two years in a homebuilder's design studio. He works with first-time buyers on the studios and one-bedrooms and coordinates their walk-throughs before closing.",
+      "email": "owen@cutwaterresidential.example",
+      "phone": "(415) 555-0163",
+      "website": "https://cutwaterresidential.example/",
+      "instagram": "https://instagram.com/cutwaterresidential.example/",
+      "linkedin": "https://linkedin.com/in/owentakeda.example/",
+      "address": {
+        "street": "2401 3rd Street",
+        "unit": "Suite 210",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.7592421,
+        "longitude": -122.3881634
+      },
+      "headshot": {
+        "id": "contact:owen-takeda:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-owen.jpg",
+          "name": "headshot-owen.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:owen-takeda:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-dark.png",
+          "name": "logo-cutwater-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:owen-takeda:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-cutwater-light.png",
+          "name": "logo-cutwater-light.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "leyla-haddad",
+      "name": "Leyla Haddad",
+      "title": "Principal Broker",
+      "org_name": "Haddad & Lowe Realty",
+      "bio": "Leyla Haddad founded Haddad & Lowe on Potrero Hill in 1998 and has represented buyers and sellers on both sides of the 280 ever since. She co-lists 618 Twentieth and handles its penthouse contracts.",
+      "email": "leyla@haddadlowe.example",
+      "phone": "(415) 555-0181",
+      "website": "https://haddadlowe.example/",
+      "instagram": "https://instagram.com/haddadlowe.example/",
+      "linkedin": "https://linkedin.com/in/leylahaddad.example/",
+      "x": "https://x.com/haddadlowe.example",
+      "facebook": "https://facebook.com/haddadlowe.example/",
+      "address": {
+        "street": "1301 18th Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.7624827,
+        "longitude": -122.3957769
+      },
+      "headshot": {
+        "id": "contact:leyla-haddad:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-leyla.jpg",
+          "name": "headshot-leyla.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:leyla-haddad:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-haddad-lowe-dark.png",
+          "name": "logo-haddad-lowe-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:leyla-haddad:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-haddad-lowe-light.png",
+          "name": "logo-haddad-lowe-light.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "desmond-carrow",
+      "name": "Desmond Carrow",
+      "title": "Broker Associate",
+      "org_name": "Haddad & Lowe Realty",
+      "bio": "Desmond Carrow spent a decade in construction lending before turning to residential sales. He reads a building's budget and reserve study with every buyer and prices the brokerage's Dogpatch and Mission Bay listings.",
+      "email": "desmond@haddadlowe.example",
+      "phone": "(415) 555-0194",
+      "website": "https://haddadlowe.example/",
+      "instagram": "https://instagram.com/haddadlowe.example/",
+      "linkedin": "https://linkedin.com/in/desmondcarrow.example/",
+      "facebook": "https://facebook.com/haddadlowe.example/",
+      "address": {
+        "street": "1301 18th Street",
+        "city": "San Francisco",
+        "state": "CA",
+        "postal": "94107",
+        "latitude": 37.7624827,
+        "longitude": -122.3957769
+      },
+      "headshot": {
+        "id": "contact:desmond-carrow:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-desmond.jpg",
+          "name": "headshot-desmond.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:desmond-carrow:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-haddad-lowe-dark.png",
+          "name": "logo-haddad-lowe-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:desmond-carrow:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-haddad-lowe-light.png",
+          "name": "logo-haddad-lowe-light.png",
+          "alt": null,
+          "account": null,
+          "width": 1040,
+          "height": 220,
+          "original": {
+            "width": 1040,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

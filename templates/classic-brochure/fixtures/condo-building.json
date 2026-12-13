@@ -1,0 +1,463 @@
+{
+  "instances": [
+    {
+      "instance_id": "flap-1",
+      "slots": {
+        "title": "Eleven residences under a sawtooth roof in Dogpatch.",
+        "paragraph": "A six-storey building of studios, one-bedrooms and two- and three-bedroom flats, with two penthouses spanning the top two floors under the stepped roof. Residents share a lobby lounge with a see-through fireplace and a roof lounge with a kitchen and a deck.\n\nA garage sits below, and Crane Cove Park, the Pier 70 waterfront and the T Third light rail are a five-minute walk.",
+        "specs": [
+          {
+            "id": "residences",
+            "spec": "residences",
+            "figure": "11 Units"
+          },
+          {
+            "id": "bed-bath",
+            "spec": "bed-bath",
+            "figure": "Studio–3 / 1–3"
+          },
+          {
+            "id": "interior",
+            "spec": "interior",
+            "figure": "540–2,090"
+          },
+          {
+            "id": "outdoor",
+            "spec": "outdoor",
+            "figure": "Shared roof deck"
+          },
+          {
+            "id": "parking",
+            "spec": "parking",
+            "figure": "Garage"
+          }
+        ],
+        "developerLogo": {
+          "url": "media/larkspur-finch-logo-light.png",
+          "name": "larkspur-finch-logo-light.png",
+          "alt": null,
+          "account": "Larkspur & Finch Builders logo, white serif lettering beside a white disc carrying an LF monogram, on a transparent ground.",
+          "width": 720,
+          "height": 200,
+          "original": {
+            "width": 720,
+            "height": 200
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "back-1",
+      "slots": {
+        "contacts": [
+          {
+            "bio": "Has sold six new condominium buildings from Mission Bay to Dogpatch, and leads the 618 Twentieth team."
+          },
+          {
+            "bio": "Nine years selling new construction in the eastern neighborhoods; he knows every residence's plan by heart."
+          },
+          {
+            "bio": "Came from a homebuilder's design studio and guides first-time buyers through the studios and one-bedrooms."
+          },
+          {
+            "bio": "Founded Haddad & Lowe on Potrero Hill in 1998; she co-lists 618 Twentieth and handles its penthouse contracts."
+          },
+          {
+            "bio": "A decade in construction lending; he reads the building's budget and reserve study with every buyer."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "heroPhoto": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the street front of a six-storey building, taken outdoors at dusk. The building's upper floors are a black facade of tall narrow windows in vertical bays whose tops step up from left to right in a sawtooth roofline; many windows are lit or curtained. The ground floor holds a glazed corner with a green light inside, a door, a white wall and a garage door, with young street trees along the sidewalk. A blue car is parked at the left; overhead wires and a wooden utility pole cross the frame at the left, and lower neighbouring buildings stand on both sides. A blurred patch covers part of the ground-floor glass and a figure by an orange post. A small blue sign by the door reads “Pay here” and “Pay by License Plate”. A portrait view from across the street at eye level, under a deep blue evening sky with the street in the foreground.",
+          "width": 1536,
+          "height": 2048,
+          "original": {
+            "width": 1536,
+            "height": 2048
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "propertyLogo": {
+          "url": "media/618-twentieth-logo-light.png",
+          "name": "618-twentieth-logo-light.png",
+          "alt": null,
+          "account": "618 Twentieth wordmark, white serif lettering beside a sawtooth-roof monogram on a transparent ground.",
+          "width": 1000,
+          "height": 180,
+          "original": {
+            "width": 1000,
+            "height": 180
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "tagline": "Eleven new condominium residences stepping up 20th Street in Dogpatch."
+      }
+    },
+    {
+      "instance_id": "left-1",
+      "slots": {
+        "lead": {
+          "url": "media/ph501-living.jpg",
+          "name": "ph501-living.jpg",
+          "alt": null,
+          "account": "A photograph of a living room, taken indoors in bright daylight. A white L-shaped sofa with yellow, blue, patterned and black-and-white cushions faces a glass-and-steel coffee table on a grey, white and teal chevron rug. At the right, a linear fireplace with a bed of pebbles is set in a white surround with a mantel holding blue vases, below a framed black-and-white print of birch trees and two smaller framed prints; a grey armchair with a blue cushion stands in the right foreground. A large teal table lamp on a round black side table fills the left foreground. Tall windows with grey curtains look out onto houses under construction. A doorway with a white double door opens at the far right. A wide landscape view at eye level from a corner; furnished and staged, with no people.",
+          "width": 2048,
+          "height": 1263,
+          "original": {
+            "width": 2048,
+            "height": 1263
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "wide": {
+          "url": "media/ph501-living.jpg",
+          "name": "ph501-living.jpg",
+          "alt": null,
+          "account": "A photograph of a living room, taken indoors in bright daylight. A white L-shaped sofa with yellow, blue, patterned and black-and-white cushions faces a glass-and-steel coffee table on a grey, white and teal chevron rug. At the right, a linear fireplace with a bed of pebbles is set in a white surround with a mantel holding blue vases, below a framed black-and-white print of birch trees and two smaller framed prints; a grey armchair with a blue cushion stands in the right foreground. A large teal table lamp on a round black side table fills the left foreground. Tall windows with grey curtains look out onto houses under construction. A doorway with a white double door opens at the far right. A wide landscape view at eye level from a corner; furnished and staged, with no people.",
+          "width": 2048,
+          "height": 1263,
+          "original": {
+            "width": 2048,
+            "height": 1263
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoA": {
+          "url": "media/r302-kitchen.jpg",
+          "name": "r302-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of an empty kitchen, taken indoors in daylight. Flat-front cabinets in a pale, horizontally grained wood finish run in an L along two walls under tan solid countertops, with a white textured tile backsplash. A stainless French-door refrigerator stands at the left, a stainless electric range sits under a stainless chimney hood in the corner, and a double stainless sink with a pull-down faucet sits under a large window looking out over rooftops, a pale blue house and trees. A dishwasher is at the right, and the edge of a light wood butcher-block table or island fills the lower right corner. A doorway at the far left opens onto a carpeted room. Light wood-look plank floor; recessed lights and a ceiling track light. A wide-angle landscape view at eye level from a corner; unfurnished and unstaged.",
+          "width": 2048,
+          "height": 1536,
+          "original": {
+            "width": 2048,
+            "height": 1536
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoB": {
+          "url": "media/ph501-stair.jpg",
+          "name": "ph501-stair.jpg",
+          "alt": null,
+          "account": "A photograph of a stairway inside a home, taken in daylight. A straight flight with grey walls, a white-capped half-wall and a wooden handrail rises from lower left to upper right. A black ribbon-like metal sculpture stands on a dark grey cylindrical pedestal in the corner below the upper landing. An exposed brick wall in grey, tan and red tones lines a recessed passage at the right, lit by one ceiling light. A doorway at the left opens onto a room with a blue geometric patterned wall, and the corner of a framed black-and-white artwork shows at the top of the stair. A landscape view at eye level, with white and grey planes filling most of the frame.",
+          "width": 2048,
+          "height": 1296,
+          "original": {
+            "width": 2048,
+            "height": 1296
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoC": {
+          "url": "media/roof-deck.jpg",
+          "name": "roof-deck.jpg",
+          "alt": null,
+          "account": "A photograph of a rooftop deck, taken outdoors at sunset. Grey woven outdoor furniture — a sofa with white, orange and yellow cushions, two high-backed armchairs and a lounge chair — is grouped around a round concrete fire bowl with a glass wind guard and dark stones, on a brown composite deck. Behind, a white table with chairs, a small wood stool and a white bar stool stand by a black metal railing. Beyond the railing, gravel roofs, treetops and brick buildings lead to a city skyline of tall towers under a sky of orange, yellow and blue clouds. A wide landscape view at eye level, furnished, with no people; the fire is unlit.",
+          "width": 2048,
+          "height": 1399,
+          "original": {
+            "width": 2048,
+            "height": 1399
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoD": {
+          "url": "media/ph501-primary-bedroom.jpg",
+          "name": "ph501-primary-bedroom.jpg",
+          "alt": null,
+          "account": "A photograph of a bedroom, taken indoors in daylight. A bed with a tall white upholstered headboard, grey and white bedding and patterned cushions stands against a wall covered in pale grey-and-cream patterned wallpaper, flanked by two wood nightstands with white-shaded tripod lamps and two mirrors framed in bevelled glass squares. A silver ceiling light with many glass globes hangs above. At the right, a recess holds three tall white-framed windows with grey curtains, two pale grey swivel armchairs and a round glass side table with books. Dark wood floor. A landscape view at eye level from the foot of the bed toward a corner; furnished and staged, with the windows bright.",
+          "width": 2048,
+          "height": 1521,
+          "original": {
+            "width": 2048,
+            "height": 1521
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "middle-1",
+      "slots": {
+        "title": "Eleven residences, from studios to penthouses.",
+        "summary": "Studios to three-bedroom flats fill floors two to four, and two penthouses span the top two floors under the stepped roof.",
+        "features": [
+          {
+            "id": "kitchen",
+            "icon": "chef-hat",
+            "title": "Quartz Kitchens",
+            "description": "Quartz counters and stainless appliances in every residence."
+          },
+          {
+            "id": "penthouses",
+            "icon": "move-vertical",
+            "title": "Two-Level Penthouses",
+            "description": "Two penthouses span the top two floors."
+          },
+          {
+            "id": "fireplace",
+            "icon": "flame",
+            "title": "Gas Fireplace",
+            "description": "A linear gas fireplace in each of the two penthouses."
+          },
+          {
+            "id": "finishes",
+            "icon": "swatch-book",
+            "title": "Oak Floors",
+            "description": "Oak underfoot throughout every residence."
+          },
+          {
+            "id": "lounge",
+            "icon": "sofa",
+            "title": "Resident Lounge",
+            "description": "A lobby lounge with a see-through fireplace."
+          },
+          {
+            "id": "roof-deck",
+            "icon": "sunset",
+            "title": "Roof Deck",
+            "description": "A roof lounge with a kitchen and a deck."
+          },
+          {
+            "id": "light",
+            "icon": "sun",
+            "title": "Tall Bay Windows",
+            "description": "Tall, narrow windows in every bay of the facade."
+          },
+          {
+            "id": "garage",
+            "icon": "boxes",
+            "title": "Garage",
+            "description": "Parking in the building's own garage."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "right-1",
+      "slots": {
+        "title": "Between Dogpatch and the Pier 70 waterfront.",
+        "cafes": [
+          {
+            "id": "poi_1",
+            "place_id": "ChIJ53AnSbh_j4ARvydg9pSwD3c",
+            "name": "Wooly Pig",
+            "address": "2295 3rd St, San Francisco, CA 94107",
+            "lat": 37.76064,
+            "lng": -122.38835,
+            "distance_m": 33,
+            "rating": 4.5,
+            "review_count": 489,
+            "type_label": "Cafe",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "http://woolypigsf.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Wooly%20Pig%2C%202295%203rd%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Third Street café known for its sandwiches and teas, which moved to Dogpatch from the Inner Sunset."
+          },
+          {
+            "id": "poi_4",
+            "place_id": "ChIJwxB7url_j4ARDQCaUUgJCwo",
+            "name": "Neighbor Bakehouse",
+            "address": "2343 3rd St Unit 100, San Francisco, CA 94107",
+            "lat": 37.75964,
+            "lng": -122.38818,
+            "distance_m": 120,
+            "rating": 4.7,
+            "review_count": 1187,
+            "type_label": "Bakery",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Neighbor%20Bakehouse%2C%202343%203rd%20St%20Unit%20100%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Cafe & bakery serving baked goods & light fare in an industrial space with an open concept."
+          }
+        ],
+        "restaurants": [
+          {
+            "id": "poi_5",
+            "place_id": "ChIJX8bJu7l_j4ARy29utVyaOLM",
+            "name": "Long Bridge Pizza Company",
+            "address": "2347 3rd St, San Francisco, CA 94107",
+            "lat": 37.75949,
+            "lng": -122.38818,
+            "distance_m": 137,
+            "rating": 4.6,
+            "review_count": 1190,
+            "type_label": "Pizza Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "http://www.longbridgepizza.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Long%20Bridge%20Pizza%20Company%2C%202347%203rd%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Gourmet thin-crust pies, salads & subs served in a simple, industrial-chic space."
+          },
+          {
+            "id": "poi_10",
+            "place_id": "ChIJZy35-bl_j4ARBBvSPp-LhIE",
+            "name": "Piccino",
+            "address": "1001 Minnesota St, San Francisco, CA 94107",
+            "lat": 37.75758,
+            "lng": -122.38996,
+            "distance_m": 390,
+            "rating": 4.5,
+            "review_count": 1407,
+            "type_label": "Italian Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "http://www.piccino.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Piccino%2C%201001%20Minnesota%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Contemporary restaurant with a seasonally driven menu, a curated wine list & craft cocktails."
+          }
+        ],
+        "parks": [
+          {
+            "id": "poi_6",
+            "place_id": "ChIJtU7x7rd_j4ARaHZtto2FX5E",
+            "name": "Esprit Park",
+            "address": "19th St & Minnesota St, San Francisco, CA 94107",
+            "lat": 37.76098,
+            "lng": -122.39106,
+            "distance_m": 272,
+            "rating": 4.5,
+            "review_count": 331,
+            "type_label": "City Park",
+            "website_uri": "https://sfrecpark.org/Facilities/Facility/Details/Esprit-Park-165",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Esprit%20Park%2C%2019th%20St%20%26%20Minnesota%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "This petite urban park with trees & open green space is a popular play area for dogs."
+          },
+          {
+            "id": "poi_7",
+            "place_id": "ChIJs9iLbUV_j4ARVIOAOxAM04w",
+            "name": "Crane Cove Park",
+            "address": "18th street and, 701 Illinois St, San Francisco, CA 94107",
+            "lat": 37.76327,
+            "lng": -122.38737,
+            "distance_m": 290,
+            "rating": 4.7,
+            "review_count": 529,
+            "type_label": "Park",
+            "website_uri": "https://sfport.com/cranecovepark",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Crane%20Cove%20Park%2C%2018th%20street%20and%2C%20701%20Illinois%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Reclaimed area in a former shipyard, with a small beach for water sports & views of passing boats.",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Crane_cove_park_san_francisco.jpg/1280px-Crane_cove_park_san_francisco.jpg",
+              "width": 1280,
+              "height": 960,
+              "attribution": "Dandouna321"
+            }
+          }
+        ],
+        "shops": [
+          {
+            "id": "poi_8",
+            "place_id": "ChIJz2mJBX5_j4ARbkNCdqyjQjk",
+            "name": "Mainstay Markets",
+            "address": "655 22nd St, San Francisco, CA 94107",
+            "lat": 37.75786,
+            "lng": -122.38791,
+            "distance_m": 318,
+            "rating": 4.7,
+            "review_count": 115,
+            "type_label": "Grocery Store",
+            "website_uri": "https://www.mainstaymarkets.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Mainstay%20Markets%2C%20655%2022nd%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Neighborhood grocery stocking more than 4,000 items, from local produce and pantry staples to a grab-and-go kitchen with daily salads, sandwiches and soups."
+          },
+          {
+            "id": "poi_9",
+            "place_id": "ChIJ9Zx5XLd_j4ARmYJASQfEHMQ",
+            "name": "Rickshaw Bagworks",
+            "address": "904 22nd St, San Francisco, CA 94107",
+            "lat": 37.75794,
+            "lng": -122.39052,
+            "distance_m": 380,
+            "rating": 4.7,
+            "review_count": 56,
+            "type_label": "Store",
+            "website_uri": "http://www.rickshawbags.com/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Rickshaw%20Bagworks%2C%20904%2022nd%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Funky store & factory making & retailing a variety of messenger bags, backpacks & accessories."
+          }
+        ],
+        "transit": [
+          {
+            "id": "poi_2",
+            "place_id": "ChIJN8i9Sbh_j4ARzNzqTlLgquE",
+            "name": "20th Street",
+            "address": "San Francisco, CA 94107",
+            "lat": 37.76087,
+            "lng": -122.38856,
+            "distance_m": 53,
+            "rating": 4,
+            "review_count": 1,
+            "type_label": "Light Rail Station",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=20th%20Street%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Muni Metro T Third Street light rail stop, signed as Dogpatch, with side platforms on either side of 20th Street.",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Northbound_train_at_20th_Street_station%2C_January_2018.JPG/1280px-Northbound_train_at_20th_Street_station%2C_January_2018.JPG",
+              "width": 1280,
+              "height": 960,
+              "attribution": "Pi.1415926535"
+            }
+          }
+        ],
+        "culture": [
+          {
+            "id": "poi_3",
+            "place_id": "ChIJ-wTvDcl_j4AR6aTm9O_DUII",
+            "name": "Letterform Archive",
+            "address": "2325 3rd St Fl 4R, San Francisco, CA 94107",
+            "lat": 37.76013,
+            "lng": -122.38826,
+            "distance_m": 69,
+            "rating": 4,
+            "review_count": 36,
+            "type_label": "Art museum",
+            "website_uri": "https://letterformarchive.org/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Letterform%20Archive%2C%202325%203rd%20St%20Fl%204R%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Nonprofit museum and special collections library devoted to the history of lettering, typography, printing and graphic design, with a public gallery.",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg/1280px-Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg",
+              "width": 1280,
+              "height": 853,
+              "attribution": "Clyde Charles Brown"
+            }
+          },
+          {
+            "id": "poi_12",
+            "place_id": "ChIJn8w1go6AhYARdfFGEuY4mIc",
+            "name": "Museum of Craft and Design",
+            "address": "2569 3rd St, San Francisco, CA 94107",
+            "lat": 37.75684,
+            "lng": -122.38779,
+            "distance_m": 431,
+            "rating": 4.1,
+            "review_count": 305,
+            "type_label": "Art museum",
+            "website_uri": "http://www.sfmcd.org/",
+            "google_maps_uri": "https://www.google.com/maps/search/?api=1&query=Museum%20of%20Craft%20and%20Design%2C%202569%203rd%20St%2C%20San%20Francisco%2C%20CA%2094107",
+            "summary": "Gallery showcasing a variety of contemporary craft & design work with monthly events & a gift shop.",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg/960px-Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg",
+              "width": 960,
+              "height": 1280,
+              "attribution": "Clyde Charles Brown"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

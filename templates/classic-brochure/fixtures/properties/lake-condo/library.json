@@ -1,0 +1,154 @@
+{
+  "org_contacts": [
+    {
+      "id": "corinne-haverty",
+      "name": "Corinne Haverty",
+      "title": "Listing Agent",
+      "org_name": "Tallow Cove Realty",
+      "bio": "Corinne Haverty sells lake homes and condos around StillWaters and the Dadeville side of Lake Martin. She keeps a boat at Harbor Pointe Marina and shows waterfront listings from the water as often as from the road.",
+      "email": "corinne@tallowcoverealty.example",
+      "phone": "(334) 555-0172",
+      "address": {
+        "street": "1460 Highway 49 South",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853"
+      },
+      "headshot": {
+        "id": "contact:corinne-haverty:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-corinne.jpg",
+          "name": "headshot-corinne.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:corinne-haverty:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:corinne-haverty:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "wade-pruett",
+      "name": "Wade Pruett",
+      "title": "Broker",
+      "org_name": "Tallow Cove Realty",
+      "bio": "Wade Pruett founded Tallow Cove Realty after twenty years of appraising lake property in Tallapoosa County. He prices the brokerage's listings and handles every contract from offer to closing.",
+      "email": "wade@tallowcoverealty.example",
+      "phone": "(334) 555-0139",
+      "address": {
+        "street": "1460 Highway 49 South",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853"
+      },
+      "headshot": {
+        "id": "contact:wade-pruett:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-wade.jpg",
+          "name": "headshot-wade.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:wade-pruett:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:wade-pruett:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

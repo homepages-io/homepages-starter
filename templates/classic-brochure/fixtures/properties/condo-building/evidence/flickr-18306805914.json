@@ -1,0 +1,136 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "18306805914"
+  },
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "18306805914",
+      "secret": "5c99e1cb11",
+      "server": "357",
+      "farm": 1,
+      "dateuploaded": "1434649865",
+      "isfavorite": 0,
+      "license": "4",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "5fff3c52b7",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "35595383@N06",
+        "username": "The Neighborhoods of EYA",
+        "realname": "The Neighborhoods of EYA",
+        "location": "",
+        "iconserver": "2855",
+        "iconfarm": 3,
+        "path_alias": "eyahomes",
+        "noindexfollow": 0,
+        "ispro": 0,
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Crawford Art Nook"
+      },
+      "description": {
+        "_content": "Chelsea Heights townhomes in Silver Spring, Maryland. An EYA Neighborhood. Model home open daily at 25 Ellsworth Heights Street. Learn more at <a href=\"http://www.eya.com/chelsea-heights/\" rel=\"noreferrer nofollow\">www.eya.com/chelsea-heights/</a>. "
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1434649865",
+        "taken": "2015-06-12 03:14:07",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1434649876"
+      },
+      "views": "1034",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "35550061-18306805914-53881688",
+            "author": "35595383@N06",
+            "authorname": "The Neighborhoods of EYA",
+            "raw": "Silver Spring Real Estate",
+            "_content": "silverspringrealestate",
+            "author_name": "The Neighborhoods of EYA",
+            "machine_tag": 0
+          },
+          {
+            "id": "35550061-18306805914-29590108",
+            "author": "35595383@N06",
+            "authorname": "The Neighborhoods of EYA",
+            "raw": "Montgomery County Real Estate",
+            "_content": "montgomerycountyrealestate",
+            "author_name": "The Neighborhoods of EYA",
+            "machine_tag": 0
+          },
+          {
+            "id": "35550061-18306805914-254770306",
+            "author": "35595383@N06",
+            "authorname": "The Neighborhoods of EYA",
+            "raw": "Montgomery County New Homes",
+            "_content": "montgomerycountynewhomes",
+            "author_name": "The Neighborhoods of EYA",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/eyahomes/18306805914/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

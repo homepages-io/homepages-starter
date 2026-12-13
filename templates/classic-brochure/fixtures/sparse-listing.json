@@ -1,0 +1,232 @@
+{
+  "instances": [
+    {
+      "instance_id": "flap-1",
+      "slots": {
+        "title": "A renovated 1930s home in Miami's Shorecrest.",
+        "paragraph": "A vaulted living room gathers around an Art Deco mantel, and a new kitchen anchors the renovation. Three bedrooms and two baths complete the plan.",
+        "specs": [
+          {
+            "id": "bed-bath",
+            "spec": "bed-bath",
+            "figure": "3 / 2"
+          },
+          {
+            "id": "interior",
+            "spec": "interior",
+            "figure": "1,680"
+          },
+          {
+            "id": "price",
+            "spec": "price",
+            "figure": "$849,000"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "heroPhoto": {
+          "url": "media/front.jpg",
+          "name": "front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a one-storey house, taken from the street in bright daylight. The house is painted white, with a pale grey shingle roof, two front-facing gables with louvred vents, a white chimney and a small pedimented porch over a dark wooden front door. Six-pane windows sit in pairs either side of the door. Three tall palms stand in the front yard, with clipped hedges along the house and a concrete path from the door to the street. A sign post stands in the yard, its sign turned edge-on to the camera. A yellow fire hydrant stands at the left on the grass verge. A wide landscape shot taken straight on, the whole house centred under a blue sky with a few clouds.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "tagline": "A renovated 1930s Shorecrest home with a vaulted living room."
+      }
+    },
+    {
+      "instance_id": "left-1",
+      "slots": {
+        "lead": {
+          "url": "media/living-room.jpg",
+          "name": "living-room.jpg",
+          "alt": null,
+          "account": "A photograph of an empty living room, taken indoors in daylight through a wide cased opening with two square white columns. The room beyond has pale yellow walls, a vaulted ceiling with exposed white-painted beams, and dark hardwood plank floors. A grey cast-stone fireplace surround carved with scrolls and a fan motif frames a brick firebox on a black tile hearth, with a wall sconce on each side. Doorways lead off to other rooms, and part of a kitchen counter shows through the opening at the left. A landscape shot at eye level; the room is unfurnished.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "title": "A renovated 1930s home in Shorecrest.",
+        "overview": "A renovated 1930s home in Miami's Shorecrest, with a vaulted living room gathered around an Art Deco mantel and a new kitchen."
+      }
+    },
+    {
+      "instance_id": "middle-1",
+      "slots": {
+        "title": "A renovated 1930s home in Shorecrest.",
+        "description": "A vaulted living room gathers around an Art Deco mantel, and a new kitchen anchors the renovation. Three bedrooms and two baths complete the plan.",
+        "features": [
+          {
+            "id": "ceiling",
+            "icon": "move-vertical",
+            "title": "Vaulted Living Room",
+            "description": "A vaulted ceiling over the living room."
+          },
+          {
+            "id": "mantel",
+            "icon": "flame",
+            "title": "Art Deco Mantel",
+            "description": "The original mantel in the living room."
+          },
+          {
+            "id": "kitchen",
+            "icon": "chef-hat",
+            "title": "New Kitchen",
+            "description": "A new kitchen at the heart of the renovation."
+          },
+          {
+            "id": "renovated",
+            "icon": "paint-roller",
+            "title": "Renovated",
+            "description": "Updated throughout in the recent renovation."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "right-1",
+      "slots": {
+        "title": "In Miami's Shorecrest neighborhood.",
+        "cafes": [],
+        "restaurants": [
+          {
+            "id": "poi_2",
+            "place_id": "ChIJjXh3xJ3B2YgR7XX6Ya0KZ5U",
+            "name": "Tiagos Tacos",
+            "address": "8700 Biscayne Blvd, Miami Shores, FL 33138, USA",
+            "lat": 25.85553,
+            "lng": -80.18531,
+            "distance_m": 414,
+            "rating": 4.9,
+            "review_count": 1484,
+            "type_label": "Taco Restaurant",
+            "website_uri": "https://tiagostacos.com/miami-shores?utm_source=google",
+            "google_maps_uri": "https://maps.google.com/?cid=10765585174041884141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_9",
+            "place_id": "ChIJr7Qlr9iz2YgRBrmJ7JzgYIs",
+            "name": "Battubelin Italian Restaurant",
+            "address": "749 NE 79th St, Miami, FL 33138, USA",
+            "lat": 25.84816,
+            "lng": -80.18125,
+            "distance_m": 628,
+            "rating": 4.7,
+            "review_count": 766,
+            "type_label": "Italian Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "https://battubelin.com/?utm_source=GMBlisting&utm_medium=organic",
+            "google_maps_uri": "https://maps.google.com/?cid=10043274133624174854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          }
+        ],
+        "parks": [
+          {
+            "id": "poi_1",
+            "place_id": "ChIJwzGzH_yz2YgR2EahBs4BA-o",
+            "name": "Playground North Shorecrest Park",
+            "address": "801 NE 88th St, Miami, FL 33138, USA",
+            "lat": 25.85647,
+            "lng": -80.18071,
+            "distance_m": 312,
+            "rating": 4.5,
+            "review_count": 15,
+            "type_label": "Park",
+            "website_uri": "http://miamidade.gov/",
+            "google_maps_uri": "https://maps.google.com/?cid=16862323414191392472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_6",
+            "place_id": "ChIJBZW38S6y2YgRHh7DIjBGrP0",
+            "name": "Military Trail Park",
+            "address": "825 NE 89th St, Miami, FL 33138, USA",
+            "lat": 25.8577,
+            "lng": -80.17966,
+            "distance_m": 478,
+            "rating": 4.4,
+            "review_count": 157,
+            "type_label": "Park",
+            "website_uri": "http://www.miamidade.gov/parks/military-trail.asp",
+            "google_maps_uri": "https://maps.google.com/?cid=18279062160145587742&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+            "summary": "Grassy park in residential area with winding footpaths, benches & a fenced-off dog area."
+          }
+        ],
+        "shops": [
+          {
+            "id": "poi_8",
+            "place_id": "ChIJ8_YG_Siy2YgRkTUU-57OBeI",
+            "name": "Publix Super Market at Miami Shores",
+            "address": "9050 Biscayne Blvd, Miami Shores, FL 33138, USA",
+            "lat": 25.85874,
+            "lng": -80.18439,
+            "distance_m": 614,
+            "rating": 4.4,
+            "review_count": 3832,
+            "type_label": "Supermarket",
+            "website_uri": "https://www.publix.com/?setstorenumber=794&utm_medium=maps&utm_source=extendednetwork&utm_content=psm_website_url",
+            "google_maps_uri": "https://maps.google.com/?cid=16286650809667827089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+            "summary": "Supermarket chain with a wide selection of groceries, plus deli & bakery departments."
+          },
+          {
+            "id": "poi_10",
+            "place_id": "ChIJV46Ok9Sz2YgRx0bellUkhMQ",
+            "name": "Marky's Gourmet",
+            "address": "687 NE 79th St, Miami, FL 33138, USA",
+            "lat": 25.84816,
+            "lng": -80.18318,
+            "distance_m": 644,
+            "rating": 4.5,
+            "review_count": 738,
+            "type_label": "Grocery Store",
+            "website_uri": "https://www.markys.com/locations/index/view/id/19/",
+            "google_maps_uri": "https://maps.google.com/?cid=14160483078381651655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+            "summary": "Gourmet food store providing imported delicacies from around the world, including caviar & truffles."
+          }
+        ],
+        "transit": [
+          {
+            "id": "poi_3",
+            "place_id": "ChIJC5eyICuy2YgRURzMlTkfdHc",
+            "name": "Biscayne Blvd & NE 83 St",
+            "address": "Miami, FL 33138, USA",
+            "lat": 25.85113,
+            "lng": -80.18472,
+            "distance_m": 426,
+            "rating": 5,
+            "review_count": 1,
+            "type_label": "Bus stop",
+            "google_maps_uri": "https://maps.google.com/?cid=8607539119998639185&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_7",
+            "place_id": "ChIJg14hHCmy2YgRoLax1-6j0pc",
+            "name": "Biscayne Blvd & NE 91 St",
+            "address": "Miami Shores, FL 33138, USA",
+            "lat": 25.85872,
+            "lng": -80.1836,
+            "distance_m": 582,
+            "rating": 5,
+            "review_count": 1,
+            "type_label": "Bus Station",
+            "google_maps_uri": "https://maps.google.com/?cid=10939986691052648096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          }
+        ],
+        "culture": []
+      }
+    }
+  ]
+}

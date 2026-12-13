@@ -1,0 +1,335 @@
+{
+  "instances": [
+    {
+      "instance_id": "flap-1",
+      "slots": {
+        "title": "Three flats under one hipped roof in University Park.",
+        "paragraph": "A one-storey 1948 triplex of three two-bedroom flats, each with its own front door and brick chimney. Units A and B are renovated, with granite-topped kitchens open to their living rooms; Unit A adds a washer and dryer and a sliding door to its patio.\n\nAll three are leased, tenants pay their own electric, and the University of Portland and N Lombard Street are blocks away.",
+        "specs": [
+          {
+            "id": "residences",
+            "spec": "residences",
+            "figure": "3 Units"
+          },
+          {
+            "id": "bed-bath",
+            "spec": "bed-bath",
+            "figure": "2 / 1"
+          },
+          {
+            "id": "interior",
+            "spec": "interior",
+            "figure": "820–890"
+          },
+          {
+            "id": "year-built",
+            "spec": "year-built",
+            "figure": "1948"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "back-1",
+      "slots": {
+        "contacts": [
+          {
+            "bio": "Twelve years trading and managing small apartment buildings in North Portland, every rent roll his own."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "heroPhoto": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of a one-story building from the street, taken outdoors in daylight under a partly cloudy sky. The building has tan horizontal siding with dark trim, a dark shingled hipped roof and three brick chimneys. Three front doors, two dark and one red, each sit under a small roof overhang, reached by short steps with black iron railings. Shrubs, roses and irises grow along the front, and a sloped lawn with two sets of concrete steps leads down to the sidewalk and the street. Three blurred patches beside the doors hide whatever was mounted there. A wide landscape shot taken from across the street at a slight angle, with the asphalt street in the foreground and no people in view.",
+          "width": 2000,
+          "height": 1536,
+          "original": {
+            "width": 2000,
+            "height": 1536
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "tagline": "A fully leased 1948 triplex of three two-bedroom flats in North Portland."
+      }
+    },
+    {
+      "instance_id": "left-1",
+      "slots": {
+        "lead": {
+          "url": "media/a-living-kitchen.jpg",
+          "name": "a-living-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of an empty room facing a kitchen half wall, taken indoors in daylight. A light wood-look plank floor fills the lower half of the frame. A white half wall topped with a speckled stone-look counter ledge, supported at its end by a black post, separates the room from a kitchen with gray painted cabinets, a black refrigerator and a side window with blinds. Two pendant lights and a track light hang above the counter. White baseboard heaters run along the gray walls. A portrait shot at eye level, unfurnished, with no people in view.",
+          "width": 1331,
+          "height": 2047,
+          "original": {
+            "width": 1331,
+            "height": 2047
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "wide": {
+          "url": "media/a-living-kitchen.jpg",
+          "name": "a-living-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of an empty room facing a kitchen half wall, taken indoors in daylight. A light wood-look plank floor fills the lower half of the frame. A white half wall topped with a speckled stone-look counter ledge, supported at its end by a black post, separates the room from a kitchen with gray painted cabinets, a black refrigerator and a side window with blinds. Two pendant lights and a track light hang above the counter. White baseboard heaters run along the gray walls. A portrait shot at eye level, unfurnished, with no people in view.",
+          "width": 1331,
+          "height": 2047,
+          "original": {
+            "width": 1331,
+            "height": 2047
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoA": {
+          "url": "media/b-kitchen.jpg",
+          "name": "b-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen seen over a counter, taken indoors with two pendant lights and a track light on. A speckled gray-and-white stone-look counter with a stainless sink and a chrome faucet fills the foreground. Behind it stand a black electric range with a black hood above it, a short stretch of gray speckled countertop over a gray flat-panel cabinet, and a black refrigerator, with two gray flat-panel upper cabinets with bar handles above the range and counter. The walls are gray. A landscape shot at eye level, empty, with no people in view.",
+          "width": 2047,
+          "height": 1393,
+          "original": {
+            "width": 2047,
+            "height": 1393
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoB": {
+          "url": "media/a-bath-vanity.jpg",
+          "name": "a-bath-vanity.jpg",
+          "alt": null,
+          "account": "A photograph of a bathroom sink, taken indoors with lights on. A white oval sink with a brushed-nickel two-lever faucet is set in a gray speckled countertop with a matching backsplash. White square tile runs above the backsplash on two walls up to a wide mirror, which reflects a gray wall, a dark door, a towel bar and a curved curtain rod. A towel ring and an outlet are on the left wall. A landscape detail shot from just above counter height, with no people in view.",
+          "width": 2048,
+          "height": 1361,
+          "original": {
+            "width": 2048,
+            "height": 1361
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoC": {
+          "url": "media/a-bedroom-closet.jpg",
+          "name": "a-bedroom-closet.jpg",
+          "alt": null,
+          "account": "A photograph of an empty room with a closet, taken indoors in daylight. A white sliding closet door stands half open on the far wall, showing two white wire shelves inside. The walls are gray and a light switch is on the right wall. Brown-gray textured carpet fills the lower half of the frame. A portrait shot at eye level, unfurnished, with no people in view.",
+          "width": 1331,
+          "height": 2047,
+          "original": {
+            "width": 1331,
+            "height": 2047
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photoD": {
+          "url": "media/a-bedroom.jpg",
+          "name": "a-bedroom.jpg",
+          "alt": null,
+          "account": "A photograph of an empty bedroom, taken indoors in daylight. Two pairs of white sliding closet doors fill the right wall. A tall narrow window with white blinds in the left corner looks onto green leaves. The walls are pale gray, the floor is beige carpet, and a white baseboard heater runs along the left wall. A landscape shot at eye level from a corner of the room, unfurnished, with no people in view.",
+          "width": 2047,
+          "height": 1376,
+          "original": {
+            "width": 2047,
+            "height": 1376
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "middle-1",
+      "slots": {
+        "title": "Three two-bedroom flats under one hipped roof.",
+        "summary": "Each flat has its own front door and brick chimney, and Units A and B are renovated, their granite-topped kitchens open to the living rooms.",
+        "features": [
+          {
+            "id": "kitchens",
+            "icon": "chef-hat",
+            "title": "Granite Kitchens",
+            "description": "Granite counters open to the living room in A and B."
+          },
+          {
+            "id": "floors",
+            "icon": "swatch-book",
+            "title": "Wood-Look Floors",
+            "description": "Laminate wood floors through the renovated flats."
+          },
+          {
+            "id": "baths",
+            "icon": "bath",
+            "title": "Refreshed Baths",
+            "description": "Renovated baths in Units A and B."
+          },
+          {
+            "id": "laundry",
+            "icon": "refrigerator",
+            "title": "Washer and Dryer",
+            "description": "An in-unit washer and dryer in Unit A."
+          },
+          {
+            "id": "patio",
+            "icon": "trees",
+            "title": "Private Patio",
+            "description": "A sliding door from Unit A to its own patio."
+          },
+          {
+            "id": "chimneys",
+            "icon": "flame",
+            "title": "Brick Chimneys",
+            "description": "Each flat keeps its own brick chimney."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "right-1",
+      "slots": {
+        "title": "On a quiet street in University Park.",
+        "cafes": [
+          {
+            "id": "poi_6",
+            "place_id": "ChIJ913tL3SnlVQRcm33_qd-Suo",
+            "name": "Chill Chill Chill",
+            "address": "5223 N Lombard St, Portland, OR 97203, USA",
+            "lat": 45.58194,
+            "lng": -122.72199,
+            "distance_m": 471,
+            "rating": 4.7,
+            "review_count": 43,
+            "type_label": "Coffee Shop",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "google_maps_uri": "https://maps.google.com/?cid=16882445413153992050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_9",
+            "place_id": "ChIJI8mU55enlVQRAttaSrEDMtI",
+            "name": "Living Room Coffee",
+            "address": "4818 N Lombard St, Portland, OR 97203, USA",
+            "lat": 45.58036,
+            "lng": -122.71876,
+            "distance_m": 551,
+            "rating": 4.7,
+            "review_count": 60,
+            "type_label": "Coffee Shop",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "https://www.livingroomwinespdx.com/lrc",
+            "google_maps_uri": "https://maps.google.com/?cid=15146172556791962370&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          }
+        ],
+        "restaurants": [
+          {
+            "id": "poi_7",
+            "place_id": "ChIJV04YQmqnlVQRQ1rXBJQSLVY",
+            "name": "Sweet Home Chicken (SHC)",
+            "address": "4940 N Lombard St, Portland, OR 97203, USA",
+            "lat": 45.58081,
+            "lng": -122.72007,
+            "distance_m": 485,
+            "rating": 4.8,
+            "review_count": 201,
+            "type_label": "Takeout Restaurant",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "http://bit.ly/4ivDvQ9",
+            "google_maps_uri": "https://maps.google.com/?cid=6209639888159464003&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_10",
+            "place_id": "ChIJw1yETQCnlVQRvMoJ4UIRnYs",
+            "name": "Taqueria don chalo",
+            "address": "7611 N Exeter Ave, Portland, OR 97203, USA",
+            "lat": 45.58354,
+            "lng": -122.7249,
+            "distance_m": 574,
+            "rating": 4.9,
+            "review_count": 44,
+            "type_label": "Mexican Restaurant",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "google_maps_uri": "https://maps.google.com/?cid=10060216121556585148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          }
+        ],
+        "parks": [
+          {
+            "id": "poi_1",
+            "place_id": "ChIJxcSWevKnlVQRC4FDrg0-LQU",
+            "name": "Portsmouth Park",
+            "address": "N Stanford Ave &, N Depauw St, Portland, OR 97203, USA",
+            "lat": 45.57894,
+            "lng": -122.72425,
+            "distance_m": 99,
+            "rating": 4.3,
+            "review_count": 111,
+            "type_label": "City Park",
+            "website_uri": "http://www.portlandonline.com/parks/finder/index.cfm?PropertyID=527&action=ViewPark",
+            "google_maps_uri": "https://maps.google.com/?cid=373022572620775691&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Portsmouth_Park_%28Portland%2C_Oregon%29.jpg/960px-Portsmouth_Park_%28Portland%2C_Oregon%29.jpg",
+              "width": 960,
+              "height": 640,
+              "attribution": "Visitor7"
+            }
+          },
+          {
+            "id": "poi_12",
+            "place_id": "ChIJKe-l7fCnlVQRv93HeCir_kc",
+            "name": "McKenna Park",
+            "address": "N Princeton St & N Wall Ave, Portland, OR 97203, USA",
+            "lat": 45.58167,
+            "lng": -122.7327,
+            "distance_m": 686,
+            "rating": 4.3,
+            "review_count": 175,
+            "type_label": "City Park",
+            "website_uri": "http://www.portlandonline.com/parks/finder/index.cfm?PropertyID=259&action=ViewPark",
+            "google_maps_uri": "https://maps.google.com/?cid=5187772011090795967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/McKenna_Park%2C_Portland%2C_Oregon.JPG/960px-McKenna_Park%2C_Portland%2C_Oregon.JPG",
+              "width": 960,
+              "height": 720,
+              "attribution": "Another Believer"
+            }
+          }
+        ],
+        "shops": [],
+        "transit": [
+          {
+            "id": "poi_2",
+            "place_id": "ChIJ-TUgSPKnlVQRPHMVcw9rbrg",
+            "name": "N Portsmouth & Princeton",
+            "address": "Portland, OR 97203, USA",
+            "lat": 45.57909,
+            "lng": -122.72647,
+            "distance_m": 123,
+            "type_label": "Bus stop",
+            "website_uri": "http://trimet.org/#tracker/stop/4497",
+            "google_maps_uri": "https://maps.google.com/?cid=13289677264516379452&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          },
+          {
+            "id": "poi_3",
+            "place_id": "ChIJo1gsYPOnlVQRr6Z7GTUf9QA",
+            "name": "N Willamette & Portsmouth",
+            "address": "Portland, OR 97203, USA",
+            "lat": 45.57578,
+            "lng": -122.72831,
+            "distance_m": 374,
+            "type_label": "Bus stop",
+            "website_uri": "http://trimet.org/#tracker/stop/6285",
+            "google_maps_uri": "https://maps.google.com/?cid=68995682215372463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+          }
+        ],
+        "culture": []
+      }
+    }
+  ]
+}

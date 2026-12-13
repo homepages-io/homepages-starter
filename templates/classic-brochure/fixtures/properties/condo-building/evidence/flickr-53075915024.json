@@ -1,0 +1,182 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "53075915024"
+  },
+  "license": {
+    "id": 11,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "53075915024",
+      "secret": "2846a5570c",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1690493430",
+      "isfavorite": 0,
+      "license": "11",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "3a2526e61b",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "87296837@N00",
+        "username": "Tony Webster",
+        "realname": "Tony Webster",
+        "location": "Lander, Wyoming, United States",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "diversey",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "standard",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Apartment Tile Kitchen Backsplash"
+      },
+      "description": {
+        "_content": "Apartment Tile Kitchen Backsplash"
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1690493430",
+        "taken": "2022-03-31 11:10:16",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1786287769"
+      },
+      "views": "13",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "246282-53075915024-806",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Kitchen",
+            "_content": "kitchen",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-4007",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "apartment",
+            "_content": "apartment",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-188610",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "backsplash",
+            "_content": "backsplash",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-1180",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "modern",
+            "_content": "modern",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-1626",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "tile",
+            "_content": "tile",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-7969",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Minneapolis",
+            "_content": "minneapolis",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-944",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Minnesota",
+            "_content": "minnesota",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-53075915024-4074",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "United States",
+            "_content": "unitedstates",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/diversey/53075915024/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}
