@@ -1,0 +1,148 @@
+/* The template's one root sheet: Tailwind, the theme, the font face, and the rules two or
+   more sections share. template.ts imports it first; every section's styles.css follows in
+   import order. Each token is declared once in the plain `@theme`, under the namespace whose
+   utility spends it (`--color-ink` is `text-ink`); a stylesheet reads it as `var(--…)`.
+   Nothing is layered, so a stylesheet rule outranks a utility: one owner per property. */
+
+@import "tailwindcss";
+@import "@homepages/concrete/styles.css";
+
+@theme {
+  --color-background: #faf9f7;
+  --color-beige-2: #d5ccc2;
+  --color-beige-3: #dfd9d1;
+  --color-blue: #ccdbf5;
+  --color-blue-dark: #abbede;
+  --color-divider: #eae5e1;
+  --color-grey: #413d3d;
+  --color-ink: #231f1f;
+  --color-muted: #cabfb3;
+  --color-surface: #f4f2f0;
+  /* The footer's primary button under the pointer: the surface darkened toward ink. */
+  --color-surface-hover: color-mix(in srgb, var(--color-surface) 88%, var(--color-ink));
+  --color-white: #ffffff;
+  --font-body: "Google Sans Flex", system-ui, sans-serif;
+  --text-base: 1rem;
+  --text-hero: 2rem;
+  --text-logo: 1.279rem;
+  --text-small: 0.875rem;
+  --text-subtitle: 1.375rem;
+  --text-title: 1.75rem;
+  --radius-control: 4px;
+  --shadow-dropdown: 0 10px 50px rgb(35 31 31 / 0.6);
+  --shadow-filter-options: 0 10px 50px rgb(35 31 31 / 0.14);
+  --shadow-map-card: 10px 10px 30px rgb(35 31 31 / 0.06);
+  --shadow-map-panel: 0 50px 25px rgb(35 31 31 / 0.14);
+  --shadow-map-pin: 10px 10px 15px rgb(35 31 31 / 0.12);
+  --shadow-map-pin-mobile: 8.451px 8.451px 12.676px rgb(35 31 31 / 0.12);
+  --shadow-sheet: 0 10px 50px rgb(35 31 31 / 0.14);
+  /* The full gallery's photo caps, as fractions of the framework's window height: a lone
+     photo at 70% of the screen, a side-by-side pair at half. */
+  --spacing-photo: calc(var(--concrete-window-h) * 0.7);
+  --spacing-photo-pair: calc(var(--concrete-window-h) * 0.5);
+
+  /* The design's switch points, beside Tailwind's own, in rem like Tailwind's: a px
+     breakpoint would sort ahead of every rem one and lose to an unguarded `lg:`. */
+  --breakpoint-bp390: 24.375rem; /* 390px */
+  --breakpoint-bp425: 26.5625rem; /* 425px */
+  --breakpoint-bp512: 32rem; /* 512px */
+  --breakpoint-bp1280: 80rem; /* 1280px */
+  --breakpoint-bp1440: 90rem; /* 1440px */
+  --breakpoint-bp1920: 120rem; /* 1920px */
+}
+
+/* css-reason: the self-hosted variable face every section sets; the licence is fonts/OFL.txt. */
+@font-face {
+  font-family: "Google Sans Flex";
+  font-style: normal;
+  font-weight: 1 1000;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("./fonts/google-sans-flex-latin.woff2") format("woff2");
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-ink);
+  font-size: var(--text-base);
+}
+
+/* css-reason: iOS Safari fills the area revealed by pulling past the page with one
+   colour, read from the root and the body background colours (body on top). The root
+   carries the colour the page ends on, and the body paints the page colour as an image,
+   which that colour pick ignores: on a page that ends with the footer, its address
+   band's grey (the ink under the band's 4% page tint, the colour a phone shows last);
+   elsewhere (the privacy policy) the page colour. `:root` and `html > body` outrank the
+   dev preview's own `html, body` rule. */
+:root {
+  background-color: var(--color-background);
+}
+
+:root:has(footer.concrete-section) {
+  background-color: color-mix(in srgb, var(--color-background) 4%, var(--color-ink));
+}
+
+html > body {
+  background: linear-gradient(var(--color-background), var(--color-background));
+}
+
+/* css-reason: native scrollbars have no author-owned DOM. The design's thumb is a
+   square-ended 3px divider-coloured bar with no track; the browser still sizes it. */
+*::-webkit-scrollbar {
+  width: 0.1875rem;
+  height: 0.1875rem;
+}
+
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--color-divider);
+  border-radius: 0;
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* Firefox supports the standard color/width API but not an exact pixel width.
+   Do not set it in WebKit/Blink: it overrides their exact-width pseudo-elements. */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-divider) transparent;
+  }
+}
+
+/* css-reason: the listing icons (amenities, favorite places) are exported files tinted to
+   the text colour, which only a mask can do; each modifier sets the one image. */
+.listing-icon {
+  display: block;
+  background-color: currentColor;
+  mask-image: var(--listing-icon-image);
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.listing-icon--parking { --listing-icon-image: url("./assets/icons/parking.svg"); }
+.listing-icon--garage { --listing-icon-image: url("./assets/icons/garage.svg"); }
+.listing-icon--security { --listing-icon-image: url("./assets/icons/security.svg"); }
+.listing-icon--utilities { --listing-icon-image: url("./assets/icons/utilities.svg"); }
+.listing-icon--climate { --listing-icon-image: url("./assets/icons/climate.svg"); }
+.listing-icon--outdoor-space { --listing-icon-image: url("./assets/icons/outdoor-space.svg"); }
+.listing-icon--lobby { --listing-icon-image: url("./assets/icons/lobby.svg"); }
+.listing-icon--kitchen { --listing-icon-image: url("./assets/icons/kitchen.svg"); }
+.listing-icon--architecture { --listing-icon-image: url("./assets/icons/architecture.svg"); }
+.listing-icon--package-room { --listing-icon-image: url("./assets/icons/package-room.svg"); }
+.listing-icon--bike-storage { --listing-icon-image: url("./assets/icons/bike-storage.svg"); }
+.listing-icon--pet-friendly { --listing-icon-image: url("./assets/icons/pet-friendly.svg"); }
+.listing-icon--school { --listing-icon-image: url("./assets/icons/school.svg"); }
+.listing-icon--transit { --listing-icon-image: url("./assets/icons/transit.svg"); }
+.listing-icon--healthcare { --listing-icon-image: url("./assets/icons/healthcare.svg"); }
+
+.listing-quote-icon {
+  --listing-icon-image: url("./assets/icons/quote.svg");
+}

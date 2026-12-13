@@ -1,0 +1,29 @@
+{
+  "name": "classic-carousel",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "homepages dev",
+    "check": "homepages check",
+    "build": "homepages build",
+    "test": "node --import tsx --test \"**/*.test.ts\""
+  },
+  "dependencies": {
+    "@homepages/concrete": "^16.5.0",
+    "lucide-react": "1.28.0",
+    "mapbox-gl": "^3.28.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@homepages/cli": "^16.5.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^22.20.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.23.13"
+  }
+}

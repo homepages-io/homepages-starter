@@ -1,0 +1,132 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo model its Flickr page embeds (title, description, numeric licence, owner, dates and renditions) and Flickr's oEmbed response for the page, which names the licence and its deed.",
+  "captured": "2026-10-07",
+  "source_url": "https://www.flickr.com/photos/urbanelife/3183721744/",
+  "license": {
+    "id": 5,
+    "name": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "owner": {
+    "id": "34170343@N02",
+    "pathAlias": "urbanelife",
+    "username": "urbaneapts",
+    "realname": "Urbane Apartments"
+  },
+  "photo_page": {
+    "status": 200,
+    "photo": {
+      "id": "3183721744",
+      "title": "UrbaneApts / Exterior / Wshington",
+      "description": "Urbane on Washington\nUrbaneLobby.com\nUrbaneBlog.com\nBY: KENNY CORBIN\n",
+      "license": 5,
+      "safetyLevel": 0,
+      "sizes": {
+        "sq": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_s.jpg",
+          "width": 75,
+          "height": 75,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_s.jpg"
+        },
+        "q": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_q.jpg",
+          "width": 150,
+          "height": 150,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_q.jpg"
+        },
+        "t": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_t.jpg",
+          "width": 63,
+          "height": 100,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_t.jpg"
+        },
+        "s": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_m.jpg",
+          "width": 152,
+          "height": 240,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_m.jpg"
+        },
+        "n": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_n.jpg",
+          "width": 202,
+          "height": 320,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_n.jpg"
+        },
+        "w": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_w.jpg",
+          "width": 253,
+          "height": 400,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_w.jpg"
+        },
+        "m": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2.jpg",
+          "width": 316,
+          "height": 500,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2.jpg"
+        },
+        "z": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_z.jpg",
+          "width": 405,
+          "height": 640,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_z.jpg"
+        },
+        "c": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_c.jpg",
+          "width": 506,
+          "height": 800,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_c.jpg"
+        },
+        "l": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_ef118908f2_b.jpg",
+          "width": 648,
+          "height": 1024,
+          "url": "//live.staticflickr.com/3340/3183721744_ef118908f2_b.jpg"
+        },
+        "h": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_67bf47bfa9_h.jpg",
+          "width": 1012,
+          "height": 1600,
+          "url": "//live.staticflickr.com/3340/3183721744_67bf47bfa9_h.jpg"
+        },
+        "k": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_8e7ac708a4_k.jpg",
+          "width": 1296,
+          "height": 2048,
+          "url": "//live.staticflickr.com/3340/3183721744_8e7ac708a4_k.jpg"
+        },
+        "o": {
+          "displayUrl": "//live.staticflickr.com/3340/3183721744_8e15a66dd3_o.jpg",
+          "width": 2447,
+          "height": 3868,
+          "url": "//live.staticflickr.com/3340/3183721744_8e15a66dd3_o.jpg"
+        }
+      }
+    }
+  },
+  "oembed": {
+    "status": 200,
+    "response": {
+      "type": "photo",
+      "flickr_type": "photo",
+      "title": "UrbaneApts / Exterior / Wshington",
+      "author_name": "urbaneapts",
+      "author_url": "https://www.flickr.com/photos/urbanelife/",
+      "width": 648,
+      "height": 1024,
+      "url": "https://live.staticflickr.com/3340/3183721744_ef118908f2_b.jpg",
+      "web_page": "https://www.flickr.com/photos/urbanelife/3183721744/",
+      "thumbnail_url": "https://live.staticflickr.com/3340/3183721744_ef118908f2_q.jpg",
+      "thumbnail_width": 150,
+      "thumbnail_height": 150,
+      "web_page_short_url": "http://flic.kr/p/5Rkpyd",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "license_id": "5",
+      "html": "<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/urbanelife/3183721744/\" title=\"UrbaneApts / Exterior / Wshington by urbaneapts, on Flickr\"><img src=\"https://live.staticflickr.com/3340/3183721744_ef118908f2_b.jpg\" width=\"648\" height=\"1024\" alt=\"UrbaneApts / Exterior / Wshington\"></a><script async src=\"https://embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "version": "1.0",
+      "cache_age": 3600,
+      "provider_name": "Flickr",
+      "provider_url": "https://www.flickr.com/"
+    }
+  }
+}

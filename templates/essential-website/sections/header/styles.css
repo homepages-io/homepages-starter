@@ -1,0 +1,42 @@
+/* css-reason: the bar's street-and-city lockup (ContactFlow.island.tsx) picks what fits by
+   wrapping, which no utility spells. It is one line tall and clips the rest: the zero-width
+   `::before` leads line one, so the street wraps off it whenever it is wider than the bar
+   allows, and the city wraps off whole whenever street and city together are. A dropped
+   street leaves line one empty and uncovers `.header-street-fallback`, stacked in the same
+   cell under the street's opaque background: the street again, abbreviated below `md`, with
+   one ellipsis at its end. The padding, taken back by the margin, keeps descenders inside
+   the clip; the row gap, two lines because line one may hold only the zero-width item, puts
+   line two below it. */
+.header-lockup {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  align-items: baseline;
+  row-gap: 2lh;
+  box-sizing: content-box;
+  height: 1lh;
+  padding-block: 0.25em;
+  margin-block: -0.25em;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.header-lockup::before {
+  content: "";
+}
+
+.header-street-fallback {
+  padding-block: 0.25em;
+  margin-block: -0.25em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* css-reason: the contact dialog's keyboard-safe box, read by its views as
+   `(--modal-viewport-height)` and `(--modal-viewport-top)`. These are the defaults; on a
+   phone ContactFlow.island.tsx overrides them inline from the visual viewport while open. */
+[data-contact-dialog] {
+  --modal-viewport-height: 100dvh;
+  --modal-viewport-top: 0px;
+}

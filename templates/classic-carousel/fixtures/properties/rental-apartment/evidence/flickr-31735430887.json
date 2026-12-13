@@ -1,0 +1,53 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo page's schema.org ImageObject, whose `license` is the deed the photo is published under, and the page's own record of the photo — its numeric Flickr `license` (5 is CC BY-SA 2.0), its owner, title, dates and the sizes it was taken at.",
+  "captured": "2026-10-07",
+  "source_url": "https://www.flickr.com/photos/urbanelife/31735430887/",
+  "license": {
+    "id": 5,
+    "name": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "image_object": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/7835/31735430887_83e068c394_b.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "acquireLicensePage": "https://www.flickr.com/photos/urbanelife/31735430887",
+    "author": {
+      "@type": "Person",
+      "name": "Urbane Apartments",
+      "url": "https://www.flickr.com/photos/urbanelife",
+      "image": "https://farm66.staticflickr.com/65535/buddyicons/34170343@N02.jpg?1585094607#34170343@N02"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Urbane Apartments",
+      "url": "https://www.flickr.com/photos/urbanelife",
+      "image": "https://farm66.staticflickr.com/65535/buddyicons/34170343@N02.jpg?1585094607#34170343@N02"
+    }
+  },
+  "photo": {
+    "id": "31735430887",
+    "title": "310-406",
+    "description": "",
+    "license": 5,
+    "owner": {
+      "nsid": "34170343@N02",
+      "username": "urbaneapts",
+      "realname": "Urbane Apartments",
+      "path_alias": "urbanelife"
+    },
+    "date_taken": "2019-01-08 15:02:31",
+    "date_posted": 1547047626,
+    "rotation": 0,
+    "original": {
+      "width": 5184,
+      "height": 3456
+    },
+    "downloaded": {
+      "url": "https://live.staticflickr.com/7835/31735430887_7aa9016c20_k.jpg",
+      "width": 2048,
+      "height": 1365
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "$comment": "The licence record of one Wikimedia Commons file, captured the day it was downloaded: the response of the Commons API's imageinfo query for the file page, whose `sha1` is the SHA-1 of the bytes downloaded and whose `extmetadata.LicenseShortName` is the licence the page states.",
+  "captured": "2026-10-06",
+  "request": {
+    "api": "https://commons.wikimedia.org/w/api.php",
+    "action": "query",
+    "prop": "imageinfo",
+    "titles": "File:1310 NW Naito.webm"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "normalized": [
+        {
+          "from": "File:1310_NW_Naito.webm",
+          "to": "File:1310 NW Naito.webm"
+        }
+      ],
+      "pages": {
+        "86894814": {
+          "pageid": 86894814,
+          "ns": 6,
+          "title": "File:1310 NW Naito.webm",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2020-02-11T01:02:43Z",
+              "user": "Eatcha",
+              "size": 39198078,
+              "width": 1920,
+              "height": 1080,
+              "duration": 152.626,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/1310_NW_Naito.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:1310_NW_Naito.webm",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=86894814",
+              "sha1": "36247e243d58392fcc207e9576f73574b0d1cbd6",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2020-02-11 01:02:43",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "1310 NW Naito",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "WebM videos|Videos of 2018|Uploaded with video2commons|Videos from Vimeo|Video display resolution 1920 x 1080|License reviewed by YouTubeReviewBot",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "1310 NW Naito Pkwy #201 Portland, OR 97209",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2018-01-28",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/Category:Vimeo\" title=\"Category:Vimeo\">Vimeo</a>: <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"//vimeo.com/253164811\" href=\"https://vimeo.com/253164811\">1310 NW Naito</a> (<a rel=\"nofollow\" class=\"external text\" href=\"//web.archive.org/web/*/https://vimeo.com/253164811\"><span style=\"color:#9602fc\">view archived source</span></a>)",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://vimeo.com/jakedonahue\">Jake Donahue</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Attribution": {
+                  "value": "Jake Donahue",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

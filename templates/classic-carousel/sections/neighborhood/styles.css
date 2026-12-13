@@ -1,0 +1,23 @@
+/* css-reason: the DOM Mapbox GL JS builds at runtime inside the map island's mount, which
+ * the class scanner never sees.
+ *
+ * These rules replace `mapbox-gl/dist/mapbox-gl.css`, which this section does not import:
+ * it declares keyframes and transitions, and a rendered template's compiled CSS is graded
+ * with its package CSS folded in, so importing it fails `rendered-no-motion`. Only the
+ * positioning the engine cannot work without is kept; the motion goes, as a still wants. */
+
+.neighborhood-canvas {
+  overflow: hidden;
+}
+
+.neighborhood-canvas .mapboxgl-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* The engine builds a control container even with every control off; unstyled it would
+   still take the top-left of the frame. The credit is the section's own markup. */
+.neighborhood-canvas .mapboxgl-control-container {
+  display: none;
+}

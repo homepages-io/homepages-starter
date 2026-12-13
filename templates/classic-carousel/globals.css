@@ -1,0 +1,76 @@
+/* The carousel's one root sheet: Tailwind, the theme, DM Sans. The template declares one
+   1080×1350 format and an image frame's window is CSS px at exactly that size, so every
+   value is the design's own pixel number, not a rem approximation. Each token is declared
+   once in the plain `@theme`, under the namespace whose utility spends it (`--color-ink`,
+   `text-ink`). */
+@import "tailwindcss";
+@import "@homepages/concrete/styles.css";
+
+/* DM Sans from this template's own bytes: a capture pins the page to the download worker's
+   loopback origin, so a remote font request is aborted and fails the job. Each subset is
+   a variable font (an `fvar` table), so `100 1000` interpolates the design's 400, 500 and
+   700 rather than synthesising bold. The ranges keep latin-ext off an ASCII slide. */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("./fonts/dm-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url("./fonts/dm-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --color-beige-1: #CABFB3;
+  --color-beige-4: #EAE5E1;
+  --color-beige-5: #F4F2F0;
+  --color-blue: #CCDBF5;
+  --color-grey: #413D3D;
+  --color-ground: #FAF9F7;
+  /* Translucent roles the design derives from ink and ground, named by role so a section
+     never bakes an rgba literal. */
+  --color-ground-dim: rgba(250, 249, 247, 0.75);
+  --color-ground-ghost: rgba(250, 249, 247, 0.042);
+  --color-ground-line: rgba(250, 249, 247, 0.22);
+  --color-ground-muted: rgba(250, 249, 247, 0.44);
+  --color-ground-tint: rgba(250, 249, 247, 0.10);
+  --color-ink: #231F1F;
+  --color-ink-dim: rgba(35, 31, 31, 0.55);
+  --color-ink-hairline: rgba(35, 31, 31, 0.14);
+  /* The tour slide's photo scrim: top, middle and bottom stops. */
+  --color-scrim-hi: rgba(20, 17, 17, 0.52);
+  --color-scrim-lo: rgba(20, 17, 17, 0.62);
+  --color-scrim-mid: rgba(20, 17, 17, 0.34);
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* 24px is the design's body baseline; the named steps are the carousel's fixed hierarchy. */
+  --text-base: 24px;
+  --text-body: 27px;
+  --text-brand: 20px;
+  --text-display: 80px;
+  --text-eyebrow: 22px;
+  --text-head: 34px;
+  --text-label: 19px;
+  --text-stat: 40px;
+  --text-title: 62px;
+  --radius-bar: 14px;
+  --radius-btn: 8px;
+  /* The map pins' lift off the street map. */
+  --shadow-pin: 0 6px 18px rgba(35, 31, 31, 0.13);
+  /* The design's one horizontal margin: 88px of the 1080 frame. */
+  --spacing-gutter: 88px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: var(--color-ground);
+  font-size: var(--text-base);
+}

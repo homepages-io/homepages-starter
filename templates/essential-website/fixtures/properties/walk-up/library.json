@@ -1,0 +1,238 @@
+{
+  "org_contacts": [
+    {
+      "id": "monique-albright",
+      "name": "Monique Albright",
+      "title": "Leasing Manager",
+      "org_name": "Corbel Residential",
+      "bio": "Monique Albright runs leasing for the company's vintage buildings in Royal Oak and Ferndale. She prices each vacancy, screens every application and signs the leases at The Corbel.",
+      "email": "monique@corbelresidential.example",
+      "phone": "(248) 555-0132",
+      "address": {
+        "street": "414 South Main Street",
+        "unit": "Suite 300",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486992,
+        "longitude": -83.1445758
+      },
+      "headshot": {
+        "id": "contact:monique-albright:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-monique.jpg",
+          "name": "headshot-monique.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:monique-albright:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:monique-albright:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "rohan-desai",
+      "name": "Rohan Desai",
+      "title": "Leasing Agent",
+      "org_name": "Corbel Residential",
+      "bio": "Rohan Desai shows apartments six days a week, evenings included, and walks each applicant through parking permits, the laundry room and the move-in checklist.",
+      "email": "rohan@corbelresidential.example",
+      "phone": "(248) 555-0168",
+      "address": {
+        "street": "414 South Main Street",
+        "unit": "Suite 300",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486992,
+        "longitude": -83.1445758
+      },
+      "headshot": {
+        "id": "contact:rohan-desai:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-rohan.jpg",
+          "name": "headshot-rohan.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:rohan-desai:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:rohan-desai:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "marisol-ibarra",
+      "name": "Marisol Ibarra",
+      "title": "Property Manager",
+      "org_name": "Corbel Residential",
+      "bio": "Marisol Ibarra manages the building's maintenance, turnovers and renewals, and has looked after The Corbel's radiators and roof for more than a decade.",
+      "email": "marisol@corbelresidential.example",
+      "phone": "(248) 555-0191",
+      "address": {
+        "street": "414 South Main Street",
+        "unit": "Suite 300",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486992,
+        "longitude": -83.1445758
+      },
+      "headshot": {
+        "id": "contact:marisol-ibarra:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-marisol.jpg",
+          "name": "headshot-marisol.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:marisol-ibarra:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:marisol-ibarra:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 960,
+          "height": 220,
+          "original": {
+            "width": 960,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

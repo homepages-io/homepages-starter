@@ -1,0 +1,22 @@
+{
+  "format": 4,
+  "properties": [
+    "properties/condo-building",
+    "properties/walk-up",
+    "properties/lake-condo"
+  ],
+  "fixtures": [
+    {
+      "content": "condo-building.json",
+      "property": "properties/condo-building"
+    },
+    {
+      "content": "walk-up.json",
+      "property": "properties/walk-up"
+    },
+    {
+      "content": "lake-condo.json",
+      "property": "properties/lake-condo"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Text checks out with LF line endings on every OS. `homepages check` refuses a text
+# file with CRLF endings: the same commit would otherwise build a new template version.
+* text=auto eol=lf

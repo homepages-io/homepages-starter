@@ -1,0 +1,237 @@
+{
+  "listing_intent": "for_sale",
+  "description": "Renovated 1930s Shorecrest home with a vaulted living room, an Art Deco mantel and a new kitchen.",
+  "address": {
+    "street": "757 NE 85th Street",
+    "city": "Miami",
+    "state": "FL",
+    "postal": "33138",
+    "latitude": 25.853795,
+    "longitude": -80.181655
+  },
+  "uploads": [
+    {
+      "id": "front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/front.jpg",
+        "name": "front.jpg",
+        "alt": null,
+        "account": "A photograph of the front of a one-storey house, taken from the street in bright daylight. The house is painted white, with a pale grey shingle roof, two front-facing gables with louvred vents, a white chimney and a small pedimented porch over a dark wooden front door. Six-pane windows sit in pairs either side of the door. Three tall palms stand in the front yard, with clipped hedges along the house and a concrete path from the door to the street. A sign post stands in the yard, its sign turned edge-on to the camera. A yellow fire hydrant stands at the left on the grass verge. A wide landscape shot taken straight on, the whole house centred under a blue sky with a few clouds.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room.jpg",
+        "name": "living-room.jpg",
+        "alt": null,
+        "account": "A photograph of an empty living room, taken indoors in daylight through a wide cased opening with two square white columns. The room beyond has pale yellow walls, a vaulted ceiling with exposed white-painted beams, and dark hardwood plank floors. A grey cast-stone fireplace surround carved with scrolls and a fan motif frames a brick firebox on a black tile hearth, with a wall sconce on each side. Doorways lead off to other rooms, and part of a kitchen counter shows through the opening at the left. A landscape shot at eye level; the room is unfurnished.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room-2.jpg",
+        "name": "living-room-2.jpg",
+        "alt": null,
+        "account": "A photograph of an empty living room, taken indoors in daylight. The room has pale yellow walls, a vaulted ceiling with exposed white-painted beams and trusses, and hardwood plank floors. A grey cast-stone fireplace carved with scrolls and a fan motif stands against the left wall on a black tile hearth, with a wall sconce on each side. Two cased doorways lead off the back wall, one to a room with a window onto greenery; a kitchen with white cabinets shows through the opening at the far left. A wide landscape shot from a corner of the room; it is unfurnished.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "fireplace",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/fireplace.jpg",
+        "name": "fireplace.jpg",
+        "alt": null,
+        "account": "A close-up photograph of a fireplace mantel, taken indoors from above at an angle. The grey cast-stone mantel is carved in relief with scrolls, a fan or shell motif and fluted panels, over a brick firebox and a black tile hearth. Part of a hardwood floor and a white door frame show at the right. A detail shot in daylight; the carving fills most of the frame.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-dining.jpg",
+        "name": "living-dining.jpg",
+        "alt": null,
+        "account": "A photograph of an empty open room, taken indoors in daylight. A vaulted ceiling with exposed white-painted beams and trusses rises over pale yellow walls and a glossy hardwood plank floor. A wide cased opening at the back, split by square white columns, leads to a second room with a six-over-six window onto greenery. A carved grey stone fireplace on a black tile hearth stands at the right, with a wall sconce above it; a doorway beside it shows part of a white kitchen. A wide landscape shot from one end of the room; it is unfurnished.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "family-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/family-room.jpg",
+        "name": "family-room.jpg",
+        "alt": null,
+        "account": "A photograph of an empty room, taken indoors in daylight. At the left a short flight of wooden-treaded steps rises through a white-cased opening to a louvred door; beside it a dark doorway opens to a closet. The walls are pale yellow above white trim, over a hardwood plank floor. A wide cased opening at the right shows a white kitchen with a long counter on turned legs, recessed ceiling lights and glass doors onto greenery. A landscape shot at eye level; the room is unfurnished.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen.jpg",
+        "name": "kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen, taken indoors in bright daylight. White shaker-style cabinets line the walls under a pale stone countertop, with white subway tile behind a stainless steel and black electric range and a stainless chimney hood. A stainless side-by-side refrigerator stands at the left. A long pale stone-topped island on turned white legs holds a stainless sink. A window over the counter looks onto a tree, and a pair of glass doors at the right opens onto greenery. The floor is hardwood planks, and recessed lights are set in the ceiling. A landscape shot from one end of the room looking down its length; the kitchen is empty and unstaged.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bathroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bathroom.jpg",
+        "name": "bathroom.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom vanity, taken indoors. Two undermount white sinks with chrome single-lever faucets are set in a long speckled pale stone countertop over white cabinet doors with bar handles. White subway tile covers the wall behind, with a white-framed mirror above each sink; one mirror reflects a white panel door and a window. An olive-yellow wall with a light switch plate stands at the right, and white subway tile and a chrome shower valve show at the far right edge. A landscape shot at eye level under indoor light; the room is empty.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bathroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bathroom-2.jpg",
+        "name": "bathroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors. A speckled pale stone countertop with two undermount white sinks and a chrome single-lever faucet runs along the left over white cabinets with bar handles, under a white-framed mirror on a white subway-tile wall. An olive-yellow wall with a switch and outlet plate stands in the middle. At the right, a shower lined in white subway tile has a six-pane window and a tiled floor. A landscape shot at an angle from the doorway; the room is empty and bright from the window.",
+        "width": 2048,
+        "height": 1530,
+        "original": {
+          "width": 2048,
+          "height": 1530
+        },
+        "crop": null,
+        "mobile": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "front"
+    },
+    {
+      "media": "living-room"
+    },
+    {
+      "media": "living-room-2"
+    },
+    {
+      "media": "fireplace"
+    },
+    {
+      "media": "living-dining"
+    },
+    {
+      "media": "family-room"
+    },
+    {
+      "media": "kitchen"
+    },
+    {
+      "media": "bathroom"
+    },
+    {
+      "media": "bathroom-2"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_01",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1680,
+      "price": "849000"
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "marisol-ferrer"
+    }
+  ]
+}

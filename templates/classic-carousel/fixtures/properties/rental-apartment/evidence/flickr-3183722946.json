@@ -1,0 +1,53 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo page's schema.org ImageObject, whose `license` is the deed the photo is published under, and the page's own record of the photo — its numeric Flickr `license` (5 is CC BY-SA 2.0), its owner, title, dates and the sizes it was taken at.",
+  "captured": "2026-10-07",
+  "source_url": "https://www.flickr.com/photos/urbanelife/3183722946/",
+  "license": {
+    "id": 5,
+    "name": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "image_object": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/3103/3183722946_1c4c56c568_b.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "acquireLicensePage": "https://www.flickr.com/photos/urbanelife/3183722946",
+    "author": {
+      "@type": "Person",
+      "name": "Urbane Apartments",
+      "url": "https://www.flickr.com/photos/urbanelife",
+      "image": "https://farm66.staticflickr.com/65535/buddyicons/34170343@N02.jpg?1585094607#34170343@N02"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Urbane Apartments",
+      "url": "https://www.flickr.com/photos/urbanelife",
+      "image": "https://farm66.staticflickr.com/65535/buddyicons/34170343@N02.jpg?1585094607#34170343@N02"
+    }
+  },
+  "photo": {
+    "id": "3183722946",
+    "title": "UrbaneApts / Exterior / Wshington",
+    "description": "Urbane on Washington\nUrbaneLobby.com\nUrbaneBlog.com\nBY: KENNY CORBIN\n",
+    "license": 5,
+    "owner": {
+      "nsid": "34170343@N02",
+      "username": "urbaneapts",
+      "realname": "Urbane Apartments",
+      "path_alias": "urbanelife"
+    },
+    "date_taken": "2008-10-09 01:01:43",
+    "date_posted": 1231548277,
+    "rotation": 0,
+    "original": {
+      "width": 3000,
+      "height": 2008
+    },
+    "downloaded": {
+      "url": "https://live.staticflickr.com/3103/3183722946_b4b1b88396_k.jpg",
+      "width": 2048,
+      "height": 1371
+    }
+  }
+}

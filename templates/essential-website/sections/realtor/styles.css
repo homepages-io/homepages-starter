@@ -1,0 +1,678 @@
+/* css-reason: the solo, collapsed and expanded cards, and the layouts per member count
+   (data-cardinality), place the same slot markers in different grid areas; utilities
+   cannot express mutually exclusive template-area maps without drawing a Slot.* twice.
+   Media queries are the template's named breakpoints in rem (24.375 = bp390,
+   26.5625 = bp425, 32 = bp512, 48 = md, 64 = lg, 80 = bp1280, 90 = bp1440, 120 = bp1920). */
+.realtor-card img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.realtor-card[data-mode="solo"] {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "image image"
+    "details details"
+    "identity identity"
+    "socials logo";
+  row-gap: 1.25rem;
+  column-gap: 0.75rem;
+  align-items: end;
+}
+
+.realtor-card[data-mode="collapsed"] {
+  position: relative;
+  display: flex;
+  width: 16.25rem;
+  flex-shrink: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.realtor-card[data-mode="expanded"] {
+  position: relative;
+  display: grid;
+  width: 16.25rem;
+  flex-shrink: 0;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto auto;
+  grid-template-areas:
+    "details details"
+    "identity identity"
+    "socials socials"
+    "logo logo";
+  row-gap: 1rem;
+  column-gap: 0.75rem;
+  align-items: start;
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  padding: 1rem;
+}
+
+.realtor-card__image {
+  grid-area: image;
+  aspect-ratio: 10 / 13;
+  opacity: 1;
+  transition: opacity 250ms ease-in-out;
+}
+
+.realtor-card[data-mode="solo"] .realtor-card__image {
+  aspect-ratio: 1;
+}
+
+.realtor-card__details {
+  display: flex;
+  grid-area: details;
+}
+
+.realtor-card[data-mode="expanded"] .realtor-card__identity {
+  align-self: end;
+  margin-top: auto;
+}
+
+/* An open card gives the name and title the full width. On the narrowest card the
+   logo takes a row of its own beneath the icons; from bp390 it shares the social row,
+   as the single agent's does, and takes whatever width the icons leave. */
+.realtor-card[data-mode="expanded"] .realtor-card__logo {
+  display: flex;
+  align-self: center;
+  min-width: 0;
+}
+
+.realtor-card[data-mode="expanded"] .realtor-card__logo img {
+  object-position: left center;
+}
+
+.realtor-card__socials {
+  display: flex;
+  grid-area: socials;
+  gap: 0.75rem;
+}
+
+.realtor-card__identity {
+  grid-area: identity;
+}
+
+/* The brokerage logo: a set height and a capped width, the mark keeping its own
+   aspect ratio inside. A wide wordmark grows until it meets the width cap; a squarer
+   mark grows until it meets the height. The box hugs the mark sideways, so a contained
+   wordmark is only ever letterboxed above, and sits on the row's bottom edge. Cards
+   (2+ agents) take the smaller box, the single agent the larger one, up to its column's
+   width from 1440. An uploaded logo often carries a transparent margin, so the boxes run
+   larger than the mark itself is meant to read. */
+.realtor-card__logo {
+  grid-area: logo;
+  --realtor-logo-height: 2.75rem;
+  --realtor-logo-max-width: 10rem;
+}
+
+.realtor-card[data-mode="solo"] .realtor-card__logo {
+  --realtor-logo-height: 4rem;
+  --realtor-logo-max-width: 13.75rem;
+}
+
+.realtor-card__logo img {
+  display: block;
+  width: auto;
+  height: var(--realtor-logo-height);
+  max-width: min(var(--realtor-logo-max-width), 100%);
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.realtor-card[data-mode="collapsed"] .realtor-card__details,
+.realtor-card[data-mode="collapsed"] .realtor-card__socials,
+.realtor-card[data-mode="collapsed"] .realtor-card__logo {
+  display: none;
+}
+
+.realtor-card[data-mode="expanded"] .realtor-card__image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .realtor-card__image {
+    transition: none;
+  }
+}
+
+.realtor-card[data-mode="collapsed"] .realtor-card__identity {
+  background: var(--color-surface);
+  padding: 1rem;
+}
+
+.realtor-social-link {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.realtor-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.realtor-stage {
+  width: 100%;
+}
+
+.realtor-title {
+  max-width: 100%;
+}
+
+.realtor-viewport {
+  width: 100%;
+}
+
+.realtor-layout:not([data-cardinality="1"]) .realtor-viewport {
+  width: calc(100% + 1.5rem);
+  margin-inline: -0.75rem;
+  padding-inline: 0.75rem;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+}
+
+.realtor-layout:not([data-cardinality="1"]) .realtor-team {
+  display: flex;
+  gap: 0.5rem;
+}
+
+@media (min-width: 24.375rem) {
+  .realtor-layout:not([data-cardinality="1"]) .realtor-viewport {
+    width: calc(100% + 2rem);
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+
+  .realtor-card[data-mode="collapsed"],
+  .realtor-card[data-mode="expanded"] {
+    width: 18.75rem;
+  }
+
+  .realtor-card[data-mode="expanded"] {
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "details details"
+      "identity identity"
+      "socials logo";
+  }
+
+  .realtor-card[data-mode="expanded"] .realtor-card__logo {
+    justify-content: flex-end;
+  }
+
+  .realtor-card[data-mode="expanded"] .realtor-card__logo img {
+    object-position: right center;
+  }
+
+  .realtor-card__logo {
+    --realtor-logo-height: 3.25rem;
+    --realtor-logo-max-width: 11.25rem;
+  }
+}
+
+@media (min-width: 26.5625rem) {
+  .realtor-card[data-mode="collapsed"],
+  .realtor-card[data-mode="expanded"] {
+    width: 20.625rem;
+  }
+}
+
+@media (min-width: 32rem) {
+  .realtor-card[data-mode="collapsed"],
+  .realtor-card[data-mode="expanded"] {
+    width: 25rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  .realtor-layout:not([data-cardinality="1"]) .realtor-viewport {
+    width: calc(100% + 2.5rem);
+    margin-inline: -1.25rem;
+    padding-inline: 1.25rem;
+  }
+
+  .realtor-layout:not([data-cardinality="1"]) .realtor-team {
+    gap: 0.75rem;
+  }
+
+  .realtor-card[data-mode="collapsed"],
+  .realtor-card[data-mode="expanded"] {
+    width: 36.25rem;
+  }
+
+  .realtor-card[data-mode="solo"] .realtor-card__logo {
+    --realtor-logo-height: 4.5rem;
+    --realtor-logo-max-width: 16.25rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  .realtor-layout:not([data-cardinality="1"]) .realtor-viewport {
+    width: 100%;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+
+  .realtor-layout[data-cardinality="2"] {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 0.75rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-stage,
+  .realtor-layout[data-cardinality="2"] .realtor-viewport,
+  .realtor-layout[data-cardinality="2"] .realtor-team {
+    display: contents;
+  }
+
+  .realtor-layout[data-cardinality="3"] .realtor-viewport {
+    overflow: visible;
+  }
+
+  .realtor-layout[data-cardinality="3"] .realtor-team {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    align-items: start;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card,
+  .realtor-layout[data-cardinality="3"] .realtor-card {
+    width: 100%;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="collapsed"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="collapsed"] {
+    height: 28.125rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="expanded"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="expanded"] {
+    min-height: 28.125rem;
+    overflow: visible;
+    padding: 1rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card__image,
+  .realtor-layout[data-cardinality="3"] .realtor-card__image {
+    height: 23.125rem;
+    aspect-ratio: auto;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="collapsed"] .realtor-card__identity,
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="collapsed"] .realtor-card__identity {
+    min-height: 5rem;
+    padding: 1.25rem 1rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-stage {
+    left: 50%;
+    width: 100cqw;
+    transform: translateX(-50%);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-viewport {
+    padding-inline: 1rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-team {
+    align-items: start;
+    gap: 0.75rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card {
+    width: clamp(18.75rem, calc(23.4375vw + 3.75rem), 22.5rem);
+    min-height: 28.125rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="collapsed"] {
+    height: 28.125rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card__image {
+    height: 21.5rem;
+    aspect-ratio: auto;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="collapsed"] .realtor-card__identity {
+    min-height: 5rem;
+    padding: 1.25rem 1rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="expanded"] {
+    min-height: 28.125rem;
+    overflow: visible;
+    padding: 1rem;
+  }
+
+  .realtor-control {
+    top: 10.75rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    translate: 0 -50%;
+  }
+
+  .realtor-control--previous {
+    left: 1rem;
+  }
+
+  .realtor-control--next {
+    right: 1rem;
+  }
+
+  .realtor-edge-fade {
+    top: 0;
+    width: 6.69725rem;
+    height: 100%;
+  }
+
+  .realtor-layout[data-cardinality="1"] {
+    display: grid;
+    grid-template-columns: calc(48.828125vw - 4.0625rem) calc(52.34375vw - 2.875rem);
+    grid-template-rows: auto auto auto 1fr auto;
+    justify-content: space-between;
+    row-gap: 1rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-title {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: start;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-stage,
+  .realtor-layout[data-cardinality="1"] .realtor-viewport,
+  .realtor-layout[data-cardinality="1"] .realtor-team,
+  .realtor-layout[data-cardinality="1"] .realtor-card {
+    display: contents;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__image {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    height: auto;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__details {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  /* The name on its own line, the title beneath it, as on every card. */
+  .realtor-layout[data-cardinality="1"] .realtor-card__identity {
+    display: flex;
+    flex-direction: column;
+    grid-column: 1;
+    grid-row: 3;
+    align-self: start;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__socials {
+    grid-column: 1;
+    grid-row: 5;
+    gap: 0.5325rem;
+    align-self: end;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-social-link {
+    width: 1.42rem;
+    height: 1.42rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-social-link[aria-label="LinkedIn"] {
+    order: 1;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-social-link[aria-label="Instagram"] {
+    order: 2;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-social-link[aria-label="WhatsApp"] {
+    order: 3;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__logo {
+    grid-column: 1;
+    grid-row: 5;
+    align-self: end;
+    justify-self: end;
+  }
+}
+
+@media (min-width: 80rem) {
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card {
+    width: clamp(22.5rem, calc(31.25vw - 2.5rem), 25.625rem);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card__image {
+    height: 20.8125rem;
+  }
+}
+
+@media (min-width: 90rem) {
+  .realtor-layout {
+    gap: 3rem;
+  }
+
+  .realtor-card__logo {
+    --realtor-logo-height: 4rem;
+    --realtor-logo-max-width: 15rem;
+  }
+
+  .realtor-card[data-mode="solo"] .realtor-card__logo {
+    --realtor-logo-height: 5.5rem;
+    --realtor-logo-max-width: 18.75rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="collapsed"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="collapsed"] {
+    height: 34.5rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="expanded"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="expanded"] {
+    min-height: 34.5rem;
+    padding: 1.5rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card__image,
+  .realtor-layout[data-cardinality="3"] .realtor-card__image {
+    height: 28.75rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="collapsed"] .realtor-card__identity,
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="collapsed"] .realtor-card__identity {
+    min-height: 5.75rem;
+    padding: 1.5rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] {
+    /* Interpolates the 410px card at 1440 to the 499px card at 1920. */
+    --realtor-card-width: clamp(25.625rem, calc(18.541667cqw + 8.9375rem), 31.1875rem);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-viewport {
+    padding-inline: 1.25rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card {
+    width: var(--realtor-card-width);
+    min-height: calc(var(--realtor-card-width) + 5.8125rem);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="collapsed"] {
+    height: calc(var(--realtor-card-width) + 5.8125rem);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card__image {
+    height: calc(var(--realtor-card-width) + 0.0625rem);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="expanded"] {
+    min-height: calc(var(--realtor-card-width) + 5.8125rem);
+    padding: 1.5rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="collapsed"] .realtor-card__identity {
+    min-height: 5.75rem;
+    padding: 1.5rem;
+  }
+
+  .realtor-control {
+    top: calc((var(--realtor-card-width) + 0.0625rem) / 2);
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .realtor-control--previous {
+    left: 1.25rem;
+  }
+
+  .realtor-control--next {
+    right: 1.25rem;
+  }
+
+  .realtor-edge-fade {
+    width: 9.125rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] {
+    min-height: 35.625rem;
+    grid-template-columns: 18.75rem 0.0625rem minmax(0, 1fr) 35.625rem;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 2rem;
+    justify-content: normal;
+  }
+
+  .realtor-layout[data-cardinality="1"]::after {
+    content: "";
+    grid-column: 2;
+    grid-row: 1 / -1;
+    background: var(--color-divider);
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__details {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__identity {
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__socials {
+    grid-column: 3;
+    grid-row: 3;
+    gap: 0.75rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-social-link {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__logo {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__image {
+    grid-column: 4;
+    grid-row: 1 / -1;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+@media (min-width: 120rem) {
+  .realtor-layout:not([data-cardinality="4-plus"]) {
+    margin-inline: auto;
+    max-width: 95rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-title {
+    margin-left: calc((100% - 95rem) / 2);
+    max-width: 95rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-viewport {
+    padding-left: calc((100% - 95rem) / 2);
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card:last-child {
+    margin-right: calc((100cqw - 95rem) / 2);
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="collapsed"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="collapsed"] {
+    height: 37rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card[data-mode="expanded"],
+  .realtor-layout[data-cardinality="3"] .realtor-card[data-mode="expanded"] {
+    min-height: 37rem;
+  }
+
+  .realtor-layout[data-cardinality="2"] .realtor-card__image,
+  .realtor-layout[data-cardinality="3"] .realtor-card__image {
+    height: 31.25rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card {
+    width: 31.1875rem;
+    min-height: 37rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="collapsed"] {
+    height: 37rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card__image {
+    height: 31.25rem;
+  }
+
+  .realtor-layout[data-cardinality="4-plus"] .realtor-card[data-mode="expanded"] {
+    min-height: 37rem;
+  }
+
+  .realtor-control {
+    top: 50%;
+  }
+
+  .realtor-control--previous {
+    left: 3rem;
+  }
+
+  .realtor-control--next {
+    right: 3rem;
+  }
+
+  .realtor-edge-fade {
+    width: 15.1875rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] {
+    grid-template-columns: 21.125rem 0.0625rem 30.1875rem 35.625rem;
+  }
+
+  .realtor-card[data-mode="solo"] .realtor-card__logo {
+    --realtor-logo-height: 6rem;
+    --realtor-logo-max-width: 21.125rem;
+  }
+
+  .realtor-layout[data-cardinality="1"] .realtor-card__image {
+    transform: translateX(2rem);
+  }
+}

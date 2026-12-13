@@ -1,0 +1,1068 @@
+{
+  "listing_intent": "for_rent",
+  "description": "The Corbel is a four-storey red-brick walk-up from the 1930s on West Sixth Street, a block from Washington Avenue and a short walk to the restaurants and shops of downtown Royal Oak. The building was renovated floor by floor: a marble-stepped lobby keeps its clay-tile wall and the original stair, and the apartments pair exposed brick and cast-iron radiators with granite kitchens and ductless air conditioning. Most open through French doors onto glass Juliet rails over the street. Eight of its apartments are on this lease-up, from window studios to a corner two-bedroom with two baths; heat and water are included and the building has on-site laundry and bike storage.",
+  "address": {
+    "street": "318 West Sixth Street",
+    "city": "Royal Oak",
+    "state": "MI",
+    "postal": "48067",
+    "latitude": 42.485673,
+    "longitude": -83.146931
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. A small placard in one upper window and the marks on the canopy, the sign panel and the shop door are blurred or too small to read. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "facade",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/facade.jpg",
+        "name": "facade.jpg",
+        "alt": null,
+        "account": "A photograph of the upper floors of a four-storey brick apartment building, taken from street level looking steeply up, in bright daylight under a deep blue sky. Grey panelled bays frame black-framed French doors behind glass rails with green top rails; single windows with pale stone surrounds sit in the red brick between them. A streetlight rises in front of the facade, tree leaves show at the right edge, and the top of a yellow sign panel with no legible lettering runs along the bottom. A landscape shot in which the sky fills the upper half and the building cuts diagonally across the frame.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lobby",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lobby.jpg",
+        "name": "lobby.jpg",
+        "alt": null,
+        "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp and hung with two colourful painted panels; a corrugated metal wainscot runs beneath it above a marble base. The floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lobby-stair",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lobby-stair.jpg",
+        "name": "lobby-stair.jpg",
+        "alt": null,
+        "account": "A photograph of a building's entrance lobby, taken indoors in daylight. Pinkish marble steps climb on the left beside a wood-and-glass handrail toward a stair with dark balusters that rises through an arched opening. The wall on the right is exposed ribbed tan clay tile patched with red brick, with one lit caged wall lamp and three tall colourful painted panels of figures and abstract shapes hung side by side; a corrugated metal wainscot runs beneath them. The floor is small square tiles in earthy tones. A landscape shot from the foot of the steps, empty of people.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "stair-hall",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/stair-hall.jpg",
+        "name": "stair-hall.jpg",
+        "alt": null,
+        "account": "A photograph of a stair hall inside an older building, taken indoors in dim light. A narrow stair with black balusters and diamond-plate metal treads climbs through a round-arched opening in a cream textured plaster wall. A panelled grey door with a brass pull stands on the left beside a small brass push-button plate, and a second arched recess with a dark wooden ledge sits on the right. The floor is small square tiles in mixed brown and grey tones, and a perforated panel fills the ceiling. A portrait shot taken low, looking up toward the arch, with no people present.",
+        "width": 1296,
+        "height": 2048,
+        "original": {
+          "width": 1296,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "201-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/201-living.jpg",
+        "name": "201-living.jpg",
+        "alt": null,
+        "account": "A photograph of an empty room in an apartment, taken indoors in bright daylight. Two double-hung windows with white blinds sit in a grey wall, with a black cast-iron radiator between them beside a pipe wrapped in white insulation. A ceiling fan with a light kit hangs from the ceiling, and metal conduit with surface-mounted outlets runs along the walls above white baseboards. The floor is light wood-look planks. A landscape shot from a corner of the room, the windows bright and overexposed; the room is unfurnished.",
+        "width": 2048,
+        "height": 1412,
+        "original": {
+          "width": 2048,
+          "height": 1412
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "201-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/201-kitchen.jpg",
+        "name": "201-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a small kitchen, taken indoors with the pendant lights on. Two white upper cabinets sit over a black range hood, a black electric range and a black refrigerator, with a short speckled stone counter over a grey drawer between them. A speckled stone counter with a stainless steel sink fills the foreground, lit by two perforated metal pendant lights. A dark panelled door stands on the left beside a short white half-wall. A landscape shot straight on across the counter; the kitchen is empty and unstaged.",
+        "width": 2048,
+        "height": 1259,
+        "original": {
+          "width": 2048,
+          "height": 1259
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "201-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/201-closet.jpg",
+        "name": "201-closet.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open main room, taken indoors in daylight. On the left a closet with a sliding mirrored door stands open on white wire shelving; the mirror reflects a window and a ceiling fan. Beyond on the right is an open kitchen: white upper cabinets over a black range hood, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights. A white wall-mounted air-conditioning unit hangs high on the right wall, and a dark door stands at the back beside the range. The floor is light wood-look planks. A landscape shot at eye level; the space is empty and unfurnished.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "206-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/206-living.jpg",
+        "name": "206-living.jpg",
+        "alt": null,
+        "account": "A photograph of an empty apartment room, taken indoors on an overcast day with the ceiling-fan light on. The far wall holds a wide black-framed opening under a transom: a glass door with blinds on the left and a French door standing open on the right onto a glass rail with a green top rail. Through the open door are a rear lot with dumpsters, a white fence, a parked delivery truck and brick buildings. To the right of the doors, a section of exposed ribbed clay tile and brick holds a double-hung window, with a black cast-iron radiator beside it and a pale grey wall beyond. The floor is light wood-look planks. A wide landscape shot from a corner; the room is unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "206-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/206-closet.jpg",
+        "name": "206-closet.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open main room, taken indoors with the lights on. A closet with two black sliding doors fills the left side. Beyond it, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights. A white wall-mounted air-conditioning unit hangs on the right-hand grey wall. The floor is light wood-look planks. A wide landscape shot from a corner; the room is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "206-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/206-kitchen.jpg",
+        "name": "206-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open kitchen and main room, taken indoors with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink sits in the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit. Beyond it the room runs to a far wall of three black-framed glass doors with blinds under a transom, set between sections of exposed ribbed clay tile and brick; a black cast-iron radiator stands to their left. The floor is light wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "208-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/208-living.jpg",
+        "name": "208-living.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open main room, taken indoors with the ceiling-fan light on. On the left are a pale grey wall and a closet with two black sliding doors, with an electrical panel in the wall beside it. On the right, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights; a dark door stands beside the range. The floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "208-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/208-kitchen.jpg",
+        "name": "208-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open kitchen and main room, taken indoors in daylight with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink fills the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit. The room beyond ends in three black-framed glass doors with blinds under a transom, flanked by exposed ribbed clay tile and brick; a black cast-iron radiator stands to their left and a pipe wrapped in white insulation runs up the brick on the right. The floor is dark grey-brown wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "208-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/208-bath.jpg",
+        "name": "208-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors under artificial light. Olive-green walls surround a white toilet, a white sink with brushed-nickel faucets set in a wall-mounted top, and a wide frameless mirror that reflects a dark-tiled shower. Two pipes wrapped in white insulation, one of them stained, run up the corner behind the toilet. The floor is large dark tiles with a border of small white square tiles at the wall base. A landscape shot from the open doorway, a door knob in the left foreground; the room is empty.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "306-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/306-living.jpg",
+        "name": "306-living.jpg",
+        "alt": null,
+        "account": "A photograph of an empty apartment room, taken indoors in daylight with the ceiling-fan light on. The far wall holds three black-framed glass doors with blinds under a transom, with a glass rail and low rooftops beyond them. To their right, a section of exposed ribbed clay tile and brick holds a double-hung window with white blinds looking out over rooftops and trees. Black cast-iron radiators stand to the left of the doors and at the right edge, and metal conduit runs along the brick. The other walls are pale grey and the floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "306-closet",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/306-closet.jpg",
+        "name": "306-closet.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open main room, taken indoors with the ceiling-fan light on. A closet with a sliding mirrored door stands partly open in the middle on white wire shelving, beside an electrical panel in the wall. On the right, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights; a dark door stands beside the range. The counter is lightly staged with a blue plate on a placemat, a glass, two bottles and a pink vase of dried stems. The floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is otherwise empty.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "306-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/306-kitchen.jpg",
+        "name": "306-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open kitchen and main room, taken indoors in daylight with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink sits in the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit; it is staged with a blue plate on a placemat, a glass and a pink vase of dried stems. The room beyond ends in three black-framed glass doors with blinds under a transom, flanked by exposed ribbed clay tile and brick, with a black cast-iron radiator to their left. A black refrigerator edges into the left of the frame. The floor is dark grey-brown wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is otherwise unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-living.jpg",
+        "name": "409-living.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment's open living area and kitchen, taken indoors on an overcast day with the pendant lights on. The left wall is exposed ribbed clay tile and brick, holding three black-framed glass doors with blinds under a transom, with a black cast-iron radiator beside them. The kitchen runs along a yellow wall: white upper cabinets, a black range, a speckled stone counter with a sink, a dishwasher and a black refrigerator, with a white wall-mounted air-conditioning unit above. A freestanding island with a dark base, a speckled stone top and a black post leg stands in front, set with two green plates and two green glasses under two metal pendant lights. The floor is light wood-look planks. A wide landscape shot from a corner; the space is otherwise empty.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-balcony",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-balcony.jpg",
+        "name": "409-balcony.jpg",
+        "alt": null,
+        "account": "A photograph of the window wall of an apartment room, taken indoors on an overcast day. The walls are exposed ribbed clay tile and brick. Black-framed French doors under a transom stand open in the middle onto a glass rail with a green top rail, looking down from an upper floor onto a street of low brick commercial buildings, bare trees and parked cars. Two double-hung windows with white blinds sit in the brick to the left, and black cast-iron radiators stand at the left and the right. The floor is light wood-look planks. A wide landscape shot; the room is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-kitchen.jpg",
+        "name": "409-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment kitchen open to a living area, taken indoors on an overcast day with the pendant lights on. Along a yellow wall run white upper cabinets, a black range hood, a black electric range, a speckled stone counter with a stainless steel sink, white lower cabinets, a black dishwasher and a black refrigerator, with a white wall-mounted air-conditioning unit above. A freestanding island with a dark base, a speckled stone top and a black post leg stands in the middle, set with two green plates and two green glasses under two metal pendant lights. Behind, an exposed brick wall holds three black-framed glass doors with blinds under a transom and a window at the left. The floor is light wood-look planks. A wide landscape shot from the kitchen end; the space is otherwise empty.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-hall",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-hall.jpg",
+        "name": "409-hall.jpg",
+        "alt": null,
+        "account": "A photograph of an apartment hallway, taken indoors in soft daylight. A black sliding door hangs from a galvanised metal track on a white wall, standing open onto a carpeted room with a dark door at its far side. A short passage leads off to the left, past a black refrigerator in the left foreground and a yellow wall beyond. The floor is light wood-look planks. A landscape shot at eye level; the space is empty and unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-bedroom.jpg",
+        "name": "409-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of an empty carpeted room in an apartment, taken indoors on an overcast day with the ceiling-fan light on. The far wall is exposed ribbed clay tile and brick with one black-framed double-hung window, its blind half lowered over a view of low commercial buildings. A black cast-iron radiator stands to the left of the window and metal conduit runs up the brick. A white wall-mounted air-conditioning unit hangs high on the left-hand grey wall, and the edge of a black door with a round knob shows at the left. The carpet is a speckled brown-grey. A landscape shot from the doorway; the room is unfurnished.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "409-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/409-bath.jpg",
+        "name": "409-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors in daylight. Olive-green walls hold a window with white blinds, a white toilet below a towel bar, a white baseboard heater, and a white sink with brushed-nickel faucets mounted on the wall with its pipes exposed beneath. A wide frameless mirror over the sink reflects a window and a dark-tiled shower, with a towel hanging at its edge. The floor is large dark tiles with small white square tiles along the wall base. A landscape shot from the doorway, a glass door knob at the right edge; the room is empty.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "411-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/411-living.jpg",
+        "name": "411-living.jpg",
+        "alt": null,
+        "account": "A photograph of a staged living room, taken indoors with the lamps on. A pale sage-green sofa with loose back cushions stands against a deep red wall under two framed prints of leaves. A wooden end table with drawers holds a lit table lamp on a scrolled metal base, a bowl of decorative fruit and nuts and a bowl of wrapped sweets; a lit floor lamp stands in the corner behind the sofa. A landscape shot at an angle along the sofa, the end table in the foreground; no people are present.",
+        "width": 2048,
+        "height": 1361,
+        "original": {
+          "width": 2048,
+          "height": 1361
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "411-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:24.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/411-dining.jpg",
+        "name": "411-dining.jpg",
+        "alt": null,
+        "account": "A photograph of a staged dining area beside a kitchen counter, taken indoors under the light of a ceiling fan. On the left, white upper cabinets hang over a white counter with a sink, a white dishwasher, folded towels, two decorative bottles and a wall clock with Roman numerals. Beyond, a round dark wooden table with a glass top is set with plates, glasses and napkins around a vase of white calla lilies, with dark cross-back chairs at it. A dark console table holding candles and glassware stands under a round framed mirror, and two framed abstract prints hang on the far wall. A landscape shot from the kitchen into the dining area; no people are present.",
+        "width": 2048,
+        "height": 1383,
+        "original": {
+          "width": 2048,
+          "height": 1383
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "411-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:25.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/411-bedroom.jpg",
+        "name": "411-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of a staged bedroom, taken indoors with the lamps on. A wooden bed with a carved headboard and round finials stands against a green wall, made up with striped bedding, a floral pillow, striped shams and a brown bolster. Matching wooden nightstands with drawers flank it, each with a lit lamp on a twisted metal base; an alarm clock sits on the right one. Two framed prints of leaves hang above the bed. A landscape shot from the foot corner of the bed; no people are present.",
+        "width": 2047,
+        "height": 1456,
+        "original": {
+          "width": 2047,
+          "height": 1456
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "411-bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:26.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/411-bedroom-2.jpg",
+        "name": "411-bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a staged bedroom, taken indoors in daylight with the lamps on. A silver-toned metal bed with turned posts at head and foot stands centred against a blue-grey accent wall, made up with a blue and green patchwork quilt and pillows. Dark nightstands on each side hold lamps with silver bases; one also holds a small framed picture and white flowers, the other a stack of books. Four framed black-and-white photographs hang above the bed, the largest of a tall iron lattice tower beyond trees. A tall window with vertical blinds and blue curtains fills the left side. A landscape shot straight on from the foot of the bed; no people are present.",
+        "width": 2048,
+        "height": 1361,
+        "original": {
+          "width": 2048,
+          "height": 1361
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "411-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:27.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/411-bath.jpg",
+        "name": "411-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a staged bathroom vanity, taken indoors under a three-light fixture. A cream counter holds an oval white sink with chrome faucets, a white soap pump, a white tissue-box cover, a folded towel, a pillar candle and a small plant. A large frameless mirror reflects a shower with a white tile surround behind a sage curtain and a floral valance, two framed floral prints and green and cream towels on a bar. Two more framed floral prints hang on the wall to the left. A portrait shot from beside the counter; no people are present.",
+        "width": 1319,
+        "height": 2048,
+        "original": {
+          "width": 1319,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-studio-a",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:28.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-studio-a.png",
+        "name": "plan-studio-a.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-studio-b",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:29.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-studio-b.png",
+        "name": "plan-studio-b.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-one-bed",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:30.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-one-bed.png",
+        "name": "plan-one-bed.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-two-bed",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:31.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-two-bed.png",
+        "name": "plan-two-bed.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "facade"
+    },
+    {
+      "media": "lobby"
+    },
+    {
+      "media": "lobby-stair"
+    },
+    {
+      "media": "stair-hall"
+    },
+    {
+      "media": "201-living"
+    },
+    {
+      "media": "201-kitchen"
+    },
+    {
+      "media": "201-closet"
+    },
+    {
+      "media": "206-living"
+    },
+    {
+      "media": "206-closet"
+    },
+    {
+      "media": "206-kitchen"
+    },
+    {
+      "media": "208-living"
+    },
+    {
+      "media": "208-kitchen"
+    },
+    {
+      "media": "208-bath"
+    },
+    {
+      "media": "306-living"
+    },
+    {
+      "media": "306-closet"
+    },
+    {
+      "media": "306-kitchen"
+    },
+    {
+      "media": "409-living"
+    },
+    {
+      "media": "409-balcony"
+    },
+    {
+      "media": "409-kitchen"
+    },
+    {
+      "media": "409-hall"
+    },
+    {
+      "media": "409-bedroom"
+    },
+    {
+      "media": "409-bath"
+    },
+    {
+      "media": "411-living"
+    },
+    {
+      "media": "411-dining"
+    },
+    {
+      "media": "411-bedroom"
+    },
+    {
+      "media": "411-bedroom-2"
+    },
+    {
+      "media": "411-bath"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-studio-a"
+    },
+    {
+      "media": "plan-studio-b"
+    },
+    {
+      "media": "plan-one-bed"
+    },
+    {
+      "media": "plan-two-bed"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_201",
+      "label": "Unit 201",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 500,
+      "price": "1225",
+      "floor_plans": [
+        {
+          "id": "plan-studio-a",
+          "image": {
+            "media": "plan-studio-a"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "201-living"
+        },
+        {
+          "media": "201-kitchen"
+        },
+        {
+          "media": "201-closet"
+        }
+      ]
+    },
+    {
+      "id": "unit_206",
+      "label": "Unit 206",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 575,
+      "price": "1350",
+      "floor_plans": [
+        {
+          "id": "plan-studio-b",
+          "image": {
+            "media": "plan-studio-b"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "206-living"
+        },
+        {
+          "media": "206-closet"
+        },
+        {
+          "media": "206-kitchen"
+        }
+      ]
+    },
+    {
+      "id": "unit_208",
+      "label": "Unit 208",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 575,
+      "price": "Leased",
+      "floor_plans": [
+        {
+          "id": "plan-studio-b",
+          "image": {
+            "media": "plan-studio-b"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "208-living"
+        },
+        {
+          "media": "208-kitchen"
+        },
+        {
+          "media": "208-bath"
+        }
+      ]
+    },
+    {
+      "id": "unit_306",
+      "label": "Unit 306",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 575,
+      "price": "1395",
+      "floor_plans": [
+        {
+          "id": "plan-studio-b",
+          "image": {
+            "media": "plan-studio-b"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "306-living"
+        },
+        {
+          "media": "306-closet"
+        },
+        {
+          "media": "306-kitchen"
+        }
+      ]
+    },
+    {
+      "id": "unit_310",
+      "label": "Unit 310",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 780,
+      "price": "Leased",
+      "floor_plans": [
+        {
+          "id": "plan-one-bed",
+          "image": {
+            "media": "plan-one-bed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_402",
+      "label": "Unit 402",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1060,
+      "price": "Leased",
+      "floor_plans": [
+        {
+          "id": "plan-two-bed",
+          "image": {
+            "media": "plan-two-bed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "unit_409",
+      "label": "Unit 409",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 780,
+      "price": "1695",
+      "floor_plans": [
+        {
+          "id": "plan-one-bed",
+          "image": {
+            "media": "plan-one-bed"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "409-living"
+        },
+        {
+          "media": "409-balcony"
+        },
+        {
+          "media": "409-kitchen"
+        },
+        {
+          "media": "409-hall"
+        },
+        {
+          "media": "409-bedroom"
+        },
+        {
+          "media": "409-bath"
+        }
+      ]
+    },
+    {
+      "id": "unit_411",
+      "label": "Unit 411",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1060,
+      "price": "2250",
+      "floor_plans": [
+        {
+          "id": "plan-two-bed",
+          "image": {
+            "media": "plan-two-bed"
+          }
+        }
+      ],
+      "photos": [
+        {
+          "media": "411-living"
+        },
+        {
+          "media": "411-dining"
+        },
+        {
+          "media": "411-bedroom"
+        },
+        {
+          "media": "411-bedroom-2"
+        },
+        {
+          "media": "411-bath"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "monique-albright"
+    },
+    {
+      "row_id": "rohan-desai"
+    },
+    {
+      "row_id": "marisol-ibarra"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-center",
+      "price": 1295,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 750,
+      "address": {
+        "street": "103 North Center Street",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.4906,
+        "longitude": -83.1366
+      }
+    },
+    {
+      "id": "comp-fifth",
+      "price": 2995,
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1124,
+      "address": {
+        "street": "100 West 5th Street",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.486438,
+        "longitude": -83.144152
+      }
+    },
+    {
+      "id": "comp-potter",
+      "price": 1895,
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1100,
+      "address": {
+        "street": "214 Potter Avenue",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.491549,
+        "longitude": -83.135576
+      }
+    },
+    {
+      "id": "comp-eleven-mile",
+      "price": 1090,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 800,
+      "address": {
+        "street": "609 East 11 Mile Road",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.489984,
+        "longitude": -83.138032
+      }
+    },
+    {
+      "id": "comp-main",
+      "price": 1130,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 800,
+      "address": {
+        "street": "2019 North Main Street",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48073",
+        "latitude": 42.506783,
+        "longitude": -83.14503
+      }
+    },
+    {
+      "id": "comp-lewiston",
+      "price": 1275,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 680,
+      "address": {
+        "street": "590 East Lewiston Avenue",
+        "city": "Ferndale",
+        "state": "MI",
+        "postal": "48220",
+        "latitude": 42.464443,
+        "longitude": -83.129348
+      }
+    }
+  ]
+}

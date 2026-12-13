@@ -1,0 +1,785 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "54962699633"
+  },
+  "license": {
+    "id": 11,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "54962699633",
+      "secret": "93483627a0",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1764817998",
+      "isfavorite": 0,
+      "license": "11",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "f05529c846",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "91873384@N04",
+        "username": "dalecruse",
+        "realname": "Dale Cruse - 12M views",
+        "location": "San Francisco, CA, USA",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "dalecruse",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "legacy",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "American Industrial Center at Twilight: Adaptive Reuse Architecture at Pier 70, San Francisco"
+      },
+      "description": {
+        "_content": "The American Industrial Center commands the street corner with an authoritative presence that speaks to both its historical roots and contemporary purpose. Shot during the blue hour when natural light fades and artificial illumination takes over, this massive structure showcases one of San Francisco's most successful examples of industrial adaptive reuse at the Pier 70 complex.\nThis building's design language is distinctly different from its historic brick neighbors across the street. The warm terracotta and cream-colored facade, punctuated by hundreds of steel-framed windows arranged in a precise grid, represents a more modern approach to preserving industrial character. The exposed concrete structure with its bold horizontal banding creates a rhythm across the facade that's both industrial and elegant. It's a careful balance between honoring the site's manufacturing heritage and creating functional contemporary space.\nThe ground floor colonnade is particularly striking—a series of white columns creating a covered arcade that provides both practical weather protection and architectural drama. The generous ceiling height and open design of this ground-level space recall the loading docks and open bays that would have characterized the original industrial waterfront. Modern lighting fixtures illuminate the walkway, casting bright pools of light that contrast beautifully with the deep blue twilight sky above.\nLooking at the fenestration pattern, you can see how the building is organized. Those massive window groupings speak to the flexible loft-style spaces within—high ceilings, open floor plans, and abundant natural light. This is exactly what creative companies, tech startups, and design firms look for when choosing office space. The industrial bones provide character that no suburban office park could replicate, while the modern systems and finishes provide the functionality contemporary businesses require.\nThe street scene itself tells a story about how Pier 70 functions today. A few cars are parked along the curbs, traffic signals glow red and blue, and the crosswalk striping is crisp and fresh. The overhead power lines cutting across the frame are a reminder that this is a working neighborhood, not some sanitized development that erases all traces of urban grit. That utility pole on the right and the various street fixtures ground the scene in everyday urban reality.\nWhat's particularly notable about this perspective is how it captures the building's corner condition. Corner buildings have always been architecturally significant—they're visible from multiple directions, they anchor intersections, and they help define the character of a neighborhood. The American Industrial Center embraces this responsibility, presenting strong facades on both street frontages and creating a landmark that helps orient visitors to the district.\nThe lighting design deserves attention. Those glowing windows on the upper floors suggest activity within—people working late, businesses that operate beyond traditional hours. The variety in the window illumination, with some blue-toned lights visible among the warmer glows, hints at the diverse mix of tenants and uses within. Meanwhile, the ground-floor lighting creates a welcoming pedestrian environment, crucial for a neighborhood that's trying to balance its industrial past with a more mixed-use future.\nDogpatch and the broader Pier 70 area have become a laboratory for urban planners and developers interested in adaptive reuse. Rather than demolishing these massive industrial structures, San Francisco has chosen to preserve and repurpose them. The American Industrial Center represents a slightly different approach than the historic brick buildings nearby—here, the strategy was to create new construction that respects the industrial aesthetic without directly mimicking historical architecture. It's contextual design that speaks to its surroundings while maintaining its own distinct identity.\nThe empty streets at this hour create a contemplative atmosphere. You can appreciate the architecture without distraction, study the interplay of light and shadow, and imagine the building's multiple lives—past industrial uses, periods of vacancy or underutilization, and now this current chapter as a hub for the modern economy."
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1764817998",
+        "taken": "2025-10-19 14:30:53",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1790870168"
+      },
+      "views": "1634",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "91841245-54962699633-4074",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "United States",
+            "_content": "unitedstates",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-46",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco",
+            "_content": "sanfrancisco",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-3325074",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "American Industrial Center",
+            "_content": "americanindustrialcenter",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-114258",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Dogpatch",
+            "_content": "dogpatch",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-607893",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial architecture",
+            "_content": "industrialarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-382385",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "adaptive reuse",
+            "_content": "adaptivereuse",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-11503563",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "twilight photography",
+            "_content": "twilightphotography",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-23878",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "blue hour",
+            "_content": "bluehour",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-200511",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban photography",
+            "_content": "urbanphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-373458",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "architectural photography",
+            "_content": "architecturalphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-8348",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "office building",
+            "_content": "officebuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-705182",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "mixed use",
+            "_content": "mixeduse",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-1150853",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "commercial architecture",
+            "_content": "commercialarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-2529870",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary design",
+            "_content": "contemporarydesign",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-117251",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial design",
+            "_content": "industrialdesign",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-7683",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street photography",
+            "_content": "streetphotography",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-3643",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "cityscape",
+            "_content": "cityscape",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-806008",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "waterfront development",
+            "_content": "waterfrontdevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-50",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "California",
+            "_content": "california",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-114",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "night photography",
+            "_content": "nightphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-13821",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban exploration",
+            "_content": "urbanexploration",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-9899712",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "warehouse conversion",
+            "_content": "warehouseconversion",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-53930",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern architecture",
+            "_content": "modernarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-402572",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "steel frame",
+            "_content": "steelframe",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-3949303",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "window grid",
+            "_content": "windowgrid",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-92438",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "colonnade",
+            "_content": "colonnade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-32506",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street corner",
+            "_content": "streetcorner",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-30130",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "crosswalk",
+            "_content": "crosswalk",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-113981",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban landscape",
+            "_content": "urbanlandscape",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-15180",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "city lights",
+            "_content": "citylights",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-480",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "traffic lights",
+            "_content": "trafficlights",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-12215",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "power lines",
+            "_content": "powerlines",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-4701",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "architectural detail",
+            "_content": "architecturaldetail",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-1261",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "facade",
+            "_content": "facade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-5458",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "terracotta",
+            "_content": "terracotta",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-3599854",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "concrete structure",
+            "_content": "concretestructure",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-211313",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban development",
+            "_content": "urbandevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-30153133",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "neighborhood transformation",
+            "_content": "neighborhoodtransformation",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-7056761",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "tech office",
+            "_content": "techoffice",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-506251",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "creative space",
+            "_content": "creativespace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-3683774",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "loft style",
+            "_content": "loftstyle",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-206551",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "historic district",
+            "_content": "historicdistrict",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-97217",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "preservation",
+            "_content": "preservation",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-82250",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban renewal",
+            "_content": "urbanrenewal",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-278326",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "city planning",
+            "_content": "cityplanning",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-1727027",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "building exterior",
+            "_content": "buildingexterior",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-2269218",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "illuminated building",
+            "_content": "illuminatedbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-55718971",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "atmospheric photography",
+            "_content": "atmosphericphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-69643528",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "moody photography",
+            "_content": "moodyphotography",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-111",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "long exposure",
+            "_content": "longexposure",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-67223",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "empty streets",
+            "_content": "emptystreets",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-44956",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "predawn",
+            "_content": "predawn",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-4891",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "dusk",
+            "_content": "dusk",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-22159",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco Bay",
+            "_content": "sanfranciscobay",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-76692585",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "maritime district",
+            "_content": "maritimedistrict",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-52503737",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "working neighborhood",
+            "_content": "workingneighborhood",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-41445",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban design",
+            "_content": "urbandesign",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-54588953",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary urban",
+            "_content": "contemporaryurban",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-2875930",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "heritage district",
+            "_content": "heritagedistrict",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-356086",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial heritage",
+            "_content": "industrialheritage",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          },
+          {
+            "id": "91841245-54962699633-662648",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "revitalization",
+            "_content": "revitalization",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-9042",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street scene",
+            "_content": "streetscene",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-19874817",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "pedestrian space",
+            "_content": "pedestrianspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-1572449",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "corner building",
+            "_content": "cornerbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-4837139",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban context",
+            "_content": "urbancontext",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-3275643",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "building lighting",
+            "_content": "buildinglighting",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-9972853",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern industrial",
+            "_content": "modernindustrial",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-17408",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "workspace",
+            "_content": "workspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-1044671",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "commercial real estate",
+            "_content": "commercialrealestate",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-29199948",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban transformation",
+            "_content": "urbantransformation",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-16928",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "infrastructure",
+            "_content": "infrastructure",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-18045",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "fire escape",
+            "_content": "fireescape",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-1189262",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "brick facade",
+            "_content": "brickfacade",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-58925",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "parked cars",
+            "_content": "parkedcars",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54962699633-194359",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Pier 70",
+            "_content": "pier70",
+            "author_name": "dalecruse",
+            "machine_tag": false
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/dalecruse/54962699633/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

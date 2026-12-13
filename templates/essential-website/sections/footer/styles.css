@@ -1,0 +1,56 @@
+/* css-reason: the address marquee translates by 50% of its duplicated track —
+   an infinite keyframe Tailwind cannot emit from utilities on the markup. */
+@keyframes footer-address-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.footer-address-marquee {
+  animation-name: footer-address-marquee;
+  animation-duration: 60s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.footer-address-marquee[data-play="paused"] {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-address-marquee {
+    animation: none;
+  }
+}
+
+/* css-reason: the social glyphs are the exported SVG silhouettes used as masks, so
+   currentColor tints them with the link's text colour. */
+.footer-social-icon {
+  display: block;
+  width: 1.75rem;
+  height: 1.75rem;
+  background-color: currentColor;
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.footer-social-icon--instagram {
+  mask-image: url("./assets/instagram.svg");
+}
+
+.footer-social-icon--facebook {
+  mask-image: url("./assets/facebook.svg");
+}
+
+.footer-social-icon--linkedin {
+  mask-image: url("./assets/linkedin.svg");
+}
+
+.footer-social-icon--pinterest {
+  mask-image: url("./assets/pinterest.svg");
+}

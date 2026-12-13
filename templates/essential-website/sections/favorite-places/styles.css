@@ -1,0 +1,12 @@
+/* css-reason: the mobile carousel viewport bleeds to the section edges, while
+   its native horizontal scrollbar stays aligned to the content rail (the track's
+   px-3 / bp390:px-4; it scrolls only below `md`). */
+.favorite-places-carousel::-webkit-scrollbar-track {
+  margin-inline: 0.75rem;
+}
+
+@media (min-width: 390px) and (max-width: 767px) {
+  .favorite-places-carousel::-webkit-scrollbar-track {
+    margin-inline: 1rem;
+  }
+}

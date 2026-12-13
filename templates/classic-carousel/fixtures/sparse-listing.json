@@ -1,0 +1,343 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "headline": "A renovated 1930s home with a vaulted living room in Miami's Shorecrest",
+        "hero_image": {
+          "url": "media/front.jpg",
+          "name": "front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a one-storey house, taken from the street in bright daylight. The house is painted white, with a pale grey shingle roof, two front-facing gables with louvred vents, a white chimney and a small pedimented porch over a dark wooden front door. Six-pane windows sit in pairs either side of the door. Three tall palms stand in the front yard, with clipped hedges along the house and a concrete path from the door to the street. A sign post stands in the yard, its sign turned edge-on to the camera. A yellow fire hydrant stands at the left on the grass verge. A wide landscape shot taken straight on, the whole house centred under a blue sky with a few clouds.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "vision-1",
+      "slots": {
+        "statement_block": {
+          "statement": "757 NE 85th Street is a renovated 1930s Shorecrest home for buyers who want period character with a new kitchen.",
+          "statement_more": "A vaulted living room centers on an Art Deco mantel, beside a new kitchen. Biscayne Boulevard and Miami Shores are close by."
+        }
+      }
+    },
+    {
+      "instance_id": "unit-1",
+      "slots": {
+        "description_block": {
+          "description": "A three-bedroom, two-bath home with a vaulted living room and a new kitchen.",
+          "description_more": "The living room is built around an Art Deco mantel."
+        }
+      }
+    },
+    {
+      "instance_id": "photo-1",
+      "variant": "clean",
+      "slots": {
+        "photo": {
+          "url": "media/living-room-2.jpg",
+          "name": "living-room-2.jpg",
+          "alt": null,
+          "account": "A photograph of an empty living room, taken indoors in daylight. The room has pale yellow walls, a vaulted ceiling with exposed white-painted beams and trusses, and hardwood plank floors. A grey cast-stone fireplace carved with scrolls and a fan motif stands against the left wall on a black tile hearth, with a wall sconce on each side. Two cased doorways lead off the back wall, one to a room with a window onto greenery; a kitchen with white cabinets shows through the opening at the far left. A wide landscape shot from a corner of the room; it is unfurnished.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "gallery-1",
+      "slots": {
+        "photo_main": {
+          "url": "media/living-room.jpg",
+          "name": "living-room.jpg",
+          "alt": null,
+          "account": "A photograph of an empty living room, taken indoors in daylight through a wide cased opening with two square white columns. The room beyond has pale yellow walls, a vaulted ceiling with exposed white-painted beams, and dark hardwood plank floors. A grey cast-stone fireplace surround carved with scrolls and a fan motif frames a brick firebox on a black tile hearth, with a wall sconce on each side. Doorways lead off to other rooms, and part of a kitchen counter shows through the opening at the left. A landscape shot at eye level; the room is unfurnished.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_left": {
+          "url": "media/kitchen.jpg",
+          "name": "kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen, taken indoors in bright daylight. White shaker-style cabinets line the walls under a pale stone countertop, with white subway tile behind a stainless steel and black electric range and a stainless chimney hood. A stainless side-by-side refrigerator stands at the left. A long pale stone-topped island on turned white legs holds a stainless sink. A window over the counter looks onto a tree, and a pair of glass doors at the right opens onto greenery. The floor is hardwood planks, and recessed lights are set in the ceiling. A landscape shot from one end of the room looking down its length; the kitchen is empty and unstaged.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_right": {
+          "url": "media/bathroom-2.jpg",
+          "name": "bathroom-2.jpg",
+          "alt": null,
+          "account": "A photograph of a bathroom, taken indoors. A speckled pale stone countertop with two undermount white sinks and a chrome single-lever faucet runs along the left over white cabinets with bar handles, under a white-framed mirror on a white subway-tile wall. An olive-yellow wall with a switch and outlet plate stands in the middle. At the right, a shower lined in white subway tile has a six-pane window and a tiled floor. A landscape shot at an angle from the doorway; the room is empty and bright from the window.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "amenities-1",
+      "slots": {
+        "title": "Learn more about the home",
+        "feature_1": {
+          "image": {
+            "url": "media/fireplace.jpg",
+            "name": "fireplace.jpg",
+            "alt": null,
+            "account": "A close-up photograph of a fireplace mantel, taken indoors from above at an angle. The grey cast-stone mantel is carved in relief with scrolls, a fan or shell motif and fluted panels, over a brick firebox and a black tile hearth. Part of a hardwood floor and a white door frame show at the right. A detail shot in daylight; the carving fills most of the frame.",
+            "width": 2048,
+            "height": 1530,
+            "original": {
+              "width": 2048,
+              "height": 1530
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Fireplace",
+          "blurb": "Art Deco mantel"
+        },
+        "feature_2": {
+          "image": {
+            "url": "media/kitchen.jpg",
+            "name": "kitchen.jpg",
+            "alt": null,
+            "account": "A photograph of a kitchen, taken indoors in bright daylight. White shaker-style cabinets line the walls under a pale stone countertop, with white subway tile behind a stainless steel and black electric range and a stainless chimney hood. A stainless side-by-side refrigerator stands at the left. A long pale stone-topped island on turned white legs holds a stainless sink. A window over the counter looks onto a tree, and a pair of glass doors at the right opens onto greenery. The floor is hardwood planks, and recessed lights are set in the ceiling. A landscape shot from one end of the room looking down its length; the kitchen is empty and unstaged.",
+            "width": 2048,
+            "height": 1530,
+            "original": {
+              "width": 2048,
+              "height": 1530
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "New Kitchen",
+          "blurb": "Renovated"
+        },
+        "feature_3": {
+          "image": {
+            "url": "media/living-room-2.jpg",
+            "name": "living-room-2.jpg",
+            "alt": null,
+            "account": "A photograph of an empty living room, taken indoors in daylight. The room has pale yellow walls, a vaulted ceiling with exposed white-painted beams and trusses, and hardwood plank floors. A grey cast-stone fireplace carved with scrolls and a fan motif stands against the left wall on a black tile hearth, with a wall sconce on each side. Two cased doorways lead off the back wall, one to a room with a window onto greenery; a kitchen with white cabinets shows through the opening at the far left. A wide landscape shot from a corner of the room; it is unfurnished.",
+            "width": 2048,
+            "height": 1530,
+            "original": {
+              "width": 2048,
+              "height": 1530
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Vaulted Ceiling",
+          "blurb": "In the living room"
+        },
+        "perks": [
+          "Three bedrooms and two baths",
+          "1,680 square feet",
+          "Renovated 1930s home",
+          "In Miami's Shorecrest neighborhood"
+        ]
+      }
+    },
+    {
+      "instance_id": "neighborhood-1",
+      "slots": {
+        "title": "Your realtor's favorite places nearby",
+        "schools": {
+          "pois": [
+            {
+              "id": "poi_ChIJMfouIiyy2YgRaMM8j_c_OBg",
+              "place_id": "ChIJMfouIiyy2YgRaMM8j_c_OBg",
+              "name": "MDCPS | PHYLLIS RUTH MILLER ELEMENTARY - (3431)",
+              "address": "840 NE 87th St, Miami, FL 33138, USA",
+              "lat": 25.85502,
+              "lng": -80.18061999999999,
+              "distance_m": 171,
+              "type_label": "Elementary School",
+              "website_uri": "https://www.phyllisruthmiller.org/",
+              "google_maps_uri": "https://maps.google.com/?cid=1745215188098663272&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 3024,
+                "attribution": "Harrison C. Davies"
+              }
+            },
+            {
+              "id": "poi_ChIJK_hhYiCy2YgRG_t0Ztcz-xk",
+              "place_id": "ChIJK_hhYiCy2YgRG_t0Ztcz-xk",
+              "name": "Miami Shores Elementary School",
+              "address": "10351 NE 5th Ave, Miami Shores, FL 33138, USA",
+              "lat": 25.8705651,
+              "lng": -80.1863149,
+              "distance_m": 1922,
+              "type_label": "Elementary School",
+              "website_uri": "https://www.miamishoreselementary.com/",
+              "google_maps_uri": "https://maps.google.com/?cid=1872147070332500763&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 2743,
+                "height": 1828,
+                "attribution": "Harrison C. Davies"
+              }
+            }
+          ],
+          "blurb": "Miami-Dade public schools close to home."
+        },
+        "transportation": {
+          "pois": [
+            {
+              "id": "poi_ChIJbWEH49Sz2YgR8w7LuBzJV-0",
+              "place_id": "ChIJbWEH49Sz2YgR8w7LuBzJV-0",
+              "name": "Biscayne Blvd & NE 79 St",
+              "address": "Miami, FL 33138, USA",
+              "lat": 25.84815,
+              "lng": -80.184514,
+              "distance_m": 690,
+              "rating": 4.5,
+              "review_count": 10,
+              "type_label": "Bus stop",
+              "google_maps_uri": "https://maps.google.com/?cid=17102359235159330547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 3024,
+                "attribution": "Le Va"
+              }
+            },
+            {
+              "id": "poi_ChIJg14hHCmy2YgRoLax1-6j0pc",
+              "place_id": "ChIJg14hHCmy2YgRoLax1-6j0pc",
+              "name": "Biscayne Blvd & NE 91 St",
+              "address": "Miami Shores, FL 33138, USA",
+              "lat": 25.858722999999998,
+              "lng": -80.183601,
+              "distance_m": 582,
+              "rating": 5,
+              "review_count": 1,
+              "type_label": "Bus Station",
+              "google_maps_uri": "https://maps.google.com/?cid=10939986691052648096&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+            }
+          ],
+          "blurb": "Buses along Biscayne Boulevard nearby."
+        },
+        "healthcare": {
+          "pois": [
+            {
+              "id": "poi_ChIJl_WMk6Ox2YgRzml23QbP6tQ",
+              "place_id": "ChIJl_WMk6Ox2YgRzml23QbP6tQ",
+              "name": "North Shore Medical Center",
+              "address": "1100 NW 95th St, Miami, FL 33150, USA",
+              "lat": 25.8594652,
+              "lng": -80.2145531,
+              "distance_m": 3352,
+              "rating": 3.2,
+              "review_count": 818,
+              "type_label": "Medical Center",
+              "website_uri": "https://www.northshoremc.org/",
+              "google_maps_uri": "https://maps.google.com/?cid=15342302708983294414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 3024,
+                "attribution": "Patrick Prentice"
+              }
+            },
+            {
+              "id": "poi_ChIJ4SRcNxSy2YgRP3U2f6TZYEk",
+              "place_id": "ChIJ4SRcNxSy2YgRP3U2f6TZYEk",
+              "name": "Mount Sinai Miami Shores",
+              "address": "10990 Biscayne Blvd #19, Miami, FL 33161, USA",
+              "lat": 25.8764081,
+              "lng": -80.1693325,
+              "distance_m": 2800,
+              "rating": 4.1,
+              "review_count": 194,
+              "type_label": "Hospital",
+              "website_uri": "https://www.msmc.com/miami-shores-location/",
+              "google_maps_uri": "https://maps.google.com/?cid=5287465263065101631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 2048,
+                "height": 1536,
+                "attribution": "Mount Sinai Miami Shores"
+              }
+            }
+          ],
+          "blurb": "North Shore Medical Center is close by."
+        }
+      }
+    },
+    {
+      "instance_id": "tour-1",
+      "slots": {
+        "backdrop": {
+          "url": "media/living-dining.jpg",
+          "name": "living-dining.jpg",
+          "alt": null,
+          "account": "A photograph of an empty open room, taken indoors in daylight. A vaulted ceiling with exposed white-painted beams and trusses rises over pale yellow walls and a glossy hardwood plank floor. A wide cased opening at the back, split by square white columns, leads to a second room with a six-over-six window onto greenery. A carved grey stone fireplace on a black tile hearth stands at the right, with a wall sconce above it; a doorway beside it shows part of a white kitchen. A wide landscape shot from one end of the room; it is unfurnished.",
+          "width": 2048,
+          "height": 1530,
+          "original": {
+            "width": 2048,
+            "height": 1530
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "headline": "Step inside from anywhere"
+      }
+    },
+    {
+      "instance_id": "agent-1",
+      "variant": "split",
+      "slots": {
+        "quote": "I keep every step clear and simple, from the first showing to closing day."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "cta-1",
+      "variant": "button",
+      "slots": {
+        "headline": "Is this your next home?",
+        "subline": "Every photo and detail of the home, all in one place."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    }
+  ]
+}

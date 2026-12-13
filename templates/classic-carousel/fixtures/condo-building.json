@@ -1,0 +1,367 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "headline": "Eleven new condominium residences on 20th Street in San Francisco's Dogpatch",
+        "hero_image": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the street front of a six-storey building, taken outdoors at dusk. The building's upper floors are a black facade of tall narrow windows in vertical bays whose tops step up from left to right in a sawtooth roofline; many windows are lit or curtained. The ground floor holds a glazed corner with a green light inside, a door, a white wall and a garage door, with young street trees along the sidewalk. A blue car is parked at the left; overhead wires and a wooden utility pole cross the frame at the left, and lower neighbouring buildings stand on both sides. A blurred patch covers part of the ground-floor glass and a figure by an orange post. A small blue sign by the door reads “Pay here” and “Pay by License Plate”. A portrait view from across the street at eye level, under a deep blue evening sky with the street in the foreground.",
+          "width": 1536,
+          "height": 2048,
+          "original": {
+            "width": 1536,
+            "height": 2048
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "vision-1",
+      "slots": {
+        "statement_block": {
+          "statement": "618 Twentieth is a collection of eleven new residences for buyers who want Dogpatch's waterfront and light rail at their door.",
+          "statement_more": "Oak floors and quartz kitchens run through every residence, and the two penthouses rise under the stepped roof. Crane Cove Park, Pier 70 and the T Third light rail are all within a five-minute walk."
+        }
+      }
+    },
+    {
+      "instance_id": "unit-1",
+      "slots": {
+        "floor_plan": {
+          "url": "media/plan-s.png",
+          "name": "plan-s.png",
+          "alt": null,
+          "account": null,
+          "width": 2360,
+          "height": 1640,
+          "original": {
+            "width": 2360,
+            "height": 1640
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "description_block": {
+          "description": "A studio plan with the bath and a long closet off the entry, and a kitchen open to the living and sleeping room.",
+          "description_more": "Two tall windows line the far wall, with the bed along one side of the room and the sofa along the other."
+        }
+      }
+    },
+    {
+      "instance_id": "photo-1",
+      "variant": "captioned",
+      "slots": {
+        "photo": {
+          "url": "media/ph501-kitchen.jpg",
+          "name": "ph501-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen, taken indoors in daylight. Dark brown shaker-style cabinets run along two walls under white crown moulding, with a backsplash of grey, white and blue glass mosaic strips, a stainless chimney range hood over a gas cooktop, and a sink under a window with a grey valance. A stainless French-door refrigerator and a stacked stainless wall oven and microwave stand at the left. A white-topped island with a dark cabinet base and three white bar stools fills the foreground, holding a metal bowl of yellow pears, a cutting board and books; three pendant lights with amber glass shades hang above it. A stair rail and handrail lead down at the left edge, and a glazed door to a balcony opens at the right. Dark wood floor. A wide landscape view at eye level from a corner; staged, with no people.",
+          "width": 2048,
+          "height": 1314,
+          "original": {
+            "width": 2048,
+            "height": 1314
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "caption_block": {
+          "caption": "Kitchen",
+          "caption_detail": "Penthouse 501"
+        }
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "gallery-1",
+      "slots": {
+        "photo_main": {
+          "url": "media/ph501-living.jpg",
+          "name": "ph501-living.jpg",
+          "alt": null,
+          "account": "A photograph of a living room, taken indoors in bright daylight. A white L-shaped sofa with yellow, blue, patterned and black-and-white cushions faces a glass-and-steel coffee table on a grey, white and teal chevron rug. At the right, a linear fireplace with a bed of pebbles is set in a white surround with a mantel holding blue vases, below a framed black-and-white print of birch trees and two smaller framed prints; a grey armchair with a blue cushion stands in the right foreground. A large teal table lamp on a round black side table fills the left foreground. Tall windows with grey curtains look out onto houses under construction. A doorway with a white double door opens at the far right. A wide landscape view at eye level from a corner; furnished and staged, with no people.",
+          "width": 2048,
+          "height": 1263,
+          "original": {
+            "width": 2048,
+            "height": 1263
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_left": {
+          "url": "media/r302-kitchen.jpg",
+          "name": "r302-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of an empty kitchen, taken indoors in daylight. Flat-front cabinets in a pale, horizontally grained wood finish run in an L along two walls under tan solid countertops, with a white textured tile backsplash. A stainless French-door refrigerator stands at the left, a stainless electric range sits under a stainless chimney hood in the corner, and a double stainless sink with a pull-down faucet sits under a large window looking out over rooftops, a pale blue house and trees. A dishwasher is at the right, and the edge of a light wood butcher-block table or island fills the lower right corner. A doorway at the far left opens onto a carpeted room. Light wood-look plank floor; recessed lights and a ceiling track light. A wide-angle landscape view at eye level from a corner; unfurnished and unstaged.",
+          "width": 2048,
+          "height": 1536,
+          "original": {
+            "width": 2048,
+            "height": 1536
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_right": {
+          "url": "media/ph501-primary-bedroom.jpg",
+          "name": "ph501-primary-bedroom.jpg",
+          "alt": null,
+          "account": "A photograph of a bedroom, taken indoors in daylight. A bed with a tall white upholstered headboard, grey and white bedding and patterned cushions stands against a wall covered in pale grey-and-cream patterned wallpaper, flanked by two wood nightstands with white-shaded tripod lamps and two mirrors framed in bevelled glass squares. A silver ceiling light with many glass globes hangs above. At the right, a recess holds three tall white-framed windows with grey curtains, two pale grey swivel armchairs and a round glass side table with books. Dark wood floor. A landscape view at eye level from the foot of the bed toward a corner; furnished and staged, with the windows bright.",
+          "width": 2048,
+          "height": 1521,
+          "original": {
+            "width": 2048,
+            "height": 1521
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "amenities-1",
+      "slots": {
+        "title": "Learn more about the building",
+        "feature_1": {
+          "image": {
+            "url": "media/roof-deck.jpg",
+            "name": "roof-deck.jpg",
+            "alt": null,
+            "account": "A photograph of a rooftop deck, taken outdoors at sunset. Grey woven outdoor furniture — a sofa with white, orange and yellow cushions, two high-backed armchairs and a lounge chair — is grouped around a round concrete fire bowl with a glass wind guard and dark stones, on a brown composite deck. Behind, a white table with chairs, a small wood stool and a white bar stool stand by a black metal railing. Beyond the railing, gravel roofs, treetops and brick buildings lead to a city skyline of tall towers under a sky of orange, yellow and blue clouds. A wide landscape view at eye level, furnished, with no people; the fire is unlit.",
+            "width": 2048,
+            "height": 1399,
+            "original": {
+              "width": 2048,
+              "height": 1399
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Roof Deck",
+          "blurb": "Fire table at sunset"
+        },
+        "feature_2": {
+          "image": {
+            "url": "media/lobby.jpg",
+            "name": "lobby.jpg",
+            "alt": null,
+            "account": "A photograph of a building lobby lounge, taken indoors. A see-through gas fireplace with flames, set in a black base under a grey board-textured chimney mass, stands at the centre-left. Two orange wingback chairs and a round white side table sit at the left; two black wire-frame chairs with wooden legs and a round white table stand on a grey rug at the right. Clusters of black pendant lights hang from the ceiling. Behind the fireplace are a wall of wood and dark tile strips, a long counter with three desktop computers and stools, a large colourful painting, and glass-walled rooms with a lit exit sign; a white column and a lit ceiling cove stand at the right. A blurred patch covers part of the glass wall behind. A landscape view at eye level from low in the room, in mixed daylight from curtained windows at the left and warm interior light; furnished, with no people.",
+            "width": 2048,
+            "height": 1536,
+            "original": {
+              "width": 2048,
+              "height": 1536
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Lobby Lounge",
+          "blurb": "See-through fireplace"
+        },
+        "feature_3": {
+          "image": {
+            "url": "media/lounge-kitchen.jpg",
+            "name": "lounge-kitchen.jpg",
+            "alt": null,
+            "account": "A photograph of a shared kitchen and dining room, taken indoors in warm late-day light. A long counter of stainless appliances — undercounter refrigerators, a range, a dishwasher and a wine cooler — with a dark countertop, a sink and a coffee maker runs along the back wall under white textured tile, with two open black metal shelf units holding colourful vases, plants and lamps. A long table with a pale glossy top and splayed plywood legs stands in front, with seven black-framed stools with black-and-white patterned cushions and a patterned bowl at its centre. Two large faceted glass pendant shades hang from the ceiling. A large wall-mounted television hangs on the right wall, which is covered in grey printed wallpaper striped with sunlight. A blurred patch covers an object on the counter. A wide landscape view at eye level from a corner, with no people.",
+            "width": 2048,
+            "height": 1339,
+            "original": {
+              "width": 2048,
+              "height": 1339
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Roof Lounge",
+          "blurb": "Kitchen and bar"
+        },
+        "perks": [
+          "Deeded garage space for larger homes",
+          "In-unit laundry in every residence",
+          "Central heat and air",
+          "HOA dues estimated from $480 a month"
+        ]
+      }
+    },
+    {
+      "instance_id": "neighborhood-1",
+      "slots": {
+        "title": "Your realtor's favorite places nearby",
+        "schools": {
+          "pois": [
+            {
+              "id": "poi_ChIJiyL2BMp_j4AR8vyi20HRp4o",
+              "place_id": "ChIJiyL2BMp_j4AR8vyi20HRp4o",
+              "name": "Daniel Webster Elementary School",
+              "address": "465 Missouri St, San Francisco, CA 94107, USA",
+              "lat": 37.760581099999996,
+              "lng": -122.3958437,
+              "distance_m": 691,
+              "type_label": "Elementary School",
+              "website_uri": "https://www.sfusd.edu/school/daniel-webster-elementary-school/",
+              "google_maps_uri": "https://maps.google.com/?cid=9991184379132706034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 1224,
+                "height": 1632,
+                "attribution": "Paul Bodner"
+              }
+            },
+            {
+              "id": "poi_ChIJ415kURh-j4ARZNfFgiw8yes",
+              "place_id": "ChIJ415kURh-j4ARZNfFgiw8yes",
+              "name": "San Francisco International High School",
+              "address": "655 De Haro St, San Francisco, CA 94107, USA",
+              "lat": 37.7619231,
+              "lng": -122.40101949999999,
+              "distance_m": 1153,
+              "type_label": "High school",
+              "website_uri": "https://www.sfusd.edu/school/san-francisco-international-high-school",
+              "google_maps_uri": "https://maps.google.com/?cid=16990177231102138212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 3024,
+                "height": 4032,
+                "attribution": "Sandra"
+              }
+            }
+          ],
+          "blurb": "San Francisco public schools close to home."
+        },
+        "transportation": {
+          "pois": [
+            {
+              "id": "poi_ChIJOUA5Srh_j4ARO6BWO-XXe1w",
+              "place_id": "ChIJOUA5Srh_j4ARO6BWO-XXe1w",
+              "name": "Third St & 20th St",
+              "address": "San Francisco, CA 94107, USA",
+              "lat": 37.7600846,
+              "lng": -122.38859,
+              "distance_m": 87,
+              "rating": 4.3,
+              "review_count": 3,
+              "type_label": "Light Rail Station",
+              "google_maps_uri": "https://maps.google.com/?cid=6664157453167796283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 3024,
+                "height": 4032,
+                "attribution": "Jeff Palaad"
+              }
+            },
+            {
+              "id": "poi_ChIJyRDpIrd_j4ARIiDdEyIYEx8",
+              "place_id": "ChIJyRDpIrd_j4ARIiDdEyIYEx8",
+              "name": "22nd Street",
+              "address": "1149 22nd St, San Francisco, CA 94107, USA",
+              "lat": 37.7575686,
+              "lng": -122.3929022,
+              "distance_m": 556,
+              "rating": 3.7,
+              "review_count": 81,
+              "type_label": "Train Station",
+              "website_uri": "http://www.caltrain.com/stations/22ndstreetstation.html",
+              "google_maps_uri": "https://maps.google.com/?cid=2239159974374481954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 2268,
+                "attribution": "Div M"
+              }
+            }
+          ],
+          "blurb": "The T Third light rail and Caltrain nearby."
+        },
+        "healthcare": {
+          "pois": [
+            {
+              "id": "poi_ChIJt1j-Tc9_j4ARe2o9F0u2daw",
+              "place_id": "ChIJt1j-Tc9_j4ARe2o9F0u2daw",
+              "name": "UCSF Medical Center at Mission Bay",
+              "address": "1975 4th St, San Francisco, CA 94158, USA",
+              "lat": 37.7656968,
+              "lng": -122.3898102,
+              "distance_m": 577,
+              "rating": 4.3,
+              "review_count": 280,
+              "type_label": "Hospital",
+              "website_uri": "https://www.ucsfhealth.org/locations/mission-bay",
+              "google_maps_uri": "https://maps.google.com/?cid=12427039180427455099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 2048,
+                "height": 1152,
+                "attribution": "UCSF Medical Center at Mission Bay"
+              }
+            },
+            {
+              "id": "poi_ChIJG9bTskt-j4ARBhzzHMYn48c",
+              "place_id": "ChIJG9bTskt-j4ARBhzzHMYn48c",
+              "name": "Zuckerberg San Francisco General Hospital and Trauma Center",
+              "address": "1001 Potrero Ave, San Francisco, CA 94110, USA",
+              "lat": 37.7553498,
+              "lng": -122.4054036,
+              "distance_m": 1643,
+              "rating": 3.4,
+              "review_count": 715,
+              "type_label": "General Hospital",
+              "website_uri": "http://zuckerbergsanfranciscogeneral.org/",
+              "google_maps_uri": "https://maps.google.com/?cid=14403399765103680518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 3024,
+                "attribution": "Adam Litzenberger"
+              }
+            }
+          ],
+          "blurb": "UCSF's Mission Bay hospital is close by."
+        }
+      }
+    },
+    {
+      "instance_id": "tour-1",
+      "slots": {
+        "backdrop": {
+          "url": "media/ph501-dining.jpg",
+          "name": "ph501-dining.jpg",
+          "alt": null,
+          "account": "A photograph of a dining area, taken indoors in daylight. A round white pedestal table set with grey placemats, plates, teal napkins in wooden rings and wine glasses stands in a shallow bay of three tall white windows with grey curtains, looking out onto trees and a house. Four grey upholstered chairs on wooden legs and one clear acrylic armchair surround it, under a brass chandelier of glass globes. Teal glass decanters, tall teal and grey sculptural vases and a white-and-teal pierced bowl stand on a dark sideboard under the window. Pairs of framed abstract prints hang on the grey walls either side, with a floor lamp and part of a grey sofa at the left and the edge of a striped rug at the right. Dark wood floor. A symmetrical landscape view at eye level, staged, with sunlight falling across the floor.",
+          "width": 2048,
+          "height": 1285,
+          "original": {
+            "width": 2048,
+            "height": 1285
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "headline": "Walk the residences online"
+      }
+    },
+    {
+      "instance_id": "agent-1",
+      "variant": "portrait",
+      "slots": {
+        "quote": "I walk every buyer through the model residences, the finish schedule and each step to closing."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "cta-1",
+      "variant": "urlbar",
+      "slots": {
+        "headline": "Which residence is yours?",
+        "subline": "Every residence, floor plan, gallery and both 3D tours, all in one place."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    }
+  ]
+}

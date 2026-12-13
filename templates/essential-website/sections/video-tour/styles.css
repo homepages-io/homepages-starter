@@ -1,0 +1,61 @@
+/* css-reason: the media box and its player are sized here alone, for an upload's <video>
+   and a link's <iframe> together (the iframe takes no className fit, and no object-fit).
+   The preview covers the strip with a 16:9 box stated in container units (cqw/cqh), which
+   no utility expresses; the player letterboxes in the takeover; and a tablet held landscape
+   (md to lg, 3:2 to 2:1) letterboxes the player to the gallery frame's 16:9 shape, a range
+   no variant names. */
+.video-tour-media {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+}
+
+.video-tour-media > :is(video, iframe) {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100cqw, 100cqh * 16 / 9);
+  height: max(100cqh, 100cqw * 9 / 16);
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+}
+
+.video-tour-media > video {
+  width: 100%;
+  height: 100%;
+}
+
+.video-tour-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+[data-video-mode="player"] .video-tour-media {
+  position: relative;
+  inset: auto;
+  min-height: 0;
+  flex: 1 1 0%;
+}
+
+[data-video-mode="player"] .video-tour-media > :is(video, iframe) {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@media (min-width: 48rem) and (max-width: 63.9375rem) and (min-aspect-ratio: 3 / 2) and (max-aspect-ratio: 2 / 1) {
+  [data-video-mode="player"] .video-tour-media {
+    flex: none;
+    height: auto;
+    max-height: 100%;
+    margin-block: auto;
+    aspect-ratio: 358 / 201.375;
+  }
+
+  [data-video-mode="player"] .video-tour-media > video {
+    object-fit: cover;
+  }
+}

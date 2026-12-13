@@ -1,0 +1,204 @@
+/* A display utility on the card beats the user-agent rule that hides a closed
+   details body, so the closed state is set here, where it outranks those utilities. */
+.unit-card:not([open]) > :not(summary) {
+  display: none;
+}
+
+/* css-reason: the summary's name and facts columns (UnitLabels heads them) live here,
+   not as `grid-cols-*` utilities, because an open card collapses the facts' track
+   below: one property, one owner. The name's track is `minmax(--name-column, 0fr)`,
+   which lays out as that fixed width but shares the open state's track types, so the
+   browser interpolates the swap instead of snapping it; both states read the one
+   width, so the name never dips under it mid-swap. */
+.unit-columns {
+  --name-column: 3.125rem;
+  display: grid;
+  grid-template-columns: minmax(var(--name-column), 0fr) minmax(0, 1fr);
+  column-gap: 1rem;
+
+  @variant bp425 {
+    --name-column: 3.75rem;
+    column-gap: 1.25rem;
+  }
+
+  @variant bp512 {
+    --name-column: 5rem;
+    column-gap: 2.5rem;
+  }
+
+  @variant md {
+    column-gap: 6.25rem;
+  }
+
+  @variant lg {
+    --name-column: 6.25rem;
+    column-gap: 4rem;
+  }
+
+  @variant bp1280 {
+    grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  }
+}
+
+/* Where every unit is on one floor, the name's column stays narrow until bp512. */
+.unit-columns--one-floor {
+  @variant bp425 {
+    @variant max-bp512 {
+      --name-column: 3.125rem;
+      column-gap: 1rem;
+    }
+  }
+}
+
+/* An open card's summary keeps its height and padding; the facts fade and, below
+   bp1280, their track eases to nothing so the name runs out to the arrow. From bp1280
+   the name's track already fits it whole. Closing is signaled (lib/card-motion.ts)
+   while `open` is still set, so every rule here keys on `[open]` minus the closing
+   state, and the summary turns back as the body starts to slide shut. Before the island
+   hydrates, the native toggle sets `[open]` alone and these rules follow it. */
+.unit-card .unit-columns {
+  transition:
+    grid-template-columns 480ms cubic-bezier(0.25, 1, 0.5, 1),
+    column-gap 480ms cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.unit-card[open]:not([data-motion-state="closing"]) .unit-columns {
+  @variant max-bp1280 {
+    grid-template-columns: minmax(var(--name-column), 1fr) minmax(0, 0fr);
+    column-gap: 0;
+  }
+}
+
+.unit-card [data-unit-summary-facts] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 240ms ease,
+    visibility 0s linear;
+}
+
+/* Held to a track that shrinks to nothing, the facts clip rather than spill over the
+   name, and clipping drops their automatic minimum so the track can reach 0. */
+.unit-card[open] [data-unit-summary-facts] {
+  overflow: hidden;
+}
+
+.unit-card[open]:not([data-motion-state="closing"]) [data-unit-summary-facts] {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 200ms ease,
+    visibility 0s linear 200ms;
+}
+
+.unit-card[data-motion-state="closing"] [data-unit-summary-facts] {
+  transition-delay: 140ms, 0s;
+}
+
+/* The column heads (UnitLabels) stand before a page's first two cards and open over the
+   first collapsed one: the first card unless it is open, else the second. A folded head
+   cancels the list's gap below it, so it takes up no room; the swap slides on the cards'
+   timing rather than jumping a row when the open card changes. */
+.unit-labels {
+  grid-template-rows: 0fr;
+  margin-bottom: -0.5rem;
+  transition:
+    grid-template-rows 480ms cubic-bezier(0.25, 1, 0.5, 1),
+    margin-bottom 480ms cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.unit-labels:not(.unit-labels--second):has(+ .unit-card:is(:not([open]), [data-motion-state="closing"])),
+.unit-card[open]:not([data-motion-state="closing"]) + .unit-labels--second {
+  grid-template-rows: 1fr;
+  margin-bottom: 0;
+}
+
+.unit-chevron {
+  transition: rotate 150ms ease;
+}
+
+.unit-card[open]:not([data-motion-state="closing"]) .unit-chevron {
+  rotate: 180deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .unit-card .unit-columns,
+  .unit-card [data-unit-summary-facts],
+  .unit-labels,
+  .unit-chevron {
+    transition-duration: 0.01ms;
+    transition-delay: 0ms;
+  }
+}
+
+/* Each chip names its own anchor (DesktopFilters), and its popover sits under it,
+   flipping above where the page has no room below. */
+[data-filter-anchor] {
+  anchor-name: var(--filter-anchor);
+}
+
+.filter-popover {
+  inset: unset;
+  width: max-content;
+  max-width: calc(100vw - 1rem);
+  margin: 0.75rem 0 0;
+  top: anchor(bottom);
+  left: anchor(left);
+  position-anchor: var(--filter-anchor);
+  position-try-fallbacks: flip-block;
+}
+
+.filter-popover[data-filter-popover="size"] {
+  width: 21.5rem;
+  left: anchor(right);
+  translate: -100% 0;
+}
+
+[data-filter-anchor]:has(.filter-popover:popover-open) .filter-chevron {
+  transform: rotate(180deg);
+}
+
+/* css-reason: Read more slides the description's clip, and a hard bottom edge would
+   slice through a line of text while it moves. A mask fades the last line to
+   transparent instead; its depth is a registered length, so it can animate in and
+   out with the slide rather than snapping on and off. */
+@property --description-fade {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+.description-clip {
+  overflow: hidden;
+  mask-image: linear-gradient(to bottom, #000 calc(100% - var(--description-fade)), transparent);
+  transition: height 0.2s ease-out;
+}
+
+/* The fade rides the slide's own clock: it is gone the moment the height settles, so
+   the edge and the Read more/less button stop together. */
+.description-clip[data-moving] {
+  animation: description-fade 0.2s ease-out;
+}
+
+@keyframes description-fade {
+  0% {
+    --description-fade: 0px;
+  }
+  30%,
+  60% {
+    --description-fade: 0.75rem;
+  }
+  100% {
+    --description-fade: 0px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .description-clip {
+    transition: none;
+  }
+
+  .description-clip[data-moving] {
+    animation: none;
+  }
+}

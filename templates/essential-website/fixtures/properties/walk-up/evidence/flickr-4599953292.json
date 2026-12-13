@@ -1,0 +1,132 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the photo model its Flickr page embeds (title, description, numeric licence, owner, dates and renditions) and Flickr's oEmbed response for the page, which names the licence and its deed.",
+  "captured": "2026-10-07",
+  "source_url": "https://www.flickr.com/photos/45003942@N06/4599953292/",
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "owner": {
+    "id": "45003942@N06",
+    "pathAlias": null,
+    "username": "Paragon Apartments",
+    "realname": "Paragon Apartments"
+  },
+  "photo_page": {
+    "status": 200,
+    "photo": {
+      "id": "4599953292",
+      "title": "Paragon Properties / Westwood Village",
+      "description": "Paragon Properties / Westwood Village / Model / 37830 Westwood Circle\nWestland, MI",
+      "license": 4,
+      "safetyLevel": 0,
+      "sizes": {
+        "sq": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_s.jpg",
+          "width": 75,
+          "height": 75,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_s.jpg"
+        },
+        "q": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_q.jpg",
+          "width": 150,
+          "height": 150,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_q.jpg"
+        },
+        "t": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_t.jpg",
+          "width": 64,
+          "height": 100,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_t.jpg"
+        },
+        "s": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_m.jpg",
+          "width": 155,
+          "height": 240,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_m.jpg"
+        },
+        "n": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_n.jpg",
+          "width": 206,
+          "height": 320,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_n.jpg"
+        },
+        "w": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_w.jpg",
+          "width": 258,
+          "height": 400,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_w.jpg"
+        },
+        "m": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27.jpg",
+          "width": 322,
+          "height": 500,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27.jpg"
+        },
+        "z": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_z.jpg",
+          "width": 412,
+          "height": 640,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_z.jpg"
+        },
+        "c": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_c.jpg",
+          "width": 515,
+          "height": 800,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_c.jpg"
+        },
+        "l": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_a9afa35f27_b.jpg",
+          "width": 660,
+          "height": 1024,
+          "url": "//live.staticflickr.com/4066/4599953292_a9afa35f27_b.jpg"
+        },
+        "h": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_cce56b854c_h.jpg",
+          "width": 1030,
+          "height": 1600,
+          "url": "//live.staticflickr.com/4066/4599953292_cce56b854c_h.jpg"
+        },
+        "k": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_eb7e046f25_k.jpg",
+          "width": 1319,
+          "height": 2048,
+          "url": "//live.staticflickr.com/4066/4599953292_eb7e046f25_k.jpg"
+        },
+        "o": {
+          "displayUrl": "//live.staticflickr.com/4066/4599953292_3b0500f8b2_o.jpg",
+          "width": 3009,
+          "height": 4672,
+          "url": "//live.staticflickr.com/4066/4599953292_3b0500f8b2_o.jpg"
+        }
+      }
+    }
+  },
+  "oembed": {
+    "status": 200,
+    "response": {
+      "type": "photo",
+      "flickr_type": "photo",
+      "title": "Paragon Properties / Westwood Village",
+      "author_name": "Paragon Apartments",
+      "author_url": "https://www.flickr.com/photos/45003942@N06/",
+      "width": 660,
+      "height": 1024,
+      "url": "https://live.staticflickr.com/4066/4599953292_a9afa35f27_b.jpg",
+      "web_page": "https://www.flickr.com/photos/45003942@N06/4599953292/",
+      "thumbnail_url": "https://live.staticflickr.com/4066/4599953292_a9afa35f27_q.jpg",
+      "thumbnail_width": 150,
+      "thumbnail_height": 150,
+      "web_page_short_url": "http://flic.kr/p/81tXRw",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "license_id": "4",
+      "html": "<a data-flickr-embed=\"true\" href=\"https://www.flickr.com/photos/45003942@N06/4599953292/\" title=\"Paragon Properties / Westwood Village by Paragon Apartments, on Flickr\"><img src=\"https://live.staticflickr.com/4066/4599953292_a9afa35f27_b.jpg\" width=\"660\" height=\"1024\" alt=\"Paragon Properties / Westwood Village\"></a><script async src=\"https://embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+      "version": "1.0",
+      "cache_age": 3600,
+      "provider_name": "Flickr",
+      "provider_url": "https://www.flickr.com/"
+    }
+  }
+}

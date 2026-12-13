@@ -1,0 +1,1218 @@
+{
+  "listing_intent": "for_sale",
+  "description": "A two-year-old lake house on a flat acre in Miners Cove, where the lawn runs level from a covered patio to the seawall and a covered boat slip with a lift. The great room rises to a vaulted, beamed ceiling over a fireplace and a wall of glass to the water, beside a kitchen built around a quartz island for five. The primary suite and two more bedrooms are on the main floor; upstairs, a bunk room sleeps a crowd beside two more bedrooms. A stone fireplace on the patio keeps the evenings outdoors well into the fall.",
+  "address": {
+    "street": "2290 Sturdivant Road",
+    "city": "Jacksons Gap",
+    "state": "AL",
+    "postal": "36861",
+    "latitude": 32.907762,
+    "longitude": -85.857812
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the front of a house, taken outdoors in bright daylight under a blue sky with thin clouds. The house is sided in dark blue-gray, with board-and-batten siding on two front gables and horizontal siding below, white trim, dark shutters, a window high in each gable and a gray-brown shingle roof. A small covered entry porch at the centre holds glass-paned double doors under a hanging lantern. A concrete driveway runs off to the left, tall pines and leafy trees stand on both sides, and water, a boathouse and a neighbouring house with a garage show at the right edge. A wide landscape shot taken straight on at eye level from a broad mown lawn that fills the lower half of the frame, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "exterior-garage",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-garage.jpg",
+        "name": "exterior-garage.jpg",
+        "alt": null,
+        "account": "A photograph of the side of a house with an attached garage, taken outdoors in bright daylight under a blue sky with a few clouds. The house is sided in dark blue-gray with board-and-batten in its gable, white trim, dark shutters, a dormer window and a gray-brown shingle roof. A wide white garage door with a barn-style light above it and a white side door sit at the end of a broad concrete driveway that curves in from the foreground. On the left, past a lawn and trees, water shows with houses, a lawn and a covered boathouse on the far shore. A wide landscape shot at eye level from the driveway, which fills the lower half of the frame, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "foyer",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/foyer.jpg",
+        "name": "foyer.jpg",
+        "alt": null,
+        "account": "A photograph of an entry hall inside a house, taken indoors in daylight. White double doors with glass panes in their upper halves stand in the right wall, looking out on a lawn, a concrete walk, a hanging lantern and trees. A metal cage pendant with candle bulbs hangs from the ceiling over a blue and cream floral rug on wide-plank wood floors. The walls are beige with white baseboards; an open white door at the left leads to a hallway where a framed painting of a white heron hangs. A rectangle on the centre wall is blurred out. A dresser with a vase of eucalyptus, books and a framed picture stands at the right edge. A landscape shot from a corner at eye level, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room.jpg",
+        "name": "living-room.jpg",
+        "alt": null,
+        "account": "A photograph of a living room, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. On the far wall a fireplace faced in white stacked tile with a wood mantel sits below a wall-mounted television, between floating wood shelves holding vases, plants and framed pictures above wood base cabinets. A large light-beige sectional sofa fills the right foreground on a pale rug over wide-plank wood floors. Tall sliding glass doors run along the left wall. A wide cased opening on the right leads to a hallway with a lantern pendant, where a rectangle on the far wall is blurred out. A wide landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room-patio",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room-patio.jpg",
+        "name": "living-room-patio.jpg",
+        "alt": null,
+        "account": "A photograph of a living room looking out to a covered patio and water, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. A light-beige sectional sofa wraps the foreground around a round woven coffee table with a glass top. On the right a fireplace faced in white stacked tile with a wood mantel sits below a wall-mounted television, between floating wood shelves and wood base cabinets. On the left a wall of sliding glass doors opens onto a covered patio with a stone fireplace, a television, a grill and dark metal chairs with cushions, and beyond it water with a covered boathouse, a dock and houses among trees on the far shore. A wide landscape shot from behind the sofa at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-kitchen.jpg",
+        "name": "living-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of an open living room and kitchen, taken indoors in daylight with recessed lights on. In the foreground a light-gray sectional sofa sits around a round woven coffee table on a gray rug over wide-plank wood floors, under a vaulted ceiling with dark-stained beams and a white ceiling fan. To the left the kitchen has gray upper cabinets, a gray range hood, a gray tile backsplash and a long island with a white veined countertop under two gold drum pendants; an open doorway beside it shows wood cabinets and a white appliance. A dining table with ladder-back chairs stands beyond under a candle-style chandelier. On the right a wall of sliding glass doors opens onto a covered patio with dark metal chairs, a ceiling fan and dark horizontal siding, and beyond it a lawn, water, a covered boathouse and houses on the far shore. A wide landscape shot at eye level from a corner of the living room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen.jpg",
+        "name": "kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen, taken indoors in daylight with under-cabinet lights on. A long island with a white countertop veined in gray, a sink with a curved faucet and a stained wood base fills the foreground, with five woven-seat backless stools along its side. Two large gold drum pendants hang over it. Behind, gray upper cabinets flank a gray range hood above a stainless gas range, set in stained wood lower cabinets with a long gray tile backsplash. On the left a stainless French-door refrigerator stands under a gray cabinet, beside a coffee station with floating wood shelves of glasses and mugs above a coffee maker. A white doorway at the back opens to a hallway. A wide landscape shot from the end of the island at eye level, staged with cutting boards, a knife block and plants, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-dining.jpg",
+        "name": "kitchen-dining.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen open to a dining area, taken indoors in daylight with recessed and under-cabinet lights on. A long island with a white countertop veined in gray, a sink with a curved faucet and a stained wood base runs from the foreground toward the back, with five woven-seat backless stools along its side, under two large gold drum pendants. On the left gray upper cabinets and a gray range hood stand above a stainless gas range and stained wood lower cabinets with a long gray tile backsplash, staged with cutting boards, a knife block, a small lamp and a plant. At the back a dining table with white ladder-back chairs stands under a candle-style chandelier in front of a sliding glass door that looks out on a lawn, water, a covered boathouse and a house on the far shore. A wall hanging of carved oars hangs between the kitchen and the dining area. A wide landscape shot from the end of the island at eye level, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-range",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-range.jpg",
+        "name": "kitchen-range.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen range wall, taken indoors in daylight with under-cabinet lights on. A stainless steel gas range with burners on black cast-iron grates sits between stained wood lower cabinets under a white countertop veined in gray. Above it a gray range hood is flanked by gray upper cabinets, over a long glossy gray tile backsplash. A badge on the oven door reads “KitchenAid”. Cutting boards, a potted plant, a small lamp and a knife block stand on the counter in the foreground. At the far right a dining table with white ladder-back chairs stands by a glass door looking out on water and a covered boathouse. A landscape shot angled along the counter from close in, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/dining.jpg",
+        "name": "dining.jpg",
+        "alt": null,
+        "account": "A photograph of a dining room, taken indoors in daylight. A rectangular table with a dark wood top and a cream painted base stands at the centre with six cream ladder-back chairs with upholstered seats, set with placemats, plates, napkins and a centrepiece tray. A polished nickel chandelier with candle-style bulbs hangs above it. In the far wall a sliding glass door looks out to dark outdoor furniture on a patio, a lawn, water with a covered boathouse and a floating deck with two chairs, and houses among trees on the far shore. A wall hanging of carved wooden oars on boards hangs on the left wall. The walls are beige and the floors wide-plank wood. A wide landscape shot taken straight on at eye level, centred on the table, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1529,
+        "original": {
+          "width": 2048,
+          "height": 1529
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bedroom.jpg",
+        "name": "primary-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. A bed with blue and white patterned pillows and a light blue quilt fills the left foreground on a blue and cream rug over wide-plank wood floors. A cream dresser with a wall-mounted television above it stands on the right wall, beside a blue armchair. In a recess in the far wall a double window with light blue curtains looks out on water, a dock, covered boathouses and trees, with a white desk, a computer monitor and a printer in front of it. A wide landscape shot from beside the bed at eye level, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bedroom-2.jpg",
+        "name": "primary-bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. A bed with blue and white patterned pillows and a light blue quilt fills the right foreground on a blue and cream rug over wide-plank wood floors, and a blue armchair stands at the left edge. A cream dresser with a wall-mounted television above it stands on the left wall. On the far wall an open white door leads to a hallway with a view into a kitchen, and a tall cream chest of drawers stands under a framed painting of pale yellow roses. At the right an open doorway shows a bathroom with a wood vanity and more white doors. A wide landscape shot from beside the bed at eye level, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bath.jpg",
+        "name": "primary-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors in daylight with the vanity lights on. A long stained wood vanity with a white countertop and two undermount sinks with brushed nickel faucets runs along the right wall, under two mirrors with three-light seeded-glass fixtures; the larger mirror reflects a window looking out on trees. Hand towels hang on rings, and a vase of olive branches, a plant and a soap bottle stand on the counter. On the left an open doorway shows a bedroom with a vaulted beamed ceiling, a ceiling fan, a bed, a desk and a window looking out on water and a boathouse. The floor is white veined tile with a gray patterned rug. A landscape shot at eye level from inside the bathroom, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bath-tub",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bath-tub.jpg",
+        "name": "primary-bath-tub.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors in daylight. A white freestanding oval soaking tub with a wall-mounted brushed nickel faucet fills the right foreground, under a double window looking out on trees. To the left a glass-enclosed shower with gray-veined white tile walls, a handheld shower head, a wall niche and a tiled bench stands in the corner. The floor is white veined tile with a gray patterned rug. At the left an open doorway leads to a hallway with wood floors and more white doors. A landscape shot from a corner at eye level, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-2.jpg",
+        "name": "bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A bed with a pale wood sleigh frame and cream bedding stands against the left wall, beside a nightstand with a lamp on a brown glass base. Two framed watercolour prints of white flowers hang above the bed. A window with taupe curtains in the right wall looks out on a lawn and trees. One pillow is printed with a boat and the word “lake”; other words on it are partly hidden. A gray-topped dresser with a framed picture and a plant shows at the right edge. A wide landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-3.jpg",
+        "name": "bedroom-3.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A bed with a pale wood sleigh frame, white bedding, a navy quilted runner and navy, cream and tan patterned pillows stands against the right wall. A window with navy curtains looks out on a lawn, water, a covered boathouse with a boat and houses on the far shore. A small framed print beside the bed reads “VANITY FAIR”. A dresser with a lamp, a plant and a mirror stands at the left edge, on a blue patterned rug over wide-plank wood floors. A wide landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath-2.jpg",
+        "name": "bath-2.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors in daylight. A gray vanity with a white countertop, an undermount sink and a brushed nickel faucet fills the right foreground, with a blue and white patterned soap bottle and a plant on the counter. A white toilet stands beside it. A window with a woven wood shade in the left wall looks out on trees. A large mirror above the vanity reflects a shower with a white curtain, white tile walls veined in gray and a tiled niche. The floor is white veined tile. A landscape shot from the doorway at eye level, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "half-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/half-bath.jpg",
+        "name": "half-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom with a toilet and a sink, taken indoors in daylight. A stained wood vanity with a white countertop, an undermount sink and a brushed nickel faucet stands on the right, under a black-framed mirror with notched corners. A white toilet stands beside it, below a small framed print. A tall window with a woven wood shade in the left wall looks out on a lawn and a concrete drive. Soap bottles, a plant and a hand towel are staged around the sink. A landscape shot from the doorway at eye level, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "stairs",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/stairs.jpg",
+        "name": "stairs.jpg",
+        "alt": null,
+        "account": "A photograph of a straight staircase beside an open living area, taken indoors in daylight. On the right, stairs with stained wood treads and white risers climb between beige walls to an upper landing, with a wood handrail on the left wall and a brass wall sconce at the top. On the left, through a doorway, a kitchen island with a white countertop, a stainless dishwasher and a sink faucet stands under a gold drum pendant, in front of a living area with a vaulted beamed ceiling, a ceiling fan, a light sectional sofa, a fireplace below a television and floating shelves. A framed sign on a far wall is cut off by a door frame; its visible letters read “LAK”. A landscape shot at eye level from the foot of the stairs, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-4",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-4.jpg",
+        "name": "bedroom-4.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom under sloped ceilings, taken indoors with a ceiling fan light on. A bed with a cream panel headboard, white bedding, sage and gray paisley pillows and a sage paisley throw stands against the right wall. A cream nightstand with a dark top holds a green glass lamp, a candle and a plant. Two framed fern prints hang above the bed. A small white knee-wall door is set in the far wall below the slope. Wood floors and a small rug show at the bottom of the frame. A landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bunk-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bunk-room.jpg",
+        "name": "bunk-room.jpg",
+        "alt": null,
+        "account": "A photograph of a long bedroom under sloped ceilings, taken indoors in daylight with a ceiling fan light on. Three beds with gray-brown sleigh headboards, drawers in their footboards, white quilts and blue patterned throws and pillows stand in a row along the left wall, with nightstands and blue-shaded lamps between them. A window with a woven wood shade at the far end looks out on trees, with two framed blue floral prints beside it. On the right a large wall-mounted television sits above a long dark-topped dresser, past two white chairs beside a white built-in. Light wide-plank wood floors run the length of the room. A wide landscape shot from one corner down the length of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-6",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-6.jpg",
+        "name": "bedroom-6.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom with a sloped ceiling, taken indoors in daylight with a ceiling fan light on. A bed with a pale wood frame, an upholstered gray headboard, footboard drawers and a blue, white and tan striped quilt stands against the far wall, beside a pale wood nightstand with a lamp and a plant. A window with cream striped curtains in the right wall looks out on trees and a lawn, with a smaller window on each side and a shingled roof below. On the left an open door leads to a bathroom with a gray vanity, a mirror, a three-light fixture and a white tile floor. A wide landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath-3.jpg",
+        "name": "bath-3.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom, taken indoors with lights on. A gray vanity with a white countertop, an undermount sink and a brushed nickel faucet fills the left foreground under a large mirror, with a soap bottle and a plant on the counter. A white toilet stands beside it, next to a tub and shower with white tile walls veined in gray, a tiled niche and a cream curtain. Two floating wood shelves on the wall hold plants and small decorations, among them a small sign that reads “WELCOME TO OUR Circus”. The soap bottle's label reads “LEMON”. A landscape shot from the doorway at eye level, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "covered-patio",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/covered-patio.jpg",
+        "name": "covered-patio.jpg",
+        "alt": null,
+        "account": "A photograph of a covered patio, taken outdoors in daylight. A stone fireplace with a dark wood mantel and a wall-mounted television above it stands against dark blue-gray siding, beside a stainless steel built-in grill on the left. Dark metal outdoor furniture with light cushions (a sofa, two swivel chairs, a chair, a coffee table and a side table) sits on a black and white floral rug over gray wood-look tile. The ceiling is stained wood boards with recessed lights and a dark ceiling fan. On the right a wall of sliding glass doors reflects the patio and the view beyond it: a lawn, water, covered boathouses and houses among trees. A wide landscape shot from a corner at eye level, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "outdoor-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:24.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/outdoor-dining.jpg",
+        "name": "outdoor-dining.jpg",
+        "alt": null,
+        "account": "A photograph of an outdoor dining area on a covered patio, taken outdoors in daylight. An oval dark metal table with a lattice top and six dark metal armchairs with light cushions stands on a black and white floral rug over gray wood-look tile, under a stained wood board ceiling with a dark ceiling fan. Dark blue-gray siding and a white-framed sliding glass door stand on the right; the glass reflects a lawn, water, covered boathouses and trees. Further back, under a second covered section, a stone fireplace with a television, a stainless grill and cushioned chairs stand, and gray Adirondack chairs sit on the open patio at the left. A garage and trees show at the far left. A wide landscape shot at eye level from beside the table, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lakeside",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:25.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lakeside.jpg",
+        "name": "lakeside.jpg",
+        "alt": null,
+        "account": "A photograph of the back of a house, taken outdoors in bright daylight from a slightly raised viewpoint. The house is sided in dark blue with white trim and a gray-brown shingle roof, with a stone chimney at the left and a gable with white timber trusses over a covered patio at the centre. Under the patio roof are a stone fireplace, a grill, cushioned seating and a dining table with chairs, and three gray Adirondack chairs stand on the open patio at the left. Sliding glass doors and a double window are set in the back wall. A mown lawn fills the lower part of the frame, with tall trees behind the house. A wide landscape shot taken straight on, with no people in view.",
+        "width": 2047,
+        "height": 1152,
+        "original": {
+          "width": 2047,
+          "height": 1152
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "aerial",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:26.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/aerial.jpg",
+        "name": "aerial.jpg",
+        "alt": null,
+        "account": "An aerial photograph of a house beside water, taken in bright daylight under a blue sky with scattered clouds. A dark blue house with a gray shingle roof and a stone chimney stands at the left among tall trees, its covered patio facing a broad mown lawn that runs down to a curved stone seawall. From the seawall a pier runs out to a covered boat slip with a metal roof holding a pontoon boat, and to a square deck with two Adirondack chairs. Tall grasses grow along the shoreline, and planted beds with rocks sit at the lower left. The water fills the lower right and runs back between wooded shores. A wide landscape shot from above and to the side of the shoreline, with no people in view.",
+        "width": 2047,
+        "height": 1152,
+        "original": {
+          "width": 2047,
+          "height": 1152
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "dock",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:27.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/dock.jpg",
+        "name": "dock.jpg",
+        "alt": null,
+        "account": "A photograph of a dock on calm water, taken outdoors in bright daylight under a blue sky. A straight composite-deck pier runs from a stone edge in the foreground out to a covered boat slip on wooden posts with a metal roof, where a pontoon boat sits raised above the water. Beside the slip a square deck with two gray Adirondack chairs and steps down to the water sits at the end of the pier. Across the water, lawns, houses, covered boathouses and docks line the shore among tall pines. A landscape shot at eye level from the shore, centred on the pier, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "dock-seating",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:28.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/dock-seating.jpg",
+        "name": "dock-seating.jpg",
+        "alt": null,
+        "account": "A photograph of two gray Adirondack chairs on a dock facing open water, taken outdoors in bright daylight under a blue sky with thin clouds. The backs of the chairs fill the lower foreground on a light composite deck. Beyond them the water runs straight back between wooded shores lined with houses, covered boathouses and docks, toward a distant hill. The corner of a covered boat slip with an outboard motor shows at the right edge; the motor reads “SUZUKI”. A landscape shot at seated height from behind the chairs, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lake-view",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:29.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lake-view.jpg",
+        "name": "lake-view.jpg",
+        "alt": null,
+        "account": "A photograph of a dock and covered boat slip on open water, taken outdoors in daylight under a blue sky with large white clouds. A composite pier runs out from a lawn and a curved stone edge in the foreground to a covered slip on wooden posts with a metal roof holding a pontoon boat, and to a square deck with two Adirondack chairs. The water runs back between wooded shores lined with houses, lawns, covered boathouses and docks. Another covered boat slip with a boat and a small flag stands at the right edge. A wide landscape shot from a slightly raised viewpoint on the shore, with no people in view.",
+        "width": 2047,
+        "height": 1152,
+        "original": {
+          "width": 2047,
+          "height": 1152
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-main",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:30.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan-main.jpg",
+        "name": "plan-main.jpg",
+        "alt": null,
+        "account": null,
+        "width": 2048,
+        "height": 1423,
+        "original": {
+          "width": 2048,
+          "height": 1423
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-upper",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:31.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan-upper.jpg",
+        "name": "plan-upper.jpg",
+        "alt": null,
+        "account": null,
+        "width": 2048,
+        "height": 1423,
+        "original": {
+          "width": 2048,
+          "height": 1423
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "walkthrough",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:32.000Z",
+      "mime": "video/mp4",
+      "value": {
+        "url": "media/walkthrough.mp4",
+        "name": "walkthrough.mp4",
+        "alt": null,
+        "account": "A walkthrough video of the inside of a house, filmed in daylight with a slowly moving camera, landscape. It moves through a living room with a sofa, a loveseat, a round upholstered ottoman, a red patterned rug and a wall-mounted television above floating shelves; past the television wall into a dining room with a dark wood table, slipcovered chairs and a black clock on a dark cabinet; into a kitchen with green walls, white cabinets with glass-front uppers, wood countertops, a white farmhouse double sink, a black gas range with a red kettle and a stainless hood; back through a doorway toward the dining room; into a bathroom with green walls, a white tub and shower, a toilet and a cream vanity; and into a bedroom with pale blue walls, a white bed with orange and yellow patterned pillows, a yellow armchair and a closet behind a curtain. No text is overlaid on the picture. The file carries no audio track.",
+        "provider": null,
+        "width": null,
+        "height": null,
+        "duration_ms": 40040,
+        "captured_at": null,
+        "poster": {
+          "url": "media/walkthrough-poster.jpg",
+          "name": "walkthrough-poster.jpg",
+          "width": 1920,
+          "height": 1080,
+          "original": {
+            "width": 1920,
+            "height": 1080
+          }
+        }
+      }
+    },
+    {
+      "id": "home-tour",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:33.000Z",
+      "url": "https://www.youtube.com/watch?v=EIKIsfwH7ik",
+      "value": {
+        "url": "https://www.youtube.com/watch?v=EIKIsfwH7ik",
+        "name": "www.youtube.com/watch?v=EIKIsfwH7ik",
+        "alt": null,
+        "account": "A YouTube video titled “This Lake Martin Home Solves One BIG Problem | Lake Martin Voice Realty”.",
+        "provider": "youtube",
+        "width": null,
+        "height": null,
+        "duration_ms": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://i.ytimg.com/vi/EIKIsfwH7ik/hqdefault.jpg"
+        }
+      }
+    },
+    {
+      "id": "tour",
+      "kind": "tour",
+      "added_at": "2026-01-01T00:00:34.000Z",
+      "url": "https://my.matterport.com/show/?m=uRGXgoiYk9f",
+      "value": {
+        "url": "https://my.matterport.com/show/?m=uRGXgoiYk9f",
+        "name": "my.matterport.com/show/?m=uRGXgoiYk9f",
+        "alt": null,
+        "account": null,
+        "provider": "matterport",
+        "scan_count": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://my.matterport.com/api/v2/player/models/uRGXgoiYk9f/thumb/"
+        }
+      }
+    },
+    {
+      "id": "brochure",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:35.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/brochure.pdf",
+        "name": "brochure.pdf",
+        "account": "A two-page sales brochure for a lake house at 2290 Sturdivant Road, Miners Cove, Lake Martin, Jacksons Gap, Alabama.\nPage 1 holds a full-width photograph of the back of a blue-sided house with a covered patio and lawn, the location line and address heading, a paragraph of copy, the price above a table of figures, and a footer with the brokerage logo and the listing agent's contact line.\nPage 2 holds a heading over four photographs (a covered patio with a stone fireplace, a living room with a vaulted beamed ceiling, a kitchen with an island and stools, a bedroom with a vaulted beamed ceiling), feature lists under four headings, the two floor plans side by side, the contacts and a disclaimer.\nMINERS COVE · LAKE MARTIN · JACKSONS GAP, ALABAMA\n2290 Sturdivant Road\nA two-year-old lake house on a flat, grassy acre in Miners Cove, where the lawn runs level from the covered patio to a seawall and a covered boat slip with a lift. Six bedrooms and four and a half baths across two floors, a vaulted great room with a wall of glass to the water, and a covered patio with a stone fireplace built for long weekends with everyone home.\n$1,589,000\nBedrooms: 6\nBaths: 4 full, 1 half\nLiving area: 3,245 sq ft\nLot: 1.16 acres\nWaterfront: 179 ft\nBuilt: 2024\nHOA: $500 / year\nInside and down to the water\nMAIN LEVEL\n- Great room under a vaulted, beamed ceiling, with a fireplace and sliding glass to the patio\n- Kitchen with a quartz island for five, a gas range under a vented hood and a walk-in pantry\n- Dining room with a window to the lake\n- Primary suite with lake views, a soaking tub, a glass shower and a walk-in closet\n- Two more bedrooms sharing a hall bath, a half bath, laundry and a mudroom off the garage\nSECOND LEVEL\n- A 350 sq ft bunk room that sleeps a crowd\n- Two more bedrooms, one with its own bath, and a second hall bath\nOUTSIDE\n- Covered patio with a stone fireplace, a grill station and outdoor dining\n- Flat lawn to a seawall; no stairs between the house and the dock\n- Covered boat slip with a lift, and a lounge deck at the end of the pier\n- Attached two-car garage and a long private drive\nDETAILS\n- Luxury vinyl plank floors, central electric heat and air\n- Alabama Power; Jackson's Gap Water Authority; Spectrum or Starlink internet\n- Miners Cove HOA, $500 a year, with the community boat ramp\n- By boat: BoonDocks at Bay Pine, Peanut Point, River North Marina\nFloor plan, captioned “Main level”, headed “Measurements and SQ FT are Approximate” and “Main Level”\nFloor plan, captioned “Second level”, headed “Measurements and SQ FT are Approximate” and “Second Level”\nContacts\nLucia Varela, Listing Agent, (256) 555-0147, lucia@cattailpointrealty.example\nDarnell Whitlock, Broker, (256) 555-0119, darnell@cattailpointrealty.example\nCattail Point Realty, 1640 Cherokee Road, Alexander City, AL 35010, cattailpointrealty.example\nLogo: “Cattail Point” over “REALTY · LAKE MARTIN”",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 2,
+        "poster": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "exterior-garage"
+    },
+    {
+      "media": "foyer"
+    },
+    {
+      "media": "living-room"
+    },
+    {
+      "media": "living-room-patio"
+    },
+    {
+      "media": "living-kitchen"
+    },
+    {
+      "media": "kitchen"
+    },
+    {
+      "media": "kitchen-dining"
+    },
+    {
+      "media": "kitchen-range"
+    },
+    {
+      "media": "dining"
+    },
+    {
+      "media": "primary-bedroom"
+    },
+    {
+      "media": "primary-bedroom-2"
+    },
+    {
+      "media": "primary-bath"
+    },
+    {
+      "media": "primary-bath-tub"
+    },
+    {
+      "media": "bedroom-2"
+    },
+    {
+      "media": "bedroom-3"
+    },
+    {
+      "media": "bath-2"
+    },
+    {
+      "media": "half-bath"
+    },
+    {
+      "media": "stairs"
+    },
+    {
+      "media": "bedroom-4"
+    },
+    {
+      "media": "bunk-room"
+    },
+    {
+      "media": "bedroom-6"
+    },
+    {
+      "media": "bath-3"
+    },
+    {
+      "media": "covered-patio"
+    },
+    {
+      "media": "outdoor-dining"
+    },
+    {
+      "media": "lakeside"
+    },
+    {
+      "media": "aerial"
+    },
+    {
+      "media": "dock"
+    },
+    {
+      "media": "dock-seating"
+    },
+    {
+      "media": "lake-view"
+    },
+    {
+      "media": "walkthrough"
+    },
+    {
+      "media": "home-tour"
+    },
+    {
+      "media": "tour"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-main"
+    },
+    {
+      "media": "plan-upper"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_01",
+      "beds": 6,
+      "baths": 4.5,
+      "sqft": 3245,
+      "price": "1589000",
+      "floor_plans": [
+        {
+          "id": "plan-main",
+          "image": {
+            "media": "plan-main"
+          },
+          "floor": "Main Level"
+        },
+        {
+          "id": "plan-upper",
+          "image": {
+            "media": "plan-upper"
+          },
+          "floor": "Second Level"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "lucia-varela"
+    },
+    {
+      "row_id": "darnell-whitlock"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-451-hagan",
+      "price": 1400000,
+      "sale_date": "2026-07-15",
+      "beds": 4,
+      "baths": 4.5,
+      "sqft": 2876,
+      "list_price": 1599000,
+      "listed_date": "2026-04-16",
+      "year_built": 1998,
+      "lot_sqft": 31798,
+      "mls_number": "26-504",
+      "address": {
+        "street": "451 Hagan Road",
+        "city": "Eclectic",
+        "state": "AL",
+        "postal": "36024",
+        "latitude": 32.707744,
+        "longitude": -85.944266
+      },
+      "photo": {
+        "id": "comparable:comp-451-hagan:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-451-hagan.jpg",
+          "name": "comp-451-hagan.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-28-forrest-way",
+      "price": 999000,
+      "sale_date": "2026-01-29",
+      "beds": 4,
+      "baths": 3.5,
+      "sqft": 2697,
+      "list_price": 999000,
+      "listed_date": "2025-11-05",
+      "year_built": 2004,
+      "lot_sqft": 33105,
+      "mls_number": "25-2382",
+      "address": {
+        "street": "28 Forrest Way",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.747885,
+        "longitude": -85.871756
+      },
+      "photo": {
+        "id": "comparable:comp-28-forrest-way:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-28-forrest-way.jpg",
+          "name": "comp-28-forrest-way.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1366,
+          "original": {
+            "width": 2048,
+            "height": 1366
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-325-sears-bluff",
+      "price": 983000,
+      "sale_date": "2025-09-30",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2192,
+      "list_price": 1199000,
+      "listed_date": "2025-06-09",
+      "year_built": 1965,
+      "lot_sqft": 40946,
+      "mls_number": "25-1816",
+      "address": {
+        "street": "325 Sears Bluff Road",
+        "city": "Eclectic",
+        "state": "AL",
+        "postal": "36024",
+        "latitude": 32.738657,
+        "longitude": -86.056412
+      },
+      "photo": {
+        "id": "comparable:comp-325-sears-bluff:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-325-sears-bluff.jpg",
+          "name": "comp-325-sears-bluff.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-193-driftwood-point",
+      "price": 1599000,
+      "sale_date": "2025-09-04",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2174,
+      "list_price": 1599000,
+      "listed_date": "2025-07-30",
+      "year_built": 1983,
+      "lot_sqft": 20473,
+      "mls_number": "25-2024",
+      "address": {
+        "street": "193 Driftwood Point Road",
+        "city": "Tallassee",
+        "state": "AL",
+        "postal": "36078",
+        "latitude": 32.699306,
+        "longitude": -85.927409
+      },
+      "photo": {
+        "id": "comparable:comp-193-driftwood-point:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-193-driftwood-point.jpg",
+          "name": "comp-193-driftwood-point.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-116-water-oak",
+      "price": 1300000,
+      "sale_date": "2025-07-31",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2300,
+      "list_price": 1399000,
+      "listed_date": "2025-06-27",
+      "year_built": 2024,
+      "lot_sqft": 27007,
+      "mls_number": "25-1897",
+      "address": {
+        "street": "116 Water Oak Lane",
+        "city": "Jacksons Gap",
+        "state": "AL",
+        "postal": "36861",
+        "latitude": 32.809794,
+        "longitude": -85.828128
+      },
+      "photo": {
+        "id": "comparable:comp-116-water-oak:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-116-water-oak.jpg",
+          "name": "comp-116-water-oak.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-26-castaway-circle",
+      "price": 1390000,
+      "sale_date": "2025-05-05",
+      "beds": 5,
+      "baths": 5,
+      "sqft": 3200,
+      "list_price": 1450000,
+      "listed_date": "2025-03-13",
+      "year_built": 1960,
+      "lot_sqft": 15681,
+      "mls_number": "24-1458",
+      "address": {
+        "street": "26 Castaway Circle",
+        "city": "Eclectic",
+        "state": "AL",
+        "postal": "36024",
+        "latitude": 32.710193,
+        "longitude": -85.937741
+      },
+      "photo": {
+        "id": "comparable:comp-26-castaway-circle:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-26-castaway-circle.jpg",
+          "name": "comp-26-castaway-circle.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-2537-sturdivant",
+      "price": 1549999,
+      "beds": 5,
+      "baths": 4.5,
+      "sqft": 3404,
+      "list_price": 1549999,
+      "listed_date": "2025-10-20",
+      "year_built": 2026,
+      "lot_sqft": 42253,
+      "mls_number": "25-2288",
+      "address": {
+        "street": "2537 Sturdivant Road",
+        "city": "Jacksons Gap",
+        "state": "AL",
+        "postal": "36861",
+        "latitude": 32.908082,
+        "longitude": -85.862146
+      }
+    },
+    {
+      "id": "comp-61-olona",
+      "price": 1349000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 3754,
+      "list_price": 1349000,
+      "listed_date": "2026-09-14",
+      "address": {
+        "street": "61 Olona Drive",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.733358,
+        "longitude": -85.794881
+      },
+      "photo": {
+        "id": "comparable:comp-61-olona:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-61-olona.jpg",
+          "name": "comp-61-olona.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1366,
+          "original": {
+            "width": 2048,
+            "height": 1366
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-390-hickory",
+      "price": 1199000,
+      "beds": 3,
+      "baths": 3.5,
+      "sqft": 2540,
+      "list_price": 1199000,
+      "listed_date": "2026-09-11",
+      "address": {
+        "street": "390 Hickory Drive",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.711955,
+        "longitude": -85.855313
+      },
+      "photo": {
+        "id": "comparable:comp-390-hickory:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-390-hickory.jpg",
+          "name": "comp-390-hickory.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1366,
+          "original": {
+            "width": 2048,
+            "height": 1366
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

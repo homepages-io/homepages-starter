@@ -1,0 +1,5 @@
+node_modules/
+.concrete/
+*.log
+# The console key (CONCRETE_CONSOLE_KEY) and anything else local live here.
+.env

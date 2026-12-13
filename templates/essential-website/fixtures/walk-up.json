@@ -1,0 +1,1026 @@
+{
+  "instances": [
+    {
+      "instance_id": "hero-1",
+      "slots": {
+        "headline": "Eight apartments in a 1930s brick walk-up off downtown Royal Oak",
+        "hero_image": {
+          "url": "media/409-living.jpg",
+          "name": "409-living.jpg",
+          "alt": null,
+          "account": "A photograph of an apartment's open living area and kitchen, taken indoors on an overcast day with the pendant lights on. The left wall is exposed ribbed clay tile and brick, holding three black-framed glass doors with blinds under a transom, with a black cast-iron radiator beside them. The kitchen runs along a yellow wall: white upper cabinets, a black range, a speckled stone counter with a sink, a dishwasher and a black refrigerator, with a white wall-mounted air-conditioning unit above. A freestanding island with a dark base, a speckled stone top and a black post leg stands in front, set with two green plates and two green glasses under two metal pendant lights. The floor is light wood-look planks. A wide landscape shot from a corner; the space is otherwise empty.",
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "property-overview-1",
+      "slots": {
+        "overview_copy": {
+          "description_darker": "The Corbel is a four-storey 1930s red-brick walk-up on West Sixth Street, a short walk from the restaurants and shops of downtown Royal Oak.",
+          "description_lighter": "The building was renovated floor by floor: a marble-stepped lobby keeps its clay-tile wall and the original stair, and the apartments pair exposed brick and cast-iron radiators with granite kitchens and ductless air conditioning. Heat and water are included, with on-site laundry and bike storage."
+        }
+      }
+    },
+    {
+      "instance_id": "available-units-1",
+      "slots": {
+        "units": [
+          {
+            "description": "A 500-square-foot window studio on the second floor. Its living and sleeping room has two street windows with a cast-iron radiator between them, a mirrored closet and an open kitchen with white uppers and a granite island holding the sink.",
+            "features": [
+              "Two street windows",
+              "Cast-iron radiator",
+              "Hardwood floors",
+              "Mirrored closet",
+              "Granite kitchen island",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A 575-square-foot studio whose main room runs to three French doors on the street, with a window in the exposed-brick side wall, a sliding-door closet and a granite island and sink looking out to the doors.",
+            "features": [
+              "Three French doors on the street",
+              "Exposed brick side wall",
+              "Granite kitchen island",
+              "Sliding-door closet",
+              "Ductless air conditioning",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A 575-square-foot studio with dark plank floors, a closet off the main room and a granite island set against the brick wall and French doors. Leased.",
+            "features": [
+              "Dark plank floors",
+              "Exposed brick wall",
+              "French doors",
+              "Granite kitchen island",
+              "Wall-hung bathroom sink",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A third-floor studio, 575 square feet, with dark plank floors and three French doors on the street. The closet and open kitchen sit at the back of the room, its granite island and sink facing the doors and the brick wall.",
+            "features": [
+              "Three French doors on the street",
+              "Dark plank floors",
+              "Exposed brick side wall",
+              "Open kitchen",
+              "Granite kitchen island",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A 780-square-foot one-bedroom on the third floor, on the same plan as Unit 409. Leased.",
+            "features": [
+              "One bedroom",
+              "780 square feet",
+              "Third floor",
+              "Ductless air conditioning",
+              "Cast-iron radiators",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A fourth-floor two-bedroom with two baths, 1,060 square feet, on the same plan as Unit 411. Leased.",
+            "features": [
+              "Two bedrooms",
+              "Two baths",
+              "1,060 square feet",
+              "Fourth floor",
+              "Ductless air conditioning",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A corner one-bedroom on the fourth floor, 780 square feet. The brick-walled living room opens to the kitchen and through French doors to a glass Juliet rail over the downtown rooftops; a sliding barn door leads to the carpeted bedroom, and the bath has its own window.",
+            "features": [
+              "Corner living room",
+              "French doors to a Juliet rail",
+              "Granite kitchen island",
+              "Sliding barn door to the bedroom",
+              "Bath with a window",
+              "Heat and water included"
+            ]
+          },
+          {
+            "description": "A two-bedroom, two-bath apartment on the fourth floor, 1,060 square feet, with a living room, a dining room off the galley kitchen, a primary bedroom and a second bedroom with a tall window.",
+            "features": [
+              "Two bedrooms",
+              "Two baths",
+              "Dining room off the galley kitchen",
+              "Second bedroom with a tall window",
+              "Ductless air conditioning",
+              "Heat and water included"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "gallery-1",
+      "slots": {
+        "photos": [
+          {
+            "photo": {
+              "url": "media/exterior-front.jpg",
+              "name": "exterior-front.jpg",
+              "alt": null,
+              "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. A small placard in one upper window and the marks on the canopy, the sign panel and the shop door are blurred or too small to read. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+              "width": 2048,
+              "height": 1371,
+              "original": {
+                "width": 2048,
+                "height": 1371
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "West Sixth Street facade",
+            "description": "The Corbel from West Sixth Street, its French doors and glass Juliet rails stacked four storeys high."
+          },
+          {
+            "photo": {
+              "url": "media/facade.jpg",
+              "name": "facade.jpg",
+              "alt": null,
+              "account": "A photograph of the upper floors of a four-storey brick apartment building, taken from street level looking steeply up, in bright daylight under a deep blue sky. Grey panelled bays frame black-framed French doors behind glass rails with green top rails; single windows with pale stone surrounds sit in the red brick between them. A streetlight rises in front of the facade, tree leaves show at the right edge, and the top of a yellow sign panel with no legible lettering runs along the bottom. A landscape shot in which the sky fills the upper half and the building cuts diagonally across the frame.",
+              "width": 2048,
+              "height": 1371,
+              "original": {
+                "width": 2048,
+                "height": 1371
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Facade detail",
+            "description": "The brick façade's bays and limestone trim against a clear sky."
+          },
+          {
+            "photo": {
+              "url": "media/lobby.jpg",
+              "name": "lobby.jpg",
+              "alt": null,
+              "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp and hung with two colourful painted panels; a corrugated metal wainscot runs beneath it above a marble base. The floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+              "width": 2048,
+              "height": 1371,
+              "original": {
+                "width": 2048,
+                "height": 1371
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Entrance lobby",
+            "description": "The lobby, where marble steps rise past a glass and timber rail beside the original clay-tile wall."
+          },
+          {
+            "photo": {
+              "url": "media/lobby-stair.jpg",
+              "name": "lobby-stair.jpg",
+              "alt": null,
+              "account": "A photograph of a building's entrance lobby, taken indoors in daylight. Pinkish marble steps climb on the left beside a wood-and-glass handrail toward a stair with dark balusters that rises through an arched opening. The wall on the right is exposed ribbed tan clay tile patched with red brick, with one lit caged wall lamp and three tall colourful painted panels of figures and abstract shapes hung side by side; a corrugated metal wainscot runs beneath them. The floor is small square tiles in earthy tones. A landscape shot from the foot of the steps, empty of people.",
+              "width": 2048,
+              "height": 1371,
+              "original": {
+                "width": 2048,
+                "height": 1371
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Lobby steps",
+            "description": "The marble steps from the lobby, under wall sconces and three framed prints."
+          },
+          {
+            "photo": {
+              "url": "media/stair-hall.jpg",
+              "name": "stair-hall.jpg",
+              "alt": null,
+              "account": "A photograph of a stair hall inside an older building, taken indoors in dim light. A narrow stair with black balusters and diamond-plate metal treads climbs through a round-arched opening in a cream textured plaster wall. A panelled grey door with a brass pull stands on the left beside a small brass push-button plate, and a second arched recess with a dark wooden ledge sits on the right. The floor is small square tiles in mixed brown and grey tones, and a perforated panel fills the ceiling. A portrait shot taken low, looking up toward the arch, with no people present.",
+              "width": 1296,
+              "height": 2048,
+              "original": {
+                "width": 1296,
+                "height": 2048
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Original stair",
+            "description": "The building's original stair, climbing to the upper floors through a plaster arch."
+          },
+          {
+            "photo": {
+              "url": "media/201-living.jpg",
+              "name": "201-living.jpg",
+              "alt": null,
+              "account": "A photograph of an empty room in an apartment, taken indoors in bright daylight. Two double-hung windows with white blinds sit in a grey wall, with a black cast-iron radiator between them beside a pipe wrapped in white insulation. A ceiling fan with a light kit hangs from the ceiling, and metal conduit with surface-mounted outlets runs along the walls above white baseboards. The floor is light wood-look planks. A landscape shot from a corner of the room, the windows bright and overexposed; the room is unfurnished.",
+              "width": 2048,
+              "height": 1412,
+              "original": {
+                "width": 2048,
+                "height": 1412
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Living and sleeping room",
+            "description": "Unit 201's main room, with a cast-iron radiator between its two street windows."
+          },
+          {
+            "photo": {
+              "url": "media/201-kitchen.jpg",
+              "name": "201-kitchen.jpg",
+              "alt": null,
+              "account": "A photograph of a small kitchen, taken indoors with the pendant lights on. Two white upper cabinets sit over a black range hood, a black electric range and a black refrigerator, with a short speckled stone counter over a grey drawer between them. A speckled stone counter with a stainless steel sink fills the foreground, lit by two perforated metal pendant lights. A dark panelled door stands on the left beside a short white half-wall. A landscape shot straight on across the counter; the kitchen is empty and unstaged.",
+              "width": 2048,
+              "height": 1259,
+              "original": {
+                "width": 2048,
+                "height": 1259
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Kitchen",
+            "description": "Unit 201's kitchen, with white uppers, a black range and refrigerator and a granite island."
+          },
+          {
+            "photo": {
+              "url": "media/201-closet.jpg",
+              "name": "201-closet.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open main room, taken indoors in daylight. On the left a closet with a sliding mirrored door stands open on white wire shelving; the mirror reflects a window and a ceiling fan. Beyond on the right is an open kitchen: white upper cabinets over a black range hood, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights. A white wall-mounted air-conditioning unit hangs high on the right wall, and a dark door stands at the back beside the range. The floor is light wood-look planks. A landscape shot at eye level; the space is empty and unfurnished.",
+              "width": 2048,
+              "height": 1371,
+              "original": {
+                "width": 2048,
+                "height": 1371
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Closet and kitchen",
+            "description": "Looking back from the windows to the mirrored closet and the open kitchen."
+          },
+          {
+            "photo": {
+              "url": "media/206-living.jpg",
+              "name": "206-living.jpg",
+              "alt": null,
+              "account": "A photograph of an empty apartment room, taken indoors on an overcast day with the ceiling-fan light on. The far wall holds a wide black-framed opening under a transom: a glass door with blinds on the left and a French door standing open on the right onto a glass rail with a green top rail. Through the open door are a rear lot with dumpsters, a white fence, a parked delivery truck and brick buildings. To the right of the doors, a section of exposed ribbed clay tile and brick holds a double-hung window, with a black cast-iron radiator beside it and a pale grey wall beyond. The floor is light wood-look planks. A wide landscape shot from a corner; the room is unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Main room",
+            "description": "Unit 206's main room, running to French doors on the street with a window in the brick side wall."
+          },
+          {
+            "photo": {
+              "url": "media/206-closet.jpg",
+              "name": "206-closet.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open main room, taken indoors with the lights on. A closet with two black sliding doors fills the left side. Beyond it, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights. A white wall-mounted air-conditioning unit hangs on the right-hand grey wall. The floor is light wood-look planks. A wide landscape shot from a corner; the room is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Closet and kitchen",
+            "description": "Unit 206's sliding-door closet, with the kitchen beyond."
+          },
+          {
+            "photo": {
+              "url": "media/206-kitchen.jpg",
+              "name": "206-kitchen.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open kitchen and main room, taken indoors with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink sits in the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit. Beyond it the room runs to a far wall of three black-framed glass doors with blinds under a transom, set between sections of exposed ribbed clay tile and brick; a black cast-iron radiator stands to their left. The floor is light wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Kitchen",
+            "description": "Unit 206's granite island and sink, looking out to the French doors."
+          },
+          {
+            "photo": {
+              "url": "media/208-living.jpg",
+              "name": "208-living.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open main room, taken indoors with the ceiling-fan light on. On the left are a pale grey wall and a closet with two black sliding doors, with an electrical panel in the wall beside it. On the right, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights; a dark door stands beside the range. The floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Main room",
+            "description": "Unit 208's main room, with the closet and kitchen behind."
+          },
+          {
+            "photo": {
+              "url": "media/208-kitchen.jpg",
+              "name": "208-kitchen.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open kitchen and main room, taken indoors in daylight with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink fills the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit. The room beyond ends in three black-framed glass doors with blinds under a transom, flanked by exposed ribbed clay tile and brick; a black cast-iron radiator stands to their left and a pipe wrapped in white insulation runs up the brick on the right. The floor is dark grey-brown wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Kitchen",
+            "description": "Unit 208's island and sink, with the brick wall and French doors beyond."
+          },
+          {
+            "photo": {
+              "url": "media/208-bath.jpg",
+              "name": "208-bath.jpg",
+              "alt": null,
+              "account": "A photograph of a small bathroom, taken indoors under artificial light. Olive-green walls surround a white toilet, a white sink with brushed-nickel faucets set in a wall-mounted top, and a wide frameless mirror that reflects a dark-tiled shower. Two pipes wrapped in white insulation, one of them stained, run up the corner behind the toilet. The floor is large dark tiles with a border of small white square tiles at the wall base. A landscape shot from the open doorway, a door knob in the left foreground; the room is empty.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Bathroom",
+            "description": "Unit 208's bath, with olive walls, a wall-hung sink and a tiled floor."
+          },
+          {
+            "photo": {
+              "url": "media/306-living.jpg",
+              "name": "306-living.jpg",
+              "alt": null,
+              "account": "A photograph of an empty apartment room, taken indoors in daylight with the ceiling-fan light on. The far wall holds three black-framed glass doors with blinds under a transom, with a glass rail and low rooftops beyond them. To their right, a section of exposed ribbed clay tile and brick holds a double-hung window with white blinds looking out over rooftops and trees. Black cast-iron radiators stand to the left of the doors and at the right edge, and metal conduit runs along the brick. The other walls are pale grey and the floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Main room",
+            "description": "Unit 306's main room, with dark plank floors and three French doors on the street."
+          },
+          {
+            "photo": {
+              "url": "media/306-closet.jpg",
+              "name": "306-closet.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open main room, taken indoors with the ceiling-fan light on. A closet with a sliding mirrored door stands partly open in the middle on white wire shelving, beside an electrical panel in the wall. On the right, an open kitchen against a yellow wall has white upper cabinets, a black range, a black refrigerator and a peninsula with a dark base and a speckled stone top holding a sink, under two metal pendant lights; a dark door stands beside the range. The counter is lightly staged with a blue plate on a placemat, a glass, two bottles and a pink vase of dried stems. The floor is dark grey-brown wood-look planks. A wide landscape shot from a corner; the room is otherwise empty.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Closet and kitchen",
+            "description": "Unit 306's closet and open kitchen, seen from the French doors."
+          },
+          {
+            "photo": {
+              "url": "media/306-kitchen.jpg",
+              "name": "306-kitchen.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open kitchen and main room, taken indoors in daylight with the pendant lights on. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink sits in the left foreground under two perforated metal pendant lights and a white wall-mounted air-conditioning unit; it is staged with a blue plate on a placemat, a glass and a pink vase of dried stems. The room beyond ends in three black-framed glass doors with blinds under a transom, flanked by exposed ribbed clay tile and brick, with a black cast-iron radiator to their left. A black refrigerator edges into the left of the frame. The floor is dark grey-brown wood-look planks. A wide landscape shot from the kitchen toward the doors; the room is otherwise unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Kitchen",
+            "description": "Unit 306's island, looking out to the French doors and the brick wall."
+          },
+          {
+            "photo": {
+              "url": "media/409-living.jpg",
+              "name": "409-living.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment's open living area and kitchen, taken indoors on an overcast day with the pendant lights on. The left wall is exposed ribbed clay tile and brick, holding three black-framed glass doors with blinds under a transom, with a black cast-iron radiator beside them. The kitchen runs along a yellow wall: white upper cabinets, a black range, a speckled stone counter with a sink, a dishwasher and a black refrigerator, with a white wall-mounted air-conditioning unit above. A freestanding island with a dark base, a speckled stone top and a black post leg stands in front, set with two green plates and two green glasses under two metal pendant lights. The floor is light wood-look planks. A wide landscape shot from a corner; the space is otherwise empty.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Living room",
+            "description": "Unit 409's corner living room, open to the kitchen, with brick walls and French doors."
+          },
+          {
+            "photo": {
+              "url": "media/409-balcony.jpg",
+              "name": "409-balcony.jpg",
+              "alt": null,
+              "account": "A photograph of the window wall of an apartment room, taken indoors on an overcast day. The walls are exposed ribbed clay tile and brick. Black-framed French doors under a transom stand open in the middle onto a glass rail with a green top rail, looking down from an upper floor onto a street of low brick commercial buildings, bare trees and parked cars. Two double-hung windows with white blinds sit in the brick to the left, and black cast-iron radiators stand at the left and the right. The floor is light wood-look planks. A wide landscape shot; the room is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Juliet rail",
+            "description": "French doors open to a glass Juliet rail, looking over the rooftops of downtown Royal Oak."
+          },
+          {
+            "photo": {
+              "url": "media/409-kitchen.jpg",
+              "name": "409-kitchen.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment kitchen open to a living area, taken indoors on an overcast day with the pendant lights on. Along a yellow wall run white upper cabinets, a black range hood, a black electric range, a speckled stone counter with a stainless steel sink, white lower cabinets, a black dishwasher and a black refrigerator, with a white wall-mounted air-conditioning unit above. A freestanding island with a dark base, a speckled stone top and a black post leg stands in the middle, set with two green plates and two green glasses under two metal pendant lights. Behind, an exposed brick wall holds three black-framed glass doors with blinds under a transom and a window at the left. The floor is light wood-look planks. A wide landscape shot from the kitchen end; the space is otherwise empty.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Kitchen",
+            "description": "Unit 409's kitchen, with a black refrigerator and a granite island."
+          },
+          {
+            "photo": {
+              "url": "media/409-hall.jpg",
+              "name": "409-hall.jpg",
+              "alt": null,
+              "account": "A photograph of an apartment hallway, taken indoors in soft daylight. A black sliding door hangs from a galvanised metal track on a white wall, standing open onto a carpeted room with a dark door at its far side. A short passage leads off to the left, past a black refrigerator in the left foreground and a yellow wall beyond. The floor is light wood-look planks. A landscape shot at eye level; the space is empty and unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Bedroom door",
+            "description": "The sliding barn door between Unit 409's living room and its bedroom."
+          },
+          {
+            "photo": {
+              "url": "media/409-bedroom.jpg",
+              "name": "409-bedroom.jpg",
+              "alt": null,
+              "account": "A photograph of an empty carpeted room in an apartment, taken indoors on an overcast day with the ceiling-fan light on. The far wall is exposed ribbed clay tile and brick with one black-framed double-hung window, its blind half lowered over a view of low commercial buildings. A black cast-iron radiator stands to the left of the window and metal conduit runs up the brick. A white wall-mounted air-conditioning unit hangs high on the left-hand grey wall, and the edge of a black door with a round knob shows at the left. The carpet is a speckled brown-grey. A landscape shot from the doorway; the room is unfurnished.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Bedroom",
+            "description": "Unit 409's carpeted bedroom, its window set in the brick wall."
+          },
+          {
+            "photo": {
+              "url": "media/409-bath.jpg",
+              "name": "409-bath.jpg",
+              "alt": null,
+              "account": "A photograph of a small bathroom, taken indoors in daylight. Olive-green walls hold a window with white blinds, a white toilet below a towel bar, a white baseboard heater, and a white sink with brushed-nickel faucets mounted on the wall with its pipes exposed beneath. A wide frameless mirror over the sink reflects a window and a dark-tiled shower, with a towel hanging at its edge. The floor is large dark tiles with small white square tiles along the wall base. A landscape shot from the doorway, a glass door knob at the right edge; the room is empty.",
+              "width": 2048,
+              "height": 1365,
+              "original": {
+                "width": 2048,
+                "height": 1365
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Bathroom",
+            "description": "Unit 409's bath, with a window, a wall-hung sink and a tiled floor."
+          },
+          {
+            "photo": {
+              "url": "media/411-living.jpg",
+              "name": "411-living.jpg",
+              "alt": null,
+              "account": "A photograph of a staged living room, taken indoors with the lamps on. A pale sage-green sofa with loose back cushions stands against a deep red wall under two framed prints of leaves. A wooden end table with drawers holds a lit table lamp on a scrolled metal base, a bowl of decorative fruit and nuts and a bowl of wrapped sweets; a lit floor lamp stands in the corner behind the sofa. A landscape shot at an angle along the sofa, the end table in the foreground; no people are present.",
+              "width": 2048,
+              "height": 1361,
+              "original": {
+                "width": 2048,
+                "height": 1361
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Living room",
+            "description": "Unit 411's living room, staged with a cream sofa against a deep red wall."
+          },
+          {
+            "photo": {
+              "url": "media/411-dining.jpg",
+              "name": "411-dining.jpg",
+              "alt": null,
+              "account": "A photograph of a staged dining area beside a kitchen counter, taken indoors under the light of a ceiling fan. On the left, white upper cabinets hang over a white counter with a sink, a white dishwasher, folded towels, two decorative bottles and a wall clock with Roman numerals. Beyond, a round dark wooden table with a glass top is set with plates, glasses and napkins around a vase of white calla lilies, with dark cross-back chairs at it. A dark console table holding candles and glassware stands under a round framed mirror, and two framed abstract prints hang on the far wall. A landscape shot from the kitchen into the dining area; no people are present.",
+              "width": 2048,
+              "height": 1383,
+              "original": {
+                "width": 2048,
+                "height": 1383
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Dining room",
+            "description": "Unit 411's dining room beside the galley kitchen, set for four."
+          },
+          {
+            "photo": {
+              "url": "media/411-bedroom.jpg",
+              "name": "411-bedroom.jpg",
+              "alt": null,
+              "account": "A photograph of a staged bedroom, taken indoors with the lamps on. A wooden bed with a carved headboard and round finials stands against a green wall, made up with striped bedding, a floral pillow, striped shams and a brown bolster. Matching wooden nightstands with drawers flank it, each with a lit lamp on a twisted metal base; an alarm clock sits on the right one. Two framed prints of leaves hang above the bed. A landscape shot from the foot corner of the bed; no people are present.",
+              "width": 2047,
+              "height": 1456,
+              "original": {
+                "width": 2047,
+                "height": 1456
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Primary bedroom",
+            "description": "Unit 411's primary bedroom, staged with a carved queen bed."
+          },
+          {
+            "photo": {
+              "url": "media/411-bedroom-2.jpg",
+              "name": "411-bedroom-2.jpg",
+              "alt": null,
+              "account": "A photograph of a staged bedroom, taken indoors in daylight with the lamps on. A silver-toned metal bed with turned posts at head and foot stands centred against a blue-grey accent wall, made up with a blue and green patchwork quilt and pillows. Dark nightstands on each side hold lamps with silver bases; one also holds a small framed picture and white flowers, the other a stack of books. Four framed black-and-white photographs hang above the bed, the largest of a tall iron lattice tower beyond trees. A tall window with vertical blinds and blue curtains fills the left side. A landscape shot straight on from the foot of the bed; no people are present.",
+              "width": 2048,
+              "height": 1361,
+              "original": {
+                "width": 2048,
+                "height": 1361
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Second bedroom",
+            "description": "Unit 411's second bedroom, with a brass bed beside a tall window."
+          },
+          {
+            "photo": {
+              "url": "media/411-bath.jpg",
+              "name": "411-bath.jpg",
+              "alt": null,
+              "account": "A photograph of a staged bathroom vanity, taken indoors under a three-light fixture. A cream counter holds an oval white sink with chrome faucets, a white soap pump, a white tissue-box cover, a folded towel, a pillar candle and a small plant. A large frameless mirror reflects a shower with a white tile surround behind a sage curtain and a floral valance, two framed floral prints and green and cream towels on a bar. Two more framed floral prints hang on the wall to the left. A portrait shot from beside the counter; no people are present.",
+              "width": 1319,
+              "height": 2048,
+              "original": {
+                "width": 1319,
+                "height": 2048
+              },
+              "crop": null,
+              "mobile": null
+            },
+            "caption": "Hall bath",
+            "description": "Unit 411's hall bath, one of its two."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "tour-3d-1",
+      "slots": {}
+    },
+    {
+      "instance_id": "amenities-1",
+      "slots": {
+        "introduction": {
+          "description": "The Corbel is a 1930s red-brick walk-up renovated floor by floor, its marble-stepped lobby, clay-tile wall and original stair kept. The apartments pair exposed brick and cast-iron radiators with granite kitchens and ductless air conditioning. Heat and water are included, and downtown Royal Oak is a short walk."
+        },
+        "highlight_features": [
+          {
+            "photo": "bike-storage",
+            "title": "Bike storage",
+            "subtitle": "Room for residents' bikes in the building"
+          }
+        ],
+        "amenities": [
+          {
+            "icon": "lobby",
+            "title": "Marble-stepped lobby",
+            "detail": "Its clay-tile wall and original stair kept"
+          },
+          {
+            "icon": "palette",
+            "title": "Exposed brick",
+            "detail": "In the renovated apartments"
+          },
+          {
+            "icon": "kitchen",
+            "title": "Granite kitchens",
+            "detail": "With an island in the studios and one-bedrooms"
+          },
+          {
+            "icon": "sun",
+            "title": "French doors and Juliet rails",
+            "detail": "On most apartments"
+          },
+          {
+            "icon": "utilities",
+            "title": "Heat and water included",
+            "detail": "With on-site laundry"
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "neighborhood-1",
+      "slots": {
+        "cafes_restaurants": [
+          {
+            "id": "poi_restaurant_1",
+            "place_id": "ChIJuwprXKfPJIgRpn71mZkJ-Go",
+            "name": "Saab Sis Thai",
+            "address": "Parking ramp across street, 515 S Lafayette Ave #514, Royal Oak, MI 48067, USA",
+            "lat": 42.48574,
+            "lng": -83.14757,
+            "distance_m": 53,
+            "rating": 4.7,
+            "review_count": 1575,
+            "type_label": "Thai Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "http://www.saabsisthai.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=7707921317562252966"
+          },
+          {
+            "id": "poi_restaurant_2",
+            "place_id": "ChIJ7yMBCkHPJIgRKaabMeXdM9A",
+            "name": "Trattoria Da Luigi",
+            "address": "415 S Washington Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48675,
+            "lng": -83.14624,
+            "distance_m": 133,
+            "rating": 4.3,
+            "review_count": 668,
+            "type_label": "Italian Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "https://daluigis.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=15002578760150787625",
+            "summary": "Rustic Italian classics, such as wood-fired pizza & fish soup, on offer in this charming trattoria."
+          },
+          {
+            "id": "poi_restaurant_3",
+            "place_id": "ChIJBXWMX7_PJIgR7IldCaA9XnQ",
+            "name": "Detroit Eatery",
+            "address": "200 W Fifth St, Royal Oak, MI 48067, USA",
+            "lat": 42.48652,
+            "lng": -83.14562,
+            "distance_m": 143,
+            "rating": 4.7,
+            "review_count": 1332,
+            "type_label": "Restaurant",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "http://detroiteatery.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=8385207313771629036",
+            "summary": "Modest counter-serve spot offering international eats including curry, pizza & Mediterranean plates."
+          },
+          {
+            "id": "poi_coffee_1",
+            "place_id": "ChIJz7YgDEHPJIgRsOd__yxzKVk",
+            "name": "Café Muse",
+            "address": "418 S Washington Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48667,
+            "lng": -83.14694,
+            "distance_m": 111,
+            "rating": 4.2,
+            "review_count": 1028,
+            "type_label": "Breakfast Restaurant",
+            "price_level": "PRICE_LEVEL_MODERATE",
+            "website_uri": "https://order.toasttab.com/online/cafe-muse-418-s-washington-ave",
+            "google_maps_uri": "https://maps.google.com/?cid=6424792980523050928",
+            "summary": "Bright, cozy European-style eatery offers locally focused comfort food & beer amid local art."
+          },
+          {
+            "id": "poi_coffee_2",
+            "place_id": "ChIJ1cINyGbPJIgRDxVRpVaZl-s",
+            "name": "Rehla Coffee House",
+            "address": "117 W 4th St, Royal Oak, MI 48067, USA",
+            "lat": 42.48714,
+            "lng": -83.14502,
+            "distance_m": 226,
+            "rating": 4.9,
+            "review_count": 281,
+            "type_label": "Coffee Shop",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "https://rehlacoffee.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=16976205917816165647"
+          },
+          {
+            "id": "poi_coffee_3",
+            "place_id": "ChIJ8blo70HPJIgRIgQ6PYDIPS8",
+            "name": "Atomic Coffee",
+            "address": "401 S Main St, Royal Oak, MI 48067, USA",
+            "lat": 42.48709,
+            "lng": -83.1438,
+            "distance_m": 302,
+            "rating": 4.4,
+            "review_count": 1572,
+            "type_label": "Coffee Shop",
+            "price_level": "PRICE_LEVEL_INEXPENSIVE",
+            "website_uri": "http://atomiccoffee.net/",
+            "google_maps_uri": "https://maps.google.com/?cid=3404097346470544418",
+            "summary": "Popular coffee shop featuring espresso drinks, pastries & sandwiches in a bright, modern interior."
+          }
+        ],
+        "parks": [
+          {
+            "id": "poi_park_1",
+            "place_id": "ChIJpRvXZGTPJIgRP7UUNf2B6EY",
+            "name": "Centennial Commons",
+            "address": "221 E 3rd St, Royal Oak, MI 48067, USA",
+            "lat": 42.48862,
+            "lng": -83.14243,
+            "distance_m": 493,
+            "rating": 4.5,
+            "review_count": 36,
+            "type_label": "City Park",
+            "website_uri": "https://www.romi.gov/Facilities/Facility/Details/Centennial-Commons-78",
+            "google_maps_uri": "https://maps.google.com/?cid=5109476701769086271"
+          },
+          {
+            "id": "poi_park_2",
+            "place_id": "ChIJY3P4WBPPJIgRLI99gitRffo",
+            "name": "Hudson Park",
+            "address": "617 E Hudson Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48207,
+            "lng": -83.13793,
+            "distance_m": 840,
+            "rating": 4,
+            "review_count": 47,
+            "type_label": "Park",
+            "website_uri": "https://www.romi.gov/",
+            "google_maps_uri": "https://maps.google.com/?cid=18049672128885526316"
+          },
+          {
+            "id": "poi_park_3",
+            "place_id": "ChIJVVVVOGzPJIgRAvo_jgcraPc",
+            "name": "Grant Park",
+            "address": "598 E Irving Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48655,
+            "lng": -83.13625,
+            "distance_m": 881,
+            "rating": 4.6,
+            "review_count": 186,
+            "type_label": "Park",
+            "website_uri": "https://www.romi.gov/facilities/facility/details/Grant-Park-13",
+            "google_maps_uri": "https://maps.google.com/?cid=17827546436397431298"
+          }
+        ],
+        "shopping": [
+          {
+            "id": "poi_shopping_1",
+            "place_id": "ChIJk2aSBUHPJIgR2A_4VGQUMnI",
+            "name": "Rail & Anchor",
+            "address": "502 S Washington Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48615,
+            "lng": -83.14685,
+            "distance_m": 53,
+            "rating": 4.8,
+            "review_count": 315,
+            "type_label": "General Store",
+            "website_uri": "http://railandanchor.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=8228661890314145752"
+          },
+          {
+            "id": "poi_shopping_2",
+            "place_id": "ChIJRxkdlzDPJIgRZMQtepsJCm0",
+            "name": "Sidetrack Bookshop",
+            "address": "325 S Washington Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.4874,
+            "lng": -83.14632,
+            "distance_m": 198,
+            "rating": 4.8,
+            "review_count": 221,
+            "type_label": "Book Store",
+            "website_uri": "http://www.sidetrackbooks.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=7857103063275652196"
+          },
+          {
+            "id": "poi_shopping_3",
+            "place_id": "ChIJt4e8Hj7PJIgRDyONeFkFaFg",
+            "name": "Holiday Market",
+            "address": "1203 S Main St, Royal Oak, MI 48067, USA",
+            "lat": 42.47906,
+            "lng": -83.14291,
+            "distance_m": 806,
+            "rating": 4.5,
+            "review_count": 2784,
+            "type_label": "Grocery Store",
+            "website_uri": "https://www.holiday-market.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=6370347554748310287"
+          }
+        ],
+        "public_transportation": [
+          {
+            "id": "poi_transit_1",
+            "place_id": "ChIJ6zHh30PPJIgRumj3GDrfX1s",
+            "name": "Royal Oak",
+            "address": "202 South Sherman Drive, Royal Oak, MI 48069, USA",
+            "lat": 42.48844,
+            "lng": -83.14701,
+            "distance_m": 308,
+            "rating": 3,
+            "review_count": 55,
+            "type_label": "Train Station",
+            "website_uri": "https://www.amtrak.com/servlet/ContentServer?pagename=am/am2Station/Station_Page&code=ROY",
+            "google_maps_uri": "https://maps.google.com/?cid=6584226620858919098",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Royal_Oak_train_platform.jpg/960px-Royal_Oak_train_platform.jpg",
+              "width": 960,
+              "height": 579,
+              "attribution": "Stanthejeep at English Wikipedia"
+            }
+          },
+          {
+            "id": "poi_transit_2",
+            "place_id": "ChIJ6zHh30PPJIgRUgzWgqVfP6w",
+            "name": "SMART Royal Oak Transit Center",
+            "address": "202 S Sherman Dr, Royal Oak, MI 48067, USA",
+            "lat": 42.48842,
+            "lng": -83.1476,
+            "distance_m": 310,
+            "rating": 3.5,
+            "review_count": 108,
+            "type_label": "Transit depot",
+            "website_uri": "http://www.smartbus.org/",
+            "google_maps_uri": "https://maps.google.com/?cid=12411744262525684818"
+          }
+        ],
+        "arts_culture": [
+          {
+            "id": "poi_arts_1",
+            "place_id": "ChIJy7yzIkHPJIgRxNsLfGEvVwM",
+            "name": "Stagecrafters",
+            "address": "415 S Lafayette Ave, Royal Oak, MI 48067, USA",
+            "lat": 42.48645,
+            "lng": -83.14741,
+            "distance_m": 95,
+            "rating": 4.7,
+            "review_count": 398,
+            "type_label": "Performing Arts Theater",
+            "website_uri": "http://www.stagecrafters.org/",
+            "google_maps_uri": "https://maps.google.com/?cid=240713200827096004",
+            "summary": "Historic community theater offering musicals, plays & other shows, along with classes & workshops."
+          },
+          {
+            "id": "poi_arts_2",
+            "place_id": "ChIJn9IRakHPJIgRvSSfl3H-Y7A",
+            "name": "Royal Oak Music Theatre",
+            "address": "318 W 4th St, Royal Oak, MI 48067, USA",
+            "lat": 42.48729,
+            "lng": -83.14739,
+            "distance_m": 184,
+            "rating": 4.3,
+            "review_count": 2918,
+            "type_label": "Event Venue",
+            "website_uri": "http://www.royaloakmusictheatre.com/",
+            "google_maps_uri": "https://maps.google.com/?cid=12710282337198220477",
+            "summary": "Historic cinema turned performance venue with balcony seating hosts major music & comedy acts.",
+            "photo": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Royal_Oak_Music_Theatre_Marquee.jpg/960px-Royal_Oak_Music_Theatre_Marquee.jpg",
+              "width": 960,
+              "height": 720,
+              "attribution": "Souvams"
+            }
+          },
+          {
+            "id": "poi_arts_3",
+            "place_id": "ChIJYTohiULPJIgR6FsnCZoS_rk",
+            "name": "Emagine Royal Oak",
+            "address": "200 N Main St, Royal Oak, MI 48067, USA",
+            "lat": 42.49018,
+            "lng": -83.14273,
+            "distance_m": 608,
+            "rating": 4.3,
+            "review_count": 6714,
+            "type_label": "Movie Theater",
+            "website_uri": "https://www.emagine-entertainment.com/theatres/emagine-royal-oak/",
+            "google_maps_uri": "https://maps.google.com/?cid=13402169993889012712",
+            "summary": "Small multiscreen theater for new releases features roomy, reserved seats & alcoholic drinks."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "favorite-places-1",
+      "slots": {
+        "agent_recommendation": {
+          "agent_quote": "Atomic Coffee is the coffee stop this end of Royal Oak runs on, and the first place a new tenant here gets known by name."
+        },
+        "schools_card": {
+          "summary": "Royal Oak Schools serves the city; school assignment depends on the address, so confirm the current boundaries and enrollment steps with the district before you sign."
+        },
+        "transit_card": {
+          "summary": "Bus and rail service run through downtown Royal Oak. Tell me where you work and I will check current routes and timetables with you before your showing."
+        },
+        "healthcare_card": {
+          "summary": "Hospitals and clinics serve Royal Oak and the cities around it. Ask me for the nearest practice taking new patients on your plan and I will confirm it with them."
+        }
+      }
+    },
+    {
+      "instance_id": "faq-1",
+      "slots": {
+        "faq_items": [
+          {
+            "question": "Which apartments are available?",
+            "answer": "Five of the eight are available, from Unit 201 at $1,225 a month to Unit 411 at $2,250 a month. Units 208, 310 and 402 are leased."
+          },
+          {
+            "question": "Is heat included in the rent?",
+            "answer": "Yes, heat and water are both included."
+          },
+          {
+            "question": "Is there laundry in the building?",
+            "answer": "Yes, the building has on-site laundry."
+          },
+          {
+            "question": "Is there bike storage?",
+            "answer": "Yes, the building has bike storage."
+          },
+          {
+            "question": "Do the apartments have air conditioning?",
+            "answer": "Yes, the apartments have ductless air conditioning."
+          }
+        ]
+      }
+    },
+    {
+      "instance_id": "realtor-1",
+      "slots": {
+        "team_members": [
+          {
+            "bio": "Monique Albright is the leasing manager at Corbel Residential, where she runs leasing for the company's vintage buildings in Royal Oak and Ferndale. At The Corbel she prices each vacancy, screens every application and signs the leases herself.",
+            "quote": "I price each vacancy, screen every application and sign the leases at The Corbel myself, so what you are quoted is what you will sign."
+          },
+          {
+            "bio": "Rohan Desai is a leasing agent with Corbel Residential and shows The Corbel's apartments six days a week, evenings included. He walks each applicant through the parking permits, the laundry room and the move-in checklist before they sign.",
+            "quote": "I show apartments six days a week, evenings included, and I will walk you through parking permits, the laundry room and the move-in checklist."
+          },
+          {
+            "bio": "Marisol Ibarra is the property manager for Corbel Residential at The Corbel and has looked after its radiators and roof for more than a decade. She manages the building's maintenance, turnovers and renewals.",
+            "quote": "I have looked after The Corbel's radiators and roof for more than a decade, and I handle every turnover and renewal here."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "$comment": "The licence record of one Wikimedia Commons file, captured the day it was downloaded: the response of the Commons API's imageinfo query for the file page, whose `sha1` is the SHA-1 of the bytes downloaded and whose `extmetadata.LicenseShortName` is the licence the page states.",
+  "captured": "2026-10-07",
+  "request": {
+    "api": "https://commons.wikimedia.org/w/api.php",
+    "action": "query",
+    "prop": "imageinfo",
+    "titles": "File:11016 SW 61st.webm"
+  },
+  "license": {
+    "name": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "normalized": [
+        {
+          "from": "File:11016_SW_61st.webm",
+          "to": "File:11016 SW 61st.webm"
+        }
+      ],
+      "pages": {
+        "87033302": {
+          "pageid": 87033302,
+          "ns": 6,
+          "title": "File:11016 SW 61st.webm",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "timestamp": "2020-02-14T07:26:00Z",
+              "user": "Eatcha",
+              "size": 35486750,
+              "width": 1920,
+              "height": 1080,
+              "duration": 96.072,
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/11016_SW_61st.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:11016_SW_61st.webm",
+              "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=87033302",
+              "sha1": "f0879fcf5eb85b959531127183d3cc287696da3c",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2020-02-14 07:26:00",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "11016 SW 61st",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "WebM videos|Videos of 2019|Uploaded with video2commons|Videos from Vimeo|Video display resolution 1920 x 1080|License reviewed by YouTubeReviewBot",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "11016 SW 61st, Portland, OR",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2019-04-23",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/Category:Vimeo\" title=\"Category:Vimeo\">Vimeo</a>: <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"//vimeo.com/332121076\" href=\"https://vimeo.com/332121076\">11016 SW 61st</a> (<a rel=\"nofollow\" class=\"external text\" href=\"//web.archive.org/web/*/https://vimeo.com/332121076\"><span style=\"color:#9602fc\">view archived source</span></a>)",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://vimeo.com/jakedonahue\">Jake Donahue</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Attribution": {
+                  "value": "Jake Donahue",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

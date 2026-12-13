@@ -1,0 +1,167 @@
+{
+  "org_contacts": [
+    {
+      "id": "lucia-varela",
+      "name": "Lucia Varela",
+      "title": "Listing Agent",
+      "org_name": "Cattail Point Realty",
+      "bio": "Lucia Varela grew up on the Kowaliga side of Lake Martin and sells waterfront homes from Jacksons Gap to the Dadeville shore. She shoots every listing from the water as well as the road, because that is how buyers first see a lake house.",
+      "email": "lucia@cattailpointrealty.example",
+      "phone": "(256) 555-0147",
+      "website": "https://cattailpointrealty.example/",
+      "instagram": "https://instagram.com/luciavarela.lakemartin.example/",
+      "linkedin": "https://linkedin.com/in/luciavarela.example/",
+      "facebook": "https://facebook.com/cattailpointrealty.example/",
+      "address": {
+        "street": "1640 Cherokee Road",
+        "city": "Alexander City",
+        "state": "AL",
+        "postal": "35010",
+        "latitude": 32.9251268,
+        "longitude": -85.9484346
+      },
+      "headshot": {
+        "id": "contact:lucia-varela:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-lucia.jpg",
+          "name": "headshot-lucia.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:lucia-varela:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:lucia-varela:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "darnell-whitlock",
+      "name": "Darnell Whitlock",
+      "title": "Broker",
+      "org_name": "Cattail Point Realty",
+      "bio": "Darnell Whitlock built docks and seawalls around Lake Martin for twenty years before opening Cattail Point Realty. He prices the brokerage's waterfront listings and walks every buyer's survey, shoreline and slip before closing.",
+      "email": "darnell@cattailpointrealty.example",
+      "phone": "(256) 555-0119",
+      "website": "https://cattailpointrealty.example/",
+      "instagram": "https://instagram.com/cattailpointrealty.example/",
+      "linkedin": "https://linkedin.com/in/darnellwhitlock.example/",
+      "x": "https://x.com/cattailpoint.example",
+      "facebook": "https://facebook.com/cattailpointrealty.example/",
+      "address": {
+        "street": "1640 Cherokee Road",
+        "city": "Alexander City",
+        "state": "AL",
+        "postal": "35010",
+        "latitude": 32.9251268,
+        "longitude": -85.9484346
+      },
+      "headshot": {
+        "id": "contact:darnell-whitlock:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-darnell.jpg",
+          "name": "headshot-darnell.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_dark": {
+        "id": "contact:darnell-whitlock:logo_dark",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-dark.png",
+          "name": "logo-dark.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "logo_light": {
+        "id": "contact:darnell-whitlock:logo_light",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/png",
+        "value": {
+          "url": "media/logo-light.png",
+          "name": "logo-light.png",
+          "alt": null,
+          "account": null,
+          "width": 980,
+          "height": 220,
+          "original": {
+            "width": 980,
+            "height": 220
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

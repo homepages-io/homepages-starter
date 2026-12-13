@@ -1,0 +1,785 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "54970379496"
+  },
+  "license": {
+    "id": 11,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "54970379496",
+      "secret": "7e5269004b",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1765166162",
+      "isfavorite": 0,
+      "license": "11",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "ecd53a92b8",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "91873384@N04",
+        "username": "dalecruse",
+        "realname": "Dale Cruse - 12M views",
+        "location": "San Francisco, CA, USA",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "dalecruse",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "legacy",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Twilight at Crane Cove: Historic Warehouse Turned Community Center, Pier 70 San Francisco"
+      },
+      "description": {
+        "_content": "The massive corrugated metal warehouse at Crane Cove Park glows softly in the twilight, its industrial bones transformed into a thriving community space that bridges San Francisco's maritime past with its recreational present. The bold &quot;CRANE COVE&quot; lettering across the facade, accompanied by &quot;PORT OF SAN FRANCISCO,&quot; announces this building's evolution from working shipyard structure to public amenity serving the Dogpatch neighborhood and beyond.\nThis adaptive reuse project represents exactly what San Francisco needs more of—taking industrial infrastructure that served one purpose for generations and reimagining it for contemporary community use without erasing its history. The YMCA signage visible at the entrance indicates the building now houses fitness facilities, youth programs, and community services in a space that once stored ship components, materials, or equipment supporting the adjacent shipyard operations. It's preservation through activation, keeping the structure alive by giving it new purpose rather than letting it decay or demolishing it for luxury condos.\nThe architectural approach respects the building's utilitarian origins. The corrugated metal cladding remains largely intact, its industrial texture and barrel-vault roofline speaking to mid-century warehouse design optimized for function over form. Those large windows—likely modern insertions where loading bays or smaller openings once existed—flood the interior with natural light while maintaining the structure's essential character. The scale is impressive, the kind of volume that accommodated cranes, forklifts, and stacks of materials but now provides generous ceiling heights for basketball courts, exercise equipment, and gathering spaces.\nThe surrounding landscape transformation is equally significant. That green lawn stretching across the foreground didn't exist when this was an active industrial site—it would have been paved, or covered in railway tracks, or stacked with materials. Now it's public park space where families picnic, kids play, and people access the Bay shoreline. The curving pathways, modern street lamps, and young trees show thoughtful landscape design that invites people to linger rather than just pass through. The playground equipment visible on the right emphasizes how completely the site's function has shifted from industrial production to community recreation.\nThe timing captures that perfect twilight balance. The sky shows gradations from pink and orange near the horizon to deepening blue overhead—that fleeting window when natural light and artificial illumination work in harmony. The building's exterior lights create welcoming pools of brightness around the entrance, while the interior glow suggests activity within. The empty lawn and pathways at this hour provide visual breathing room, letting the architecture command attention without the distraction of crowds.\nSan Francisco's waterfront has always belonged to working people, though the nature of that work has changed. When this warehouse was built, working people meant longshoremen, shipwrights, welders, and crane operators. Now it means office workers, service employees, families, and residents who use these spaces for exercise, childcare, and community connection. The YMCA's presence ensures the facility serves diverse income levels rather than becoming another amenity exclusively for high-end condo residents. That's crucial in a city where gentrification constantly threatens to displace the communities that built these neighborhoods.\nThe broader Pier 70 context is visible in the background—other industrial structures, new residential buildings, the infrastructure of an evolving waterfront district trying to balance preservation, development, housing needs, and public access. Crane Cove Park's success demonstrates that historic industrial sites can serve multiple purposes simultaneously: honoring history, providing community amenities, supporting new development, and creating public access to the waterfront."
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1765166162",
+        "taken": "2025-10-19 14:47:30",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1783934315"
+      },
+      "views": "1781",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "91841245-54970379496-4074",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "United States",
+            "_content": "unitedstates",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-46",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco",
+            "_content": "sanfrancisco",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-194359",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Pier 70",
+            "_content": "pier70",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-35324967",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Crane Cove Park",
+            "_content": "cranecovepark",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-31890",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "YMCA",
+            "_content": "ymca",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-247614",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "community center",
+            "_content": "communitycenter",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-9899712",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "warehouse conversion",
+            "_content": "warehouseconversion",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-382385",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "adaptive reuse",
+            "_content": "adaptivereuse",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-607893",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial architecture",
+            "_content": "industrialarchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-247670",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "corrugated metal",
+            "_content": "corrugatedmetal",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-90061130",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "barrel vault roof",
+            "_content": "barrelvaultroof",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-441858",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "historic building",
+            "_content": "historicbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-97924",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Port of San Francisco",
+            "_content": "portofsanfrancisco",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-114258",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Dogpatch",
+            "_content": "dogpatch",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-167323",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "waterfront park",
+            "_content": "waterfrontpark",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-1195",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "public space",
+            "_content": "publicspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-2772",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "twilight",
+            "_content": "twilight",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-23878",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "blue hour",
+            "_content": "bluehour",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-4891",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "dusk",
+            "_content": "dusk",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-111603",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "evening light",
+            "_content": "eveninglight",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-373458",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "architectural photography",
+            "_content": "architecturalphotography",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-700780",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "landscape photography",
+            "_content": "landscapephotography",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-117528",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "green space",
+            "_content": "greenspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-19675469",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "public amenity",
+            "_content": "publicamenity",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-4726348",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "maritime history",
+            "_content": "maritimehistory",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-30314",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "shipyard",
+            "_content": "shipyard",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-356086",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial heritage",
+            "_content": "industrialheritage",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-33490347",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "preserved building",
+            "_content": "preservedbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-12082493",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "recreation facility",
+            "_content": "recreationfacility",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-412789",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "fitness center",
+            "_content": "fitnesscenter",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-6725233",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "youth programs",
+            "_content": "youthprograms",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-1261503",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "community services",
+            "_content": "communityservices",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-84386",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "public access",
+            "_content": "publicaccess",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-15830044",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "waterfront access",
+            "_content": "waterfrontaccess",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-22159",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "San Francisco Bay",
+            "_content": "sanfranciscobay",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-50",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "California",
+            "_content": "california",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-17079",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "Bay Area",
+            "_content": "bayarea",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-357256",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban park",
+            "_content": "urbanpark",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-30153133",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "neighborhood transformation",
+            "_content": "neighborhoodtransformation",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-6966322",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "industrial conversion",
+            "_content": "industrialconversion",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556308841",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "functional preservation",
+            "_content": "functionalpreservation",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556308846",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "heritage reuse",
+            "_content": "heritagereuse",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-705182",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "mixed use",
+            "_content": "mixeduse",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-425449",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "community development",
+            "_content": "communitydevelopment",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-543200810",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "affordable access",
+            "_content": "affordableaccess",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-536295901",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "inclusive space",
+            "_content": "inclusivespace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-960",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "playground",
+            "_content": "playground",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-1104759",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "family friendly",
+            "_content": "familyfriendly",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-4894",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "street lamps",
+            "_content": "streetlamps",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-147101",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "pathways",
+            "_content": "pathways",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-7185",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "lawn",
+            "_content": "lawn",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-4945",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "landscaping",
+            "_content": "landscaping",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-10313586",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "modern residential",
+            "_content": "modernresidential",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-12328458",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "background buildings",
+            "_content": "backgroundbuildings",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-38428",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "dramatic sky",
+            "_content": "dramaticsky",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-37849",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "pink sky",
+            "_content": "pinksky",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-19554",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "orange sky",
+            "_content": "orangesky",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-351152",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "gradient sky",
+            "_content": "gradientsky",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-747783",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "exterior lighting",
+            "_content": "exteriorlighting",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-2269218",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "illuminated building",
+            "_content": "illuminatedbuilding",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-11454952",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "warehouse architecture",
+            "_content": "warehousearchitecture",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556136369",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "mid century industrial",
+            "_content": "midcenturyindustrial",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-66985279",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "utilitarian design",
+            "_content": "utilitariandesign",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-1616004",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "large scale",
+            "_content": "largescale",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-550253930",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "contemporary use",
+            "_content": "contemporaryuse",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556308851",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "activated space",
+            "_content": "activatedspace",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-218745",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "living history",
+            "_content": "livinghistory",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-4280892",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "working waterfront",
+            "_content": "workingwaterfront",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556308856",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "economic transition",
+            "_content": "economictransition",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-41393688",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "neighborhood amenity",
+            "_content": "neighborhoodamenity",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-80402",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "urban planning",
+            "_content": "urbanplanning",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-240463",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "smart growth",
+            "_content": "smartgrowth",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-556308861",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "sustainable reuse",
+            "_content": "sustainablereuse",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-126018",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "cultural heritage",
+            "_content": "culturalheritage",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          },
+          {
+            "id": "91841245-54970379496-76692585",
+            "author": "91873384@N04",
+            "authorname": "dalecruse",
+            "raw": "maritime district",
+            "_content": "maritimedistrict",
+            "author_name": "dalecruse",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/dalecruse/54970379496/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

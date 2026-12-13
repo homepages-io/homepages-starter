@@ -1,0 +1,302 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-06",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "50195346393"
+  },
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "50195346393",
+      "secret": "f3619ec4e7",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1596733221",
+      "isfavorite": 0,
+      "license": "4",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "cf7e7d9c4a",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "87296837@N00",
+        "username": "Tony Webster",
+        "realname": "Tony Webster",
+        "location": "Lander, Wyoming, United States",
+        "iconserver": "65535",
+        "iconfarm": 66,
+        "path_alias": "diversey",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "standard",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Rex 26 Rooftop Deck and Lounge"
+      },
+      "description": {
+        "_content": "A rooftop deck and lounge seating area at the Rex 26 Apartments in Minneapolis, Minnesota."
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1596733221",
+        "taken": "2020-08-05 06:14:35",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1785725057"
+      },
+      "views": "169",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": [
+          {
+            "id": "246282-50195346393-7969",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Minneapolis",
+            "_content": "minneapolis",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-944",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Minnesota",
+            "_content": "minnesota",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-488526906",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Rex 26",
+            "_content": "rex26",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-506896017",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "Rex 26 Apartments",
+            "_content": "rex26apartments",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-869404",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "amenities",
+            "_content": "amenities",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-35573370",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "amenity space",
+            "_content": "amenityspace",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-4007",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "apartment",
+            "_content": "apartment",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-58821",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "apartment building",
+            "_content": "apartmentbuilding",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-3558",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "apartments",
+            "_content": "apartments",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-12193",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "deck",
+            "_content": "deck",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-6482",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "lounge",
+            "_content": "lounge",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-11691",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "patio",
+            "_content": "patio",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-691",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "rooftop",
+            "_content": "rooftop",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-672624",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "rooftop deck",
+            "_content": "rooftopdeck",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-1278300",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "rooftop patio",
+            "_content": "rooftoppatio",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-30549",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "seating",
+            "_content": "seating",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-1147",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "skyline",
+            "_content": "skyline",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          },
+          {
+            "id": "246282-50195346393-6272",
+            "author": "87296837@N00",
+            "authorname": "Tony Webster",
+            "raw": "United States of America",
+            "_content": "unitedstatesofamerica",
+            "author_name": "Tony Webster",
+            "machine_tag": 0
+          }
+        ]
+      },
+      "location": {
+        "latitude": "44.955394",
+        "longitude": "-93.287464",
+        "accuracy": "16",
+        "context": "0",
+        "query_string": {
+          "_content": ""
+        },
+        "locality": {
+          "_content": "Minneapolis"
+        },
+        "county": {
+          "_content": "Hennepin"
+        },
+        "region": {
+          "_content": "Minnesota"
+        },
+        "country": {
+          "_content": "United States"
+        },
+        "neighbourhood": {
+          "_content": "Kenwood Gables"
+        }
+      },
+      "geoperms": {
+        "ispublic": 1,
+        "iscontact": 0,
+        "isfriend": 0,
+        "isfamily": 0
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/diversey/50195346393/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

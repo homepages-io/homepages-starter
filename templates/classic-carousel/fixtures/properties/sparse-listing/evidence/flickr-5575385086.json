@@ -1,0 +1,109 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-07",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "5575385086"
+  },
+  "license": {
+    "id": 4,
+    "name": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "5575385086",
+      "secret": "12e49750e7",
+      "server": "5094",
+      "farm": 6,
+      "dateuploaded": "1301520828",
+      "isfavorite": 0,
+      "license": "4",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "3b17f30064",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "23245739@N02",
+        "username": "miamism",
+        "realname": "Ines Hegedus-Garcia",
+        "location": "Miami Shores, USA",
+        "iconserver": "6160",
+        "iconfarm": 7,
+        "path_alias": "miamism",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "standard",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "Biscayne Heights Home under contract"
+      },
+      "description": {
+        "_content": "  <a href=\"http://posterous.com\" rel=\"noreferrer nofollow\">Posted via email</a>  from <a href=\"http://blog.miamism.com/biscayne-heights-home-under-contract\" rel=\"noreferrer nofollow\">Ines yet again</a>  "
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1301520828",
+        "taken": "2011-03-30 17:33:48",
+        "takengranularity": 0,
+        "takenunknown": 0,
+        "lastupdate": "1301520832"
+      },
+      "views": "134",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": []
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/miamism/5575385086/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

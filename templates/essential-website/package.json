@@ -1,0 +1,31 @@
+{
+  "name": "essential-website",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "homepages dev",
+    "check": "homepages check",
+    "build": "homepages build",
+    "test": "node --import tsx --test \"**/*.test.ts\""
+  },
+  "dependencies": {
+    "@homepages/concrete": "^16.5.0",
+    "@radix-ui/react-dialog": "^1.1.23",
+    "embla-carousel-react": "^8.6.0",
+    "embla-carousel-wheel-gestures": "^8.1.0",
+    "mapbox-gl": "^3.28.1",
+    "motion": "^13.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@homepages/cli": "^16.5.0",
+    "@types/node": "^22.20.2",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.23.13"
+  }
+}

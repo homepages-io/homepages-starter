@@ -1,0 +1,770 @@
+{
+  "listing_intent": "for_sale",
+  "description": "A ground-floor, lake-side condo at Harbor Pointe in StillWaters, with a covered patio that opens straight onto a quiet cove of Lake Martin and a deeded boat slip a short walk down the lawn. Three bedrooms and three baths sit around an open living and dining room with a granite breakfast bar; the primary suite has its own door to the patio, a soaking tub and a walk-in shower. No stairs between the car, the condo and the water. The association looks after the buildings, the pool, the sandy beach and the piers.",
+  "address": {
+    "street": "358 Marina Point Road",
+    "unit": "E103",
+    "city": "Dadeville",
+    "state": "AL",
+    "postal": "36853",
+    "latitude": 32.739542,
+    "longitude": -85.820401
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the front of a three-story apartment or condominium building, taken outdoors in daylight under a blue sky. The building has a tan stucco ground floor and walls, tan shingle siding in three front-facing gables, a dark shingle roof, and columned covered walkways with dark metal railings on each floor. Open exterior stairways climb the two end wings. A stone path leads between rounded shrubs and two lamp posts to a ground-floor passage at the centre. A dark golf cart is parked in a marked space in an asphalt lot on the right. A large letter “E” is mounted on the building's centre between the upper floors, and the parking spaces are painted “E 302” and “E 301”. A wide landscape shot taken from across a broad asphalt drive, which fills the lower half of the frame, with the building centred and no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "entry",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/entry.jpg",
+        "name": "entry.jpg",
+        "alt": null,
+        "account": "A photograph of a front door on a covered exterior walkway, taken outdoors in daylight. A cream-painted door with a full-length glass panel and closed blinds, a narrow glass sidelight and a transom window above stands on the right, with a keypad deadbolt and a lever handle. A textured stucco wall with a window runs along the left, beside a concrete walkway that leads under a beadboard ceiling to an arched opening onto green hedges. The number “103” is mounted on the wall beside the door. A landscape shot at eye level, angled along the walkway; a patterned doormat sits at the threshold and no people are in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "foyer",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/foyer.jpg",
+        "name": "foyer.jpg",
+        "alt": null,
+        "account": "A photograph of an entry hall inside a home, taken in daylight with ceiling lights on. A straight hallway with a beige diagonal tile floor, white walls and crown molding runs ahead to a furnished living room with a glass door at the far end. Open white doors stand on both sides of the hall near the camera. A wall-mounted coat rack with cleat hooks holds a navy baseball cap on the left, and a carved wooden hook board hangs on the right above a gray-painted cabinet. A sign on the cabinet reads “Lake Martin” over a drawing of a boat. A landscape shot taken from the front door straight down the hall, furnished and decorated, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room.jpg",
+        "name": "living-room.jpg",
+        "alt": null,
+        "account": "A photograph of a living room, taken indoors in daylight with two table lamps lit. A white slipcovered sofa, two striped armchairs and a wicker armchair with an ottoman surround a square wooden chest used as a coffee table on a gray patterned rug over beige tile. A large television sits on a white glass-fronted cabinet on the right wall, below two framed photographs. A glass sliding door with a woven curtain on the far wall opens onto a covered stone-floored patio with wicker chairs, and beyond it green water, a boathouse with a roof, docks and wooded shoreline with houses. A wooden-bladed ceiling fan hangs from the white ceiling. A pillow on the wicker chair reads “WELCOME TO THE LAKE”. A wide landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-dining.jpg",
+        "name": "living-dining.jpg",
+        "alt": null,
+        "account": "A photograph of an open living and dining room with a kitchen beyond, taken indoors with ceiling and lamp lights on. In the foreground a wooden chest coffee table sits on a gray patterned rug between a striped armchair and a white slipcovered sofa, with a television on a white cabinet at the left. Behind them a wooden dining table with six upholstered chairs stands under a lantern-style chandelier. At the back a kitchen with wood cabinets, a stainless steel refrigerator and microwave, and a dark countertop raised bar with stools. Doors and a hallway open off the left wall, and framed artwork hangs on the walls. A wooden-bladed ceiling fan hangs in the foreground. A wide landscape shot at eye level straight through the room toward the kitchen, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "dining",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/dining.jpg",
+        "name": "dining.jpg",
+        "alt": null,
+        "account": "A photograph of a dining area open to a living room, taken indoors in daylight with lamps lit. A wooden dining table with six upholstered chairs sits on beige tile under a bronze lantern-style chandelier with candle bulbs. A gray-painted chest of drawers stands against the left wall below a framed painting. Beyond the table the living room holds a white sofa, striped armchairs, a wicker chair and a wooden chest coffee table on a gray rug. A glass sliding door at the far right opens onto a covered patio with a stone wall and wicker chairs, with water and trees beyond. A pillow on the wicker chair is printed “WELCOME TO THE L”, the rest hidden. A wide landscape shot taken from a corner, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "dining-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/dining-kitchen.jpg",
+        "name": "dining-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a dining table beside a kitchen, taken indoors with ceiling lights and a chandelier on. A wooden dining table with upholstered chairs fills the foreground under a bronze lantern-style chandelier. Behind it a raised bar with a dark speckled stone countertop on white corbels has four wooden saddle stools. In the kitchen beyond are wood cabinets, a stainless steel refrigerator, a microwave over a range and a tan tile backsplash in a diagonal pattern. A framed photograph of a lighthouse on water and a wall clock hang on the left wall above a wooden sideboard; a cream cabinet stands at the right edge. A landscape shot at eye level from the dining area, furnished, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen.jpg",
+        "name": "kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen, taken indoors with ceiling lights on. Wood cabinets with raised panels line the walls around a stainless steel side-by-side refrigerator, a stainless microwave above an electric range and a tan tile backsplash laid in a diagonal pattern. A dark speckled stone countertop forms a long peninsula bar on white corbels in the foreground, with four wooden saddle stools. A white door stands between the cabinets. To the left a tiled hallway leads to a glass door with blinds and a window. A wide landscape shot taken from the end of the bar, lightly furnished with a paper towel holder on the counter, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-range",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-range.jpg",
+        "name": "kitchen-range.jpg",
+        "alt": null,
+        "account": "A photograph of a galley-style kitchen, taken indoors with a ceiling light and recessed lights on. A stainless steel side-by-side refrigerator with an ice and water dispenser fills the left foreground. Wood cabinets with raised panels line both sides and the far wall, around a stainless steel electric range with a microwave above it and a tan tile backsplash laid in a diagonal pattern. A stainless dishwasher and a double sink sit in a dark speckled stone countertop on the right, beside a paper towel holder, with a raised bar ledge behind them. A patterned blue runner lies on a beige tile floor. A framed painting and a cream chest of drawers are visible in the room beyond the bar on the right. A landscape shot at eye level looking down the length of the kitchen, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-sink",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-sink.jpg",
+        "name": "kitchen-sink.jpg",
+        "alt": null,
+        "account": "A photograph of a kitchen sink, taken indoors with recessed lights on. A stainless steel double-basin sink with a curved faucet and a sprayer is set in a dark speckled stone countertop that fills the lower half of the frame, with a paper towel holder on the right. A raised ledge of the same stone runs behind the sink, and over it the view opens into a dining and living room with a lantern-style chandelier, armchairs, a sofa, a television on a white cabinet and a glass sliding door to a covered patio with water and trees beyond. A door on the right opens to a room with a bed. A landscape detail shot taken from behind the sink at counter height, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "laundry",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/laundry.jpg",
+        "name": "laundry.jpg",
+        "alt": null,
+        "account": "A photograph of a laundry room off a kitchen, taken indoors with lights on. Through an open white door, a laundry room holds a silver front-control top-loading washer and a matching dryer side by side under chrome wire shelving holding cleaning supplies and a boxed toaster. The back of the open door carries a white wire rack of shelves. On the right, the kitchen shows wood cabinets, a stainless steel microwave above a stainless steel electric range, a tan diagonal tile backsplash and a dark speckled stone countertop with two small fish figurines. The toaster box reads “Hamilton Beach” and a box on the shelf reads “WetJet”. A landscape shot at eye level, angled across the laundry doorway and the range, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bedroom",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bedroom.jpg",
+        "name": "primary-bedroom.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A large carved dark-wood bed with tall turned posts and a white coverlet stands against the right wall between two wooden nightstands with white lamps. The floor is beige carpet, and the edge of a wooden dresser shows at the left. A wide glass sliding door under gray fabric shades opens onto a covered patio with a stone column and wall, a wicker chair and stone paving; beyond it are water, a boathouse, a dock and trees. A ceiling fan with wooden blades hangs from the white ceiling. A wide landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bedroom-2.jpg",
+        "name": "primary-bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A large carved dark-wood bed with tall turned posts and a white coverlet stands between two matching wooden nightstands with white lamps, on beige carpet. A tall wooden chest of drawers stands against the far wall below a framed photograph of water at dusk, and a low dresser with a flat-screen television is at the right edge. An open doorway in the far wall shows a bathroom with a wood vanity and a towel ring. A ceiling fan with wooden blades hangs from the white ceiling. A wide landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bath.jpg",
+        "name": "primary-bath.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom with two separate vanities, taken indoors with the vanity lights on. On the left a wood vanity with drawers and a white countertop and sink sits under a wide mirror and a four-globe light bar, beside an open door to a bedroom with a carved dark-wood bed. On the right, past a white door frame, a second wood vanity with a white countertop and sink sits under its own mirror and a three-globe light, the mirror reflecting a toilet and a small wall cabinet. Towel rings hang on the walls and the floor is beige tile. A landscape shot at eye level, split by the wall between the two vanity areas, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "primary-bath-tub",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/primary-bath-tub.jpg",
+        "name": "primary-bath-tub.jpg",
+        "alt": null,
+        "account": "A photograph of a bathroom tub and shower, taken indoors with lights on. A white oval jetted tub with a chrome faucet is set in a deck of beige tile in the foreground. To the right a corner shower with beige tile walls and a framed glass door stands, its glass reflecting a vanity and a three-globe light. White towels hang on a bar at the left, a framed painting of sailboats hangs above the tub, and a small boat-shaped wooden shelf stands on the tub deck. A landscape shot at eye level from beside the vanity, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-2.jpg",
+        "name": "bedroom-2.jpg",
+        "alt": null,
+        "account": "A photograph of a small bedroom, taken indoors in daylight with a ceiling fan light on. A bed with a white coverlet and a white frame with woven panels stands between two white nightstands with pale blue lamps, on beige carpet. A window on the left wall under a woven roman shade looks onto a textured stucco wall. A painting of two rowboats hangs above the bed and a framed print of boats hangs beside the window; a white dresser shows at the left edge and a white door at the right. Decorative letters on the right nightstand spell “LAKE”. A landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath-2",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath-2.jpg",
+        "name": "bath-2.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors with lights on. A wood vanity with a white countertop, an oval sink and a chrome faucet with lever handles fills the right foreground below a large mirror. A white toilet stands beside it, under a dark wood floating shelf holding a rolled towel and two woven baskets hung from a bar. A white waffle-weave curtain with a dark stripe hangs from a rod across the left side, hiding what is behind it. A framed print of fishing flies hangs on the wall above the shelf. A landscape shot at eye level from the doorway, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bedroom-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bedroom-3.jpg",
+        "name": "bedroom-3.jpg",
+        "alt": null,
+        "account": "A photograph of a bedroom, taken indoors in daylight with a ceiling fan light on. A bed with a cream frame, a dark wood top rail and a white coverlet stands between two cream nightstands with lamps, on beige carpet. A wood-patterned stand-up paddleboard with turquoise trim is mounted on the wall above the bed; it is printed “DAMA”. A window on the right wall under a woven roman shade looks out on a stacked stone column and green shrubs. A dark-topped dresser shows at the right edge, and a pillow on the bed carries a flowered dog shape. A wide landscape shot taken from a corner of the room, furnished and staged, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath-3",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath-3.jpg",
+        "name": "bath-3.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors with lights on. A wood vanity with a white countertop, an oval sink and a chrome faucet with lever handles fills the left foreground below a mirror that reflects white doors. A white toilet stands beside it, under a dark wood floating shelf holding folded towels and two woven baskets hung from a bar. A white curtain hangs from a rod across the right side, hiding what is behind it. A framed painting of two figures seen from behind beside the sea hangs above the shelf. A landscape shot at eye level from the doorway, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "covered-patio",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/covered-patio.jpg",
+        "name": "covered-patio.jpg",
+        "alt": null,
+        "account": "A photograph of a covered patio, taken outdoors in daylight. Dark wicker furniture with light cushions and blue striped pillows — a sofa, an armchair with an ottoman, a coffee table holding two blue candles and a chair in the right foreground — sits on a blue outdoor rug over stone paving. A beadboard ceiling with two ceiling fans covers the patio, and stacked stone columns and a stucco wall stand behind it, with a six-panel door and two glass sliding doors in the wall. The large glass door on the right reflects green water, a covered boathouse, docks and wooded shoreline. A wall sign shows a blue map of a lake titled “Lake Martin” above small lines of text too small to read. A wide landscape shot from one end of the patio at seated height, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "patio-seating",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:20.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/patio-seating.jpg",
+        "name": "patio-seating.jpg",
+        "alt": null,
+        "account": "A photograph of the outside of a ground-floor covered patio, taken outdoors in daylight. The patio sits under a wide stucco arch at the base of a multi-story building, with stacked stone columns and balconies with curved dark railings on the floors above. On the patio, dark wicker furniture with light cushions and blue pillows — a sofa, an armchair with an ottoman, a chair and a coffee table — stands on a blue rug over stone paving, in front of a glass sliding door that shows a lamp-lit living room inside. A framed map of a lake hangs on the patio wall. Water and trees show past the left edge of the patio. A concrete walk, low shrubs and pine-straw beds fill the foreground, with leafy branches at the upper left. A landscape shot at eye level from the lawn outside the patio, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "patio-view",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:21.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/patio-view.jpg",
+        "name": "patio-view.jpg",
+        "alt": null,
+        "account": "A photograph from inside a covered patio looking out to water, taken outdoors in daylight under a blue sky. Dark wicker seating with light cushions and blue pillows and a wicker coffee table holding two blue candles fill the left and lower foreground on a blue rug over stone paving. Stacked stone columns, a six-panel door and a ceiling fan under a beadboard ceiling frame the left side, and a wide stucco arch frames the view. Beyond a concrete walk and planted beds, a row of wooden boat slips and a dock with a swim ladder run into calm green water, with covered boathouses, lawns and houses among trees on the far shore. A wide landscape shot at seated height, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lake-view",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:22.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lake-view.jpg",
+        "name": "lake-view.jpg",
+        "alt": null,
+        "account": "A photograph looking out from a covered patio to water, taken outdoors in daylight under a blue sky with light clouds. A stucco arch and a stacked stone column frame the view, with a partly lowered shade screen across it. Beyond a concrete walk, pine-straw beds and a small tree, a row of wooden boat slips and a dock with a swim ladder reach into calm green water. Covered boathouses, docks, lawns and houses among tall trees line the far shore. Two blue candles on a table and a solar path light sit in the foreground. A wide landscape shot at seated height, with no people in view.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "cove",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:23.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/cove.jpg",
+        "name": "cove.jpg",
+        "alt": null,
+        "account": "A photograph of a small cove of calm green water, taken outdoors in daylight under a blue sky with a few clouds. A row of wooden boat slips and a dock with a swim ladder reach into the water on the left. A large covered boathouse with screened sides and a metal roof stands on the right, with more boathouses, docks and floats along the far shore below lawns and houses among tall pines and leafy trees. A concrete walkway with a railing runs along the near shore, and a concrete path, a lawn strip and shrubs in pine-straw beds fill the foreground. A wide landscape shot at eye level from the shore path, with no people in view.",
+        "width": 2048,
+        "height": 1537,
+        "original": {
+          "width": 2048,
+          "height": 1537
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:24.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/plan.jpg",
+        "name": "plan.jpg",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "condo-tour",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:25.000Z",
+      "url": "https://www.youtube.com/watch?v=xEfQqm0h_cs",
+      "value": {
+        "url": "https://www.youtube.com/watch?v=xEfQqm0h_cs",
+        "name": "www.youtube.com/watch?v=xEfQqm0h_cs",
+        "alt": null,
+        "account": "A YouTube video titled “What $695,000 Buys You at Lake Martin | Lake Martin Voice Realty”.",
+        "provider": "youtube",
+        "width": null,
+        "height": null,
+        "duration_ms": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://i.ytimg.com/vi/xEfQqm0h_cs/hqdefault.jpg"
+        }
+      }
+    },
+    {
+      "id": "hoa-fact-sheet",
+      "kind": "document",
+      "added_at": "2026-01-01T00:00:26.000Z",
+      "mime": "application/pdf",
+      "value": {
+        "url": "media/hoa-fact-sheet.pdf",
+        "name": "hoa-fact-sheet.pdf",
+        "account": "A one-page HOA fact sheet for a condominium unit, “Harbor Pointe E103”, laid out as one printed page.\nPage 1 holds a brokerage logo and the title, a wide photograph, a dues statement, two bulleted lists, two label-and-value tables and a contact footer.\nThe logo at the top left is a wave in a circle beside “Tallow Cove” and “REALTY · LAKE MARTIN”; the top right reads “HOA FACT SHEET”.\nHarbor Pointe E103\n358 Marina Point Road, Unit E103 · StillWaters · Dadeville, AL 36853\nThe photograph looks out from a covered patio with wicker seating and stone columns, under an arch, to a row of boat slips, calm water and wooded shoreline with houses.\nAssociation dues: $1,316 per quarter (about $439 a month), paid to the Harbor Pointe condominium association. Owners are also members of the StillWaters Residential Association.\nWHAT THE DUES COVER\nBuilding exterior, roof and grounds maintenance\nThe lakeside pool and the sandy beach\nThe community piers and boat slips\nLandscaping and waterfront walking paths\nCommon-area electric and water\nCOMMUNITY\nGated StillWaters entrance on Highway 49\nHarbor Pointe Marina beside the building\nStillWaters golf course, tennis and pickleball\nThe Landing at Harbor Pointe and Prime Steakhouse in the community\nTHE UNIT\nBuilding: E, ground floor, lake side\nLayout: 3 bedrooms, 3 baths\nLiving area: 1,518 sq ft\nBuilt: 2006\nBoat slip: One, deeded with the unit\nParking: One assigned space\nOutdoor: Covered patio to the cove\nRULES AND UTILITIES\nRentals: Not permitted\nElectric: Alabama Power\nWater: Walnut Hill Water Association\nSewer: Community sewer\nHeat and air: Central electric\nCONTACTS\nCorinne Haverty · (334) 555-0172 · corinne@tallowcoverealty.example\nWade Pruett · (334) 555-0139 · wade@tallowcoverealty.example\nTallow Cove Realty",
+        "type": "application/pdf",
+        "size": null,
+        "page_count": 1,
+        "poster": null
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "entry"
+    },
+    {
+      "media": "foyer"
+    },
+    {
+      "media": "living-room"
+    },
+    {
+      "media": "living-dining"
+    },
+    {
+      "media": "dining"
+    },
+    {
+      "media": "dining-kitchen"
+    },
+    {
+      "media": "kitchen"
+    },
+    {
+      "media": "kitchen-range"
+    },
+    {
+      "media": "kitchen-sink"
+    },
+    {
+      "media": "laundry"
+    },
+    {
+      "media": "primary-bedroom"
+    },
+    {
+      "media": "primary-bedroom-2"
+    },
+    {
+      "media": "primary-bath"
+    },
+    {
+      "media": "primary-bath-tub"
+    },
+    {
+      "media": "bedroom-2"
+    },
+    {
+      "media": "bath-2"
+    },
+    {
+      "media": "bedroom-3"
+    },
+    {
+      "media": "bath-3"
+    },
+    {
+      "media": "covered-patio"
+    },
+    {
+      "media": "patio-seating"
+    },
+    {
+      "media": "patio-view"
+    },
+    {
+      "media": "lake-view"
+    },
+    {
+      "media": "cove"
+    },
+    {
+      "media": "condo-tour"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan"
+    }
+  ],
+  "property_documents": [
+    {
+      "media": "hoa-fact-sheet"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_e103",
+      "label": "Unit E103",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1518,
+      "price": "695000",
+      "floor_plans": [
+        {
+          "id": "plan",
+          "image": {
+            "media": "plan"
+          }
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "corinne-haverty"
+    },
+    {
+      "row_id": "wade-pruett"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-d201",
+      "price": 860000,
+      "sale_date": "2026-06-11",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1536,
+      "address": {
+        "street": "390 Marina Point Road",
+        "unit": "D201",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.739098,
+        "longitude": -85.820811
+      }
+    },
+    {
+      "id": "comp-d102",
+      "price": 535000,
+      "sale_date": "2026-06-10",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1260,
+      "address": {
+        "street": "390 Marina Point Road",
+        "unit": "D102",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.739098,
+        "longitude": -85.820811
+      },
+      "photo": {
+        "id": "comparable:comp-d102:photo",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/comp-d102.jpg",
+          "name": "comp-d102.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "id": "comp-d304",
+      "price": 515000,
+      "sale_date": "2025-12-15",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1260,
+      "address": {
+        "street": "390 Marina Point Road",
+        "unit": "D304",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.739098,
+        "longitude": -85.820811
+      }
+    },
+    {
+      "id": "comp-5305",
+      "price": 747400,
+      "sale_date": "2026-07-16",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 2033,
+      "address": {
+        "street": "64 Stoneview Summit Court",
+        "unit": "5305",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.742917,
+        "longitude": -85.816602
+      }
+    },
+    {
+      "id": "comp-2505",
+      "price": 585000,
+      "sale_date": "2026-05-09",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1500,
+      "address": {
+        "street": "48 Stoneview Summit Court",
+        "unit": "2505",
+        "city": "Dadeville",
+        "state": "AL",
+        "postal": "36853",
+        "latitude": 32.744269,
+        "longitude": -85.816094
+      }
+    }
+  ]
+}

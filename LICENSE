@@ -1,0 +1,58 @@
+HomePages Starter License
+
+Copyright (c) 2026 HomePages. All rights reserved.
+
+This license covers the files of this repository, "homepages-starter" (the
+"Materials"): its example templates, documentation and every other file in it,
+except the third-party material named in section 6, which is licensed to you
+under its own terms.
+
+1. Grant. HomePages grants you a worldwide, royalty-free, non-exclusive,
+   non-transferable, revocable license to download, use, copy and modify the
+   Materials solely to learn, develop, test, preview and build templates for
+   use on the HomePages platform (a "HomePages Purpose").
+
+2. Distribution. You may share the Materials, or a modified copy of them, only
+   as part of a template made for a HomePages Purpose, such as a template you
+   hand to HomePages, and only with this license attached. You may not
+   otherwise publish, sell, sublicense or distribute the Materials.
+
+3. Restrictions. You may not, and may not help anyone else:
+   (a) use the Materials, or any part of them, for any purpose other than a
+       HomePages Purpose, including with any platform, product or service not
+       operated by HomePages;
+   (b) use the Materials to build or offer a product or service that competes
+       with HomePages; or
+   (c) remove or alter any copyright, license or attribution notice in the
+       Materials.
+
+4. Your templates. Code, content and other material you write while using the
+   Materials belong to you. This license claims no rights in them, except that
+   any part of the Materials they include stays under this license.
+
+5. Trademarks. This license grants no right to use the names, logos or
+   trademarks of HomePages, except as needed to describe a template's
+   compatibility with the HomePages platform.
+
+6. Third-party material. Each font file is licensed under the licence file
+   beside it. Each folder under a template's fixtures/properties/ is a sample
+   property from the npm package "@homepages/sample-properties": its media
+   files are licensed as the folder's sources.json records for each, under
+   that package's license. The dependencies a template installs are licensed
+   under their own terms.
+
+7. Termination. This license ends automatically if you breach it. On
+   termination you must stop using the Materials and delete every copy of them
+   in your possession. Sections 4, 8 and 9 survive termination.
+
+8. No warranty. THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+9. Limitation of liability. IN NO EVENT SHALL HOMEPAGES BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE MATERIALS OR THEIR
+   USE.
+
+Any use of the HomePages platform itself is governed by the HomePages terms of
+service, not by this license.

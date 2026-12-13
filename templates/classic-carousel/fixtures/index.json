@@ -1,0 +1,27 @@
+{
+  "format": 4,
+  "properties": [
+    "properties/lake-house",
+    "properties/condo-building",
+    "properties/rental-apartment",
+    "properties/sparse-listing"
+  ],
+  "fixtures": [
+    {
+      "content": "lake-house.json",
+      "property": "properties/lake-house"
+    },
+    {
+      "content": "condo-building.json",
+      "property": "properties/condo-building"
+    },
+    {
+      "content": "rental-apartment.json",
+      "property": "properties/rental-apartment"
+    },
+    {
+      "content": "sparse-listing.json",
+      "property": "properties/sparse-listing"
+    }
+  ]
+}

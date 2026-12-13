@@ -1,0 +1,367 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "headline": "A new lake house on a flat acre with a covered boat slip in Miners Cove on Lake Martin",
+        "hero_image": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the front of a house, taken outdoors in bright daylight under a blue sky with thin clouds. The house is sided in dark blue-gray, with board-and-batten siding on two front gables and horizontal siding below, white trim, dark shutters, a window high in each gable and a gray-brown shingle roof. A small covered entry porch at the centre holds glass-paned double doors under a hanging lantern. A concrete driveway runs off to the left, tall pines and leafy trees stand on both sides, and water, a boathouse and a neighbouring house with a garage show at the right edge. A wide landscape shot taken straight on at eye level from a broad mown lawn that fills the lower half of the frame, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "vision-1",
+      "slots": {
+        "statement_block": {
+          "statement": "2290 Sturdivant Road is a new six-bedroom lake house for a family that wants a level walk from the patio to its own boat slip.",
+          "statement_more": "A vaulted, beamed great room opens through a wall of glass to a covered patio with a stone fireplace, beside a kitchen built around a quartz island for five. BoonDocks and River North Marina are a short boat ride, and Alexander City a short drive."
+        }
+      }
+    },
+    {
+      "instance_id": "unit-1",
+      "slots": {
+        "floor_plan": {
+          "url": "media/plan-main.jpg",
+          "name": "plan-main.jpg",
+          "alt": null,
+          "account": null,
+          "width": 2048,
+          "height": 1423,
+          "original": {
+            "width": 2048,
+            "height": 1423
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "description_block": {
+          "description": "A main level with the great room, island kitchen and dining room at its center, the primary suite at one end and two bedrooms at the other.",
+          "description_more": "The great room opens to the covered patio, and a mudroom, laundry and pantry sit between the kitchen and the two-car garage."
+        }
+      }
+    },
+    {
+      "instance_id": "photo-1",
+      "variant": "captioned",
+      "slots": {
+        "photo": {
+          "url": "media/living-room.jpg",
+          "name": "living-room.jpg",
+          "alt": null,
+          "account": "A photograph of a living room, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. On the far wall a fireplace faced in white stacked tile with a wood mantel sits below a wall-mounted television, between floating wood shelves holding vases, plants and framed pictures above wood base cabinets. A large light-beige sectional sofa fills the right foreground on a pale rug over wide-plank wood floors. Tall sliding glass doors run along the left wall. A wide cased opening on the right leads to a hallway with a lantern pendant, where a rectangle on the far wall is blurred out. A wide landscape shot from a corner at eye level, furnished and staged, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "caption_block": {
+          "caption": "Great room",
+          "caption_detail": "Main level"
+        }
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "gallery-1",
+      "slots": {
+        "photo_main": {
+          "url": "media/living-room-patio.jpg",
+          "name": "living-room-patio.jpg",
+          "alt": null,
+          "account": "A photograph of a living room looking out to a covered patio and water, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. A light-beige sectional sofa wraps the foreground around a round woven coffee table with a glass top. On the right a fireplace faced in white stacked tile with a wood mantel sits below a wall-mounted television, between floating wood shelves and wood base cabinets. On the left a wall of sliding glass doors opens onto a covered patio with a stone fireplace, a television, a grill and dark metal chairs with cushions, and beyond it water with a covered boathouse, a dock and houses among trees on the far shore. A wide landscape shot from behind the sofa at eye level, furnished and staged, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_left": {
+          "url": "media/kitchen.jpg",
+          "name": "kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen, taken indoors in daylight with under-cabinet lights on. A long island with a white countertop veined in gray, a sink with a curved faucet and a stained wood base fills the foreground, with five woven-seat backless stools along its side. Two large gold drum pendants hang over it. Behind, gray upper cabinets flank a gray range hood above a stainless gas range, set in stained wood lower cabinets with a long gray tile backsplash. On the left a stainless French-door refrigerator stands under a gray cabinet, beside a coffee station with floating wood shelves of glasses and mugs above a coffee maker. A white doorway at the back opens to a hallway. A wide landscape shot from the end of the island at eye level, staged with cutting boards, a knife block and plants, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_right": {
+          "url": "media/primary-bedroom.jpg",
+          "name": "primary-bedroom.jpg",
+          "alt": null,
+          "account": "A photograph of a bedroom, taken indoors in daylight. The ceiling is vaulted, with dark-stained wood beams and a white ceiling fan. A bed with blue and white patterned pillows and a light blue quilt fills the left foreground on a blue and cream rug over wide-plank wood floors. A cream dresser with a wall-mounted television above it stands on the right wall, beside a blue armchair. In a recess in the far wall a double window with light blue curtains looks out on water, a dock, covered boathouses and trees, with a white desk, a computer monitor and a printer in front of it. A wide landscape shot from beside the bed at eye level, furnished, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "amenities-1",
+      "slots": {
+        "title": "Learn more about the lake house",
+        "feature_1": {
+          "image": {
+            "url": "media/dock.jpg",
+            "name": "dock.jpg",
+            "alt": null,
+            "account": "A photograph of a dock on calm water, taken outdoors in bright daylight under a blue sky. A straight composite-deck pier runs from a stone edge in the foreground out to a covered boat slip on wooden posts with a metal roof, where a pontoon boat sits raised above the water. Beside the slip a square deck with two gray Adirondack chairs and steps down to the water sits at the end of the pier. Across the water, lawns, houses, covered boathouses and docks line the shore among tall pines. A landscape shot at eye level from the shore, centred on the pier, with no people in view.",
+            "width": 2048,
+            "height": 1537,
+            "original": {
+              "width": 2048,
+              "height": 1537
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Boat Slip",
+          "blurb": "Covered, with a lift"
+        },
+        "feature_2": {
+          "image": {
+            "url": "media/covered-patio.jpg",
+            "name": "covered-patio.jpg",
+            "alt": null,
+            "account": "A photograph of a covered patio, taken outdoors in daylight. A stone fireplace with a dark wood mantel and a wall-mounted television above it stands against dark blue-gray siding, beside a stainless steel built-in grill on the left. Dark metal outdoor furniture with light cushions (a sofa, two swivel chairs, a chair, a coffee table and a side table) sits on a black and white floral rug over gray wood-look tile. The ceiling is stained wood boards with recessed lights and a dark ceiling fan. On the right a wall of sliding glass doors reflects the patio and the view beyond it: a lawn, water, covered boathouses and houses among trees. A wide landscape shot from a corner at eye level, furnished, with no people in view.",
+            "width": 2048,
+            "height": 1536,
+            "original": {
+              "width": 2048,
+              "height": 1536
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Outdoor Fireplace",
+          "blurb": "Stone, on the patio"
+        },
+        "feature_3": {
+          "image": {
+            "url": "media/bunk-room.jpg",
+            "name": "bunk-room.jpg",
+            "alt": null,
+            "account": "A photograph of a long bedroom under sloped ceilings, taken indoors in daylight with a ceiling fan light on. Three beds with gray-brown sleigh headboards, drawers in their footboards, white quilts and blue patterned throws and pillows stand in a row along the left wall, with nightstands and blue-shaded lamps between them. A window with a woven wood shade at the far end looks out on trees, with two framed blue floral prints beside it. On the right a large wall-mounted television sits above a long dark-topped dresser, past two white chairs beside a white built-in. Light wide-plank wood floors run the length of the room. A wide landscape shot from one corner down the length of the room, furnished and staged, with no people in view.",
+            "width": 2048,
+            "height": 1537,
+            "original": {
+              "width": 2048,
+              "height": 1537
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Bunk Room",
+          "blurb": "Three beds upstairs"
+        },
+        "perks": [
+          "179 feet of level waterfront",
+          "Seawall with no stairs to the water",
+          "Attached two-car garage",
+          "Miners Cove boat ramp, $500 a year HOA"
+        ]
+      }
+    },
+    {
+      "instance_id": "neighborhood-1",
+      "slots": {
+        "title": "Your realtor's favorite places nearby",
+        "schools": {
+          "pois": [
+            {
+              "id": "poi_ChIJ7Sf1Za10jIgRNxmbkBgJ0ZU",
+              "place_id": "ChIJ7Sf1Za10jIgRNxmbkBgJ0ZU",
+              "name": "Jim Pearson Elementary School",
+              "address": "1240 Scott Rd, Alexander City, AL 35010, USA",
+              "lat": 32.9314539,
+              "lng": -85.9301397,
+              "distance_m": 7247,
+              "type_label": "Elementary School",
+              "website_uri": "https://jpes.alexcityschools.net/",
+              "google_maps_uri": "https://maps.google.com/?cid=10795419782893738295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 2448,
+                "height": 3264,
+                "attribution": "wanda stewart"
+              }
+            },
+            {
+              "id": "poi_ChIJ71xptWkLjIgRbZ6pUEiyt64",
+              "place_id": "ChIJ71xptWkLjIgRbZ6pUEiyt64",
+              "name": "Benjamin Russell High School",
+              "address": "747 Barbara H Young Dr, Alexander City, AL 35010, USA",
+              "lat": 32.917425099999996,
+              "lng": -85.97945949999999,
+              "distance_m": 11406,
+              "type_label": "High school",
+              "website_uri": "https://brhs.alexcityschools.net/",
+              "google_maps_uri": "https://maps.google.com/?cid=12589727306998193773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 2714,
+                "height": 1803,
+                "attribution": "Dark Rush"
+              }
+            }
+          ],
+          "blurb": "Alexander City schools a short drive away."
+        },
+        "transportation": {
+          "pois": [
+            {
+              "id": "poi_ChIJW3I15poMjIgRF2l7dSqRRgQ",
+              "place_id": "ChIJW3I15poMjIgRF2l7dSqRRgQ",
+              "name": "Thomas C. Russell Field (ALX)",
+              "address": "997 T C Russell Dr, Alexander City, AL 35010, USA",
+              "lat": 32.9163336,
+              "lng": -85.95968599999999,
+              "distance_m": 9557,
+              "rating": 4.4,
+              "review_count": 14,
+              "type_label": "Airport",
+              "google_maps_uri": "https://maps.google.com/?cid=308093236067133719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 3024,
+                "attribution": "David McGirt"
+              }
+            },
+            {
+              "id": "poi_ChIJG0zSbpcLjIgRfn0F5TLaBQM",
+              "place_id": "ChIJG0zSbpcLjIgRfn0F5TLaBQM",
+              "name": "Greyhound: Bus Stop",
+              "address": "2115 US-280, Alexander City, AL 35010, USA",
+              "lat": 32.943070399999996,
+              "lng": -85.98244249999999,
+              "distance_m": 12277,
+              "rating": 3.9,
+              "review_count": 13,
+              "type_label": "Transportation Service",
+              "website_uri": "https://www.greyhound.com/bus/alexander-city-al/alexander-city-barber-shop?utm_source=google_maps&utm_medium=organic",
+              "google_maps_uri": "https://maps.google.com/?cid=217820069122899326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 1000,
+                "height": 1000,
+                "attribution": "Greyhound: Bus Stop"
+              }
+            }
+          ],
+          "blurb": "A local airport and a Greyhound stop in town."
+        },
+        "healthcare": {
+          "pois": [
+            {
+              "id": "poi_ChIJcStPuHgLjIgRQBfQclo-sok",
+              "place_id": "ChIJcStPuHgLjIgRQBfQclo-sok",
+              "name": "Russell Medical",
+              "address": "3316 US-280, Alexander City, AL 35010, USA",
+              "lat": 32.9308279,
+              "lng": -85.96999249999999,
+              "distance_m": 10781,
+              "rating": 4.7,
+              "review_count": 3286,
+              "type_label": "General Hospital",
+              "website_uri": "http://russellcares.com/",
+              "google_maps_uri": "https://maps.google.com/?cid=9922061487244842816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4800,
+                "height": 3200,
+                "attribution": "Russell Medical"
+              }
+            },
+            {
+              "id": "poi_ChIJvS1msDZljIgRM8ifwqgDwRA",
+              "place_id": "ChIJvS1msDZljIgRM8ifwqgDwRA",
+              "name": "Lake Martin Community Hospital",
+              "address": "201 Mariarden Rd, Dadeville, AL 36853, USA",
+              "lat": 32.8186652,
+              "lng": -85.7410034,
+              "distance_m": 14737,
+              "rating": 2.6,
+              "review_count": 30,
+              "type_label": "General Hospital",
+              "website_uri": "https://ivycreekhealth.com/hospital/lake-martin-community-hospital/",
+              "google_maps_uri": "https://maps.google.com/?cid=1207250198466644019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 1523,
+                "height": 1033,
+                "attribution": "Lake Martin Community Hospital"
+              }
+            }
+          ],
+          "blurb": "Russell Medical in Alexander City is close by."
+        }
+      }
+    },
+    {
+      "instance_id": "tour-1",
+      "slots": {
+        "backdrop": {
+          "url": "media/kitchen-dining.jpg",
+          "name": "kitchen-dining.jpg",
+          "alt": null,
+          "account": "A photograph of a kitchen open to a dining area, taken indoors in daylight with recessed and under-cabinet lights on. A long island with a white countertop veined in gray, a sink with a curved faucet and a stained wood base runs from the foreground toward the back, with five woven-seat backless stools along its side, under two large gold drum pendants. On the left gray upper cabinets and a gray range hood stand above a stainless gas range and stained wood lower cabinets with a long gray tile backsplash, staged with cutting boards, a knife block, a small lamp and a plant. At the back a dining table with white ladder-back chairs stands under a candle-style chandelier in front of a sliding glass door that looks out on a lawn, water, a covered boathouse and a house on the far shore. A wall hanging of carved oars hangs between the kitchen and the dining area. A wide landscape shot from the end of the island at eye level, with no people in view.",
+          "width": 2048,
+          "height": 1537,
+          "original": {
+            "width": 2048,
+            "height": 1537
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "headline": "Walk the lake house from your phone"
+      }
+    },
+    {
+      "instance_id": "agent-1",
+      "variant": "portrait",
+      "slots": {
+        "quote": "I show every lake house from the water as well as the road, because that is how you will first see it."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "cta-1",
+      "variant": "urlbar",
+      "slots": {
+        "headline": "Ready for a summer on Lake Martin?",
+        "subline": "Every room, both floor plans, the walkthrough video and the 3D tour in one place."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    }
+  ]
+}

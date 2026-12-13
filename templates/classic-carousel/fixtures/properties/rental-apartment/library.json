@@ -1,0 +1,42 @@
+{
+  "org_contacts": [
+    {
+      "id": "aisyah-rahim",
+      "name": "Aisyah Rahim",
+      "title": "Leasing Agent",
+      "org_name": "Lantern Street Leasing",
+      "bio": "Aisyah Rahim leases apartments in downtown Royal Oak and Ferndale, most of them in older buildings near Main and Washington. She shows furnished units the week they come open and answers on the same day.",
+      "email": "aisyah@lanternstreetleasing.example",
+      "phone": "(248) 555-0172",
+      "address": {
+        "street": "211 South Center Street",
+        "unit": "Suite 3",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.488558,
+        "longitude": -83.14544389999999
+      },
+      "headshot": {
+        "id": "contact:aisyah-rahim:headshot",
+        "kind": "image",
+        "added_at": "2026-01-01T00:00:00.000Z",
+        "mime": "image/jpeg",
+        "value": {
+          "url": "media/headshot-aisyah.jpg",
+          "name": "headshot-aisyah.jpg",
+          "alt": null,
+          "account": null,
+          "width": 800,
+          "height": 1000,
+          "original": {
+            "width": 800,
+            "height": 1000
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    }
+  ]
+}

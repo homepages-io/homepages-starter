@@ -1,0 +1,109 @@
+{
+  "$comment": "The licence record of one Flickr photo, captured the day it was downloaded: the response of the Flickr API's flickr.photos.getInfo for the photo, and the licence its numeric `license` names in flickr.photos.licenses.getInfo.",
+  "captured": "2026-10-07",
+  "request": {
+    "method": "flickr.photos.getInfo",
+    "photo_id": "54614149429"
+  },
+  "license": {
+    "id": 11,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "response": {
+    "photo": {
+      "id": "54614149429",
+      "secret": "1d06854b98",
+      "server": "65535",
+      "farm": 66,
+      "dateuploaded": "1750886630",
+      "isfavorite": 0,
+      "license": "11",
+      "safety_level": "0",
+      "rotation": 0,
+      "originalsecret": "48c3769e38",
+      "originalformat": "jpg",
+      "owner": {
+        "nsid": "23994900@N02",
+        "username": "LakeMartinVoice",
+        "realname": "John Coley",
+        "location": "Pike Road, AL, USA",
+        "iconserver": "8613",
+        "iconfarm": 9,
+        "path_alias": "lakemartinvoice",
+        "noindexfollow": 0,
+        "ispro": 1,
+        "pro_badge": "standard",
+        "is_ad_free": 0,
+        "gift": {
+          "gift_eligible": true,
+          "eligible_durations": [
+            "year",
+            "month",
+            "week"
+          ],
+          "new_flow": true
+        }
+      },
+      "title": {
+        "_content": "116 Water Oak Lane lake side exterior"
+      },
+      "description": {
+        "_content": ""
+      },
+      "visibility": {
+        "ispublic": 1,
+        "isfriend": 0,
+        "isfamily": 0,
+        "safety_level": "0",
+        "content_type": "0",
+        "hidden": 0,
+        "moderation_mode": "0"
+      },
+      "dates": {
+        "posted": "1750886630",
+        "taken": "2025-06-23 09:45:57",
+        "takengranularity": 0,
+        "takenunknown": "0",
+        "lastupdate": "1750886751"
+      },
+      "views": "1281",
+      "editability": {
+        "cancomment": 0,
+        "canaddmeta": 0
+      },
+      "publiceditability": {
+        "cancomment": 1,
+        "canaddmeta": 0
+      },
+      "usage": {
+        "candownload": 1,
+        "canblog": 0,
+        "canshare": 1
+      },
+      "comments": {
+        "_content": "0"
+      },
+      "notes": {
+        "note": []
+      },
+      "people": {
+        "haspeople": 0
+      },
+      "tags": {
+        "tag": []
+      },
+      "urls": {
+        "url": [
+          {
+            "type": "photopage",
+            "_content": "https://www.flickr.com/photos/lakemartinvoice/54614149429/"
+          }
+        ]
+      },
+      "safe": 0,
+      "media": "photo"
+    },
+    "stat": "ok"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "file": "media/bathroom-2.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "e27093d960691bb16976724e1fd8b4232cb27aebd7708fcc64c3a3c3ad18b37f",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575426458/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575426458.json"
+    },
+    {
+      "file": "media/bathroom.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "01ce6e3967348657c64344c61ad0d1d7710a91d9ebe6c9d9c216029fefffc40d",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575425862/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575425862.json"
+    },
+    {
+      "file": "media/family-room.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "f20254c62e9731ac29e3ee88852f8096dafc7cffcc60081f6d73362798d2c8d4",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575427262/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575427262.json"
+    },
+    {
+      "file": "media/fireplace.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "fea500eca3e52954c8eb4833c78ce1d5c2a9afbe0b75edcac15532ade7641c93",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575424056/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575424056.json"
+    },
+    {
+      "file": "media/front.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights Home under contract\" taken 2011-03-30, original 2592x1936",
+      "sha256": "8e049fb5462a698de8bd620dceafb223232679f26877796ecfa5d633a8ef9029",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575385086/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575385086.json"
+    },
+    {
+      "file": "media/kitchen.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "7f08e14166bbddeef489e67fb645320702c152fa7a9e9c40b6f357ccdc97e3be",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5574837023/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5574837023.json"
+    },
+    {
+      "file": "media/living-dining.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "88b860deab58da7a4979c6149292ee085e4e1b20c5e128ed6a4f39e7f2b73668",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575424906/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575424906.json"
+    },
+    {
+      "file": "media/living-room-2.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "7359bf21682e9e9e97cd6e980734a2fc7e47ec6338627ef67ade964bc57296f1",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5574842647/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5574842647.json"
+    },
+    {
+      "file": "media/living-room.jpg",
+      "provenance": "flickr-miamism",
+      "clearance": "miamism's own Flickr uploads (flickr.com/photos/23245739@N02), each under the Creative Commons Attribution licence its row names and its evidence records — redistribution and modification permitted, commercially included, with the credit the row carries",
+      "from": "miamism's Flickr album \"Biscayne Heights Home\" (https://www.flickr.com/photos/miamism/albums/72157626389596314), photo \"Biscayne Heights - under contract\" taken 2011-03-29, original 2592x1936",
+      "sha256": "af5eb3c567540eb0b3af8c0e2a002fdc1cdc4778abf06250a9050e9be731d691",
+      "author": "Ines Hegedus-Garcia, miamism",
+      "source_url": "https://www.flickr.com/photos/miamism/5575428140/",
+      "license": "CC-BY-2.0",
+      "modified": "resized from 2592x1936 to 2048x1530, metadata stripped",
+      "evidence": "evidence/flickr-5575428140.json"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+/* Mapbox GL JS's own stylesheet, demoted into `components` so this file's unlayered rules
+ * override it. The `layer()` is why it is imported here: a module's CSS import cannot carry one. */
+@import "mapbox-gl/dist/mapbox-gl.css" layer(components);
+
+/* css-reason: Mapbox injects control chrome as a sibling of Marker nodes. POI
+   pins set z-index 10/40 on the marker element itself, so that
+   library-generated node needs an explicit z-index above the pins. */
+.neighborhood-map .mapboxgl-control-container {
+  z-index: 40;
+}
+
+/* css-reason: the map keeps Mapbox's cooperative gestures (one finger and a
+   plain wheel scroll the page) without the "use two fingers" / "use ⌘ + scroll"
+   hint overlay Mapbox flashes over the map for them. */
+.neighborhood-map .mapboxgl-scroll-zoom-blocker,
+.neighborhood-map .mapboxgl-touch-pan-blocker {
+  display: none;
+}
+
+/* css-reason: Mapbox requires visible attribution. Compact mode hides it behind
+   an info button; keep the legal line expanded and pinned to the map bottom. */
+.neighborhood-map .mapboxgl-ctrl-bottom-right {
+  right: 0;
+  bottom: 0;
+}
+
+.neighborhood-map .mapboxgl-ctrl-attrib {
+  margin: 0;
+}
+
+.neighborhood-map .mapboxgl-ctrl-attrib.mapboxgl-compact .mapboxgl-ctrl-attrib-inner {
+  display: inline;
+}
+
+.neighborhood-map .mapboxgl-ctrl-attrib.mapboxgl-compact .mapboxgl-ctrl-attrib-button {
+  display: none;
+}
+
+/* css-reason: the mobile category viewport bleeds to the section edges, while
+   its native horizontal scrollbar stays aligned to the content rail (the track's
+   px-3 / bp390:px-4 / md:px-5, below `lg`). */
+@media (max-width: 1023px) {
+  .neighborhood-category-carousel::-webkit-scrollbar-track {
+    margin-inline: 0.75rem;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 767px) {
+  .neighborhood-category-carousel::-webkit-scrollbar-track {
+    margin-inline: 1rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .neighborhood-category-carousel::-webkit-scrollbar-track {
+    margin-inline: 1.25rem;
+  }
+}

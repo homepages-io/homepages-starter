@@ -1,0 +1,363 @@
+{
+  "instances": [
+    {
+      "instance_id": "cover-1",
+      "slots": {
+        "headline": "A furnished top-floor studio with a Juliet balcony in downtown Royal Oak",
+        "hero_image": {
+          "url": "media/exterior-front.jpg",
+          "name": "exterior-front.jpg",
+          "alt": null,
+          "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. The canopy, the sign panel, a sign on the shop door and a placard in one upper window are blurred and unreadable. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+          "width": 2048,
+          "height": 1371,
+          "original": {
+            "width": 2048,
+            "height": 1371
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "vision-1",
+      "slots": {
+        "statement_block": {
+          "statement": "Unit 406 is a furnished studio for a renter who wants downtown Royal Oak outside the door and a vintage brick building to come home to.",
+          "statement_more": "Three French doors open onto a Juliet balcony beside a pier of original brick, and the kitchen's granite peninsula seats two. Main Street's restaurants and the farmers market are a short walk away."
+        }
+      }
+    },
+    {
+      "instance_id": "unit-1",
+      "slots": {
+        "floor_plan": {
+          "url": "media/plan-studio.png",
+          "name": "plan-studio.png",
+          "alt": null,
+          "account": null,
+          "width": 2360,
+          "height": 1640,
+          "original": {
+            "width": 2360,
+            "height": 1640
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "description_block": {
+          "description": "An open studio with the kitchen and its two-stool peninsula by the front door, and a bath with a shower beside it.",
+          "description_more": "The sitting area and the queen bed share the far end of the room, between the French doors and a corner window."
+        }
+      }
+    },
+    {
+      "instance_id": "photo-1",
+      "variant": "clean",
+      "slots": {
+        "photo": {
+          "url": "media/living-room.jpg",
+          "name": "living-room.jpg",
+          "alt": null,
+          "account": "A photograph of a furnished living area in an apartment, taken indoors in daylight. A dark grey tufted sofa on wooden feet stands against a pale wall, holding black-and-white striped and multicoloured dot-print cushions. A green slipcovered tub armchair sits on a yellow and white patterned rug in front of three black-framed glass doors with blinds under a transom, the light behind them bright. A white paper floor lamp and a black cast-iron radiator stand in the corner beside a narrow section of exposed brick. The floor is dark wood-look planks. A wide landscape shot at a low angle; no people are present.",
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "gallery-1",
+      "slots": {
+        "photo_main": {
+          "url": "media/living-room-wide.jpg",
+          "name": "living-room-wide.jpg",
+          "alt": null,
+          "account": "A photograph of a furnished studio apartment, taken indoors in daylight from behind the kitchen peninsula, with low sunlight falling across the floor. The far wall has three black-framed glass doors with blinds under a transom, set between sections of exposed ribbed clay tile and brick, and a double-hung window with blinds to their right. A dark grey tufted sofa with patterned cushions stands on the left with a black cast-iron radiator behind it; a green slipcovered armchair and two white paper floor lamps stand by the doors, and a yellow and white patterned rug lies in the middle of the floor. On the right a bed with a black and white medallion-print cover stands against the brick beneath the window, under a ceiling fan. The speckled stone peninsula top with placemats and a jar of colourful sweets fills the foreground. A wide landscape shot; no people are present.",
+          "width": 2048,
+          "height": 1536,
+          "original": {
+            "width": 2048,
+            "height": 1536
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_left": {
+          "url": "media/kitchen.jpg",
+          "name": "kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight with the pendant lights on. Against a yellow wall are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and green and white towels, a red microwave with salt and pepper shakers on it, and a black refrigerator. A peninsula with a dark base and a speckled stone top holds a black coffee maker with coffee filters, a stainless steel sink, a floral cutting board, a paper-towel holder and a glass jar of colourful sweets; two red metal stools stand at its end. A dark panelled door is at the left edge, and a white paper floor lamp and a wooden side table with a yellow lamp stand at the right. A wide landscape shot from beside the peninsula; no people are present.",
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "photo_right": {
+          "url": "media/sleeping-area.jpg",
+          "name": "sleeping-area.jpg",
+          "alt": null,
+          "account": "A photograph of a furnished studio apartment, taken indoors on an overcast day. A bed with a black and white medallion-print cover, matching shams and a black accent pillow stands on the right against a wall of exposed ribbed clay tile and brick, beneath a double-hung window with blinds. Three black-framed glass doors with blinds under a transom are in the middle of the far wall. On the left, a dark grey tufted sofa with patterned cushions stands against a pale wall, with a green slipcovered armchair, a white paper floor lamp and a black radiator beside it and a yellow and white patterned rug before it. The floor is dark wood-look planks. A wide landscape shot from a corner; no people are present.",
+          "width": 2048,
+          "height": 1365,
+          "original": {
+            "width": 2048,
+            "height": 1365
+          },
+          "crop": null,
+          "mobile": null
+        }
+      }
+    },
+    {
+      "instance_id": "amenities-1",
+      "slots": {
+        "title": "Learn more about the apartment",
+        "feature_1": {
+          "image": {
+            "url": "media/balcony-doors.jpg",
+            "name": "balcony-doors.jpg",
+            "alt": null,
+            "account": "A photograph of the window wall of a furnished studio apartment, taken indoors in daylight with sun coming through. Three black-framed glass doors with blinds sit under a transom between sections of exposed ribbed clay tile and brick, looking out over low rooftops. A dark grey tufted sofa with patterned cushions, still carrying white tags, stands against a pale grey wall on the left, a black cast-iron radiator behind it. A green slipcovered armchair, two white paper floor lamps and a yellow and white patterned rug sit in front of the doors, and the corner of a bed with a black and white medallion-print cover fills the right foreground. A landscape shot from beside the bed; no people are present.",
+            "width": 2048,
+            "height": 1536,
+            "original": {
+              "width": 2048,
+              "height": 1536
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Juliet Balcony",
+          "blurb": "Three French doors"
+        },
+        "feature_2": {
+          "image": {
+            "url": "media/kitchen-stools.jpg",
+            "name": "kitchen-stools.jpg",
+            "alt": null,
+            "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight. Two red metal stools stand at a peninsula with a dark base and a speckled stone top holding two placemats, a paper-towel holder, a stainless steel sink, two glass jars of colourful sweets and a small remote. Behind it, against a yellow wall, are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and towels, a red microwave with a red coffee maker on it, and a black refrigerator, under two metal pendant lights. A dark panelled door stands at the left and a black bin beside the peninsula. A portrait shot straight on at eye level; no people are present.",
+            "width": 1536,
+            "height": 2048,
+            "original": {
+              "width": 1536,
+              "height": 2048
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Kitchen",
+          "blurb": "Granite peninsula"
+        },
+        "feature_3": {
+          "image": {
+            "url": "media/sleeping-area-window.jpg",
+            "name": "sleeping-area-window.jpg",
+            "alt": null,
+            "account": "A photograph of the sleeping corner of a furnished studio apartment, taken indoors in daylight with sunlight on the floor. A bed with a black and white medallion-print cover, matching shams and a black accent pillow stands against a pale wall, with a black radiator behind its head. Behind it, a section of exposed ribbed clay tile and brick holds a double-hung window with blinds and trees outside, and a black-framed glass door with blinds under a transom stands to the left. A ceiling fan hangs overhead. A yellow and white patterned rug and the edge of a speckled stone counter with a placemat fill the foreground. A portrait shot; no people are present.",
+            "width": 1536,
+            "height": 2048,
+            "original": {
+              "width": 1536,
+              "height": 2048
+            },
+            "crop": null,
+            "mobile": null
+          },
+          "name": "Exposed Brick",
+          "blurb": "Original brick piers"
+        },
+        "perks": [
+          "Fully furnished, queen bed included",
+          "Dishwasher and full-size range",
+          "Tiled shower in the bath",
+          "Marble-stepped vintage lobby"
+        ]
+      }
+    },
+    {
+      "instance_id": "neighborhood-1",
+      "slots": {
+        "title": "Your leasing agent's favorite places nearby",
+        "schools": {
+          "pois": [
+            {
+              "id": "poi_ChIJ021p6FzPJIgRq-eJTxOJAzQ",
+              "place_id": "ChIJ021p6FzPJIgRq-eJTxOJAzQ",
+              "name": "Royal Oak Middle School",
+              "address": "709 N Washington Ave, Royal Oak, MI 48067, USA",
+              "lat": 42.494614899999995,
+              "lng": -83.14826339999999,
+              "distance_m": 1012,
+              "type_label": "School",
+              "website_uri": "http://www.royaloakschools.org/",
+              "google_maps_uri": "https://maps.google.com/?cid=3747990030934206379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 3024,
+                "height": 2570,
+                "attribution": "Tony S"
+              }
+            },
+            {
+              "id": "poi_ChIJd0ViBaLPJIgRs1FRvRROR8Y",
+              "place_id": "ChIJd0ViBaLPJIgRs1FRvRROR8Y",
+              "name": "Oakland Elementary School",
+              "address": "2415 Brockton Ave, Royal Oak, MI 48067, USA",
+              "lat": 42.4810139,
+              "lng": -83.1157222,
+              "distance_m": 2592,
+              "type_label": "Elementary School",
+              "website_uri": "https://oakland.royaloakschools.org/",
+              "google_maps_uri": "https://maps.google.com/?cid=14287474193838723507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 3024,
+                "height": 4032,
+                "attribution": "THE JERM"
+              }
+            }
+          ],
+          "blurb": "Royal Oak schools a short walk from home."
+        },
+        "transportation": {
+          "pois": [
+            {
+              "id": "poi_ChIJ6zHh30PPJIgRumj3GDrfX1s",
+              "place_id": "ChIJ6zHh30PPJIgRumj3GDrfX1s",
+              "name": "Royal Oak",
+              "address": "202 South Sherman Drive, Royal Oak, MI 48069, USA",
+              "lat": 42.48844,
+              "lng": -83.14701000000001,
+              "distance_m": 318,
+              "rating": 3,
+              "review_count": 55,
+              "type_label": "Train Station",
+              "website_uri": "https://www.amtrak.com/servlet/ContentServer?pagename=am/am2Station/Station_Page&code=ROY",
+              "google_maps_uri": "https://maps.google.com/?cid=6584226620858919098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4800,
+                "height": 3492,
+                "attribution": "Aaron B"
+              }
+            },
+            {
+              "id": "poi_ChIJ8Quf4EPPJIgRJItBA0KMbXo",
+              "place_id": "ChIJ8Quf4EPPJIgRJItBA0KMbXo",
+              "name": "Royal Oak Transit Center",
+              "address": "Royal Oak, MI 48067, USA",
+              "lat": 42.488516,
+              "lng": -83.14748999999999,
+              "distance_m": 332,
+              "rating": 3.7,
+              "review_count": 14,
+              "type_label": "Bus stop",
+              "google_maps_uri": "https://maps.google.com/?cid=8821861460239026980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 4032,
+                "height": 2268,
+                "attribution": "Jacque Steudtel"
+              }
+            }
+          ],
+          "blurb": "Amtrak and the transit center around the corner."
+        },
+        "healthcare": {
+          "pois": [
+            {
+              "id": "poi_ChIJ-W9UlmfGJIgRxyazV7wyNxs",
+              "place_id": "ChIJ-W9UlmfGJIgRxyazV7wyNxs",
+              "name": "Corewell Health William Beaumont University Hospital",
+              "address": "3601 W 13 Mile Rd, Royal Oak, MI 48073, USA",
+              "lat": 42.5144324,
+              "lng": -83.19273729999999,
+              "distance_m": 4952,
+              "rating": 2.7,
+              "review_count": 1940,
+              "type_label": "Hospital",
+              "website_uri": "https://corewellhealth.org/locations/LOC0000193218/corewell-health-william-beaumont-university-hospital?utm_source=GoogleBusiness&utm_content=Homepage",
+              "google_maps_uri": "https://maps.google.com/?cid=1961091947249739463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 1080,
+                "height": 606,
+                "attribution": "Corewell Health William Beaumont University Hospital"
+              }
+            },
+            {
+              "id": "poi_ChIJgT0rpxXPJIgRmX0_hdUf4z0",
+              "place_id": "ChIJgT0rpxXPJIgRmX0_hdUf4z0",
+              "name": "Corewell Health Urgent Care - Downtown Royal Oak",
+              "address": "309 E 11 Mile Rd, Royal Oak, MI 48067, USA",
+              "lat": 42.4902386,
+              "lng": -83.14165930000001,
+              "distance_m": 663,
+              "rating": 4.5,
+              "review_count": 2514,
+              "type_label": "Medical Clinic",
+              "website_uri": "https://www.corewellhealthurgentcarese.com/locations/downtown-royal-oak-mi?location=0218&utm_source=gmb&utm_medium=local&utm_content=clinic_link_0218",
+              "google_maps_uri": "https://maps.google.com/?cid=4459443057950948761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+              "photo": {
+                "width": 1080,
+                "height": 608,
+                "attribution": "Corewell Health Urgent Care - Downtown Royal Oak"
+              }
+            }
+          ],
+          "blurb": "Urgent care a few blocks away downtown."
+        }
+      }
+    },
+    {
+      "instance_id": "tour-1",
+      "slots": {
+        "backdrop": {
+          "url": "media/living-from-kitchen.jpg",
+          "name": "living-from-kitchen.jpg",
+          "alt": null,
+          "account": "A photograph of a furnished studio apartment's living area, taken indoors in bright daylight from behind the kitchen peninsula. The peninsula in the foreground has a speckled stone top with a stainless steel sink, two placemats, a paper-towel holder and a glass jar of colourful sweets, with a black bin below it. Beyond, a dark grey tufted sofa with black-and-white and multicoloured cushions stands against a pale wall, a black cast-iron radiator and a white paper floor lamp behind it. A green slipcovered armchair and a second paper floor lamp stand before three black-framed glass doors with blinds under a transom, beside a narrow section of exposed brick. A yellow and white patterned rug lies on the dark wood-look floor. A landscape shot; no people are present.",
+          "width": 2048,
+          "height": 1536,
+          "original": {
+            "width": 2048,
+            "height": 1536
+          },
+          "crop": null,
+          "mobile": null
+        },
+        "headline": "Step inside from anywhere"
+      }
+    },
+    {
+      "instance_id": "agent-1",
+      "variant": "split",
+      "slots": {
+        "quote": "I show furnished units the week they come open and answer every question the same day."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    },
+    {
+      "instance_id": "cta-1",
+      "variant": "button",
+      "slots": {
+        "headline": "Ready to live in downtown Royal Oak?",
+        "subline": "Every photo, the floor plan, a video walkthrough and a 3D tour in one place."
+      },
+      "display_overrides": {
+        "variant": true
+      }
+    }
+  ]
+}

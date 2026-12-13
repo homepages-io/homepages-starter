@@ -1,0 +1,43 @@
+/* css-reason: native progress pseudo-elements have no author-owned DOM. */
+.gallery-progress {
+  display: block;
+  appearance: none;
+  border: 0;
+  background: var(--color-divider);
+}
+
+.gallery-progress::-webkit-progress-bar {
+  background: var(--color-divider);
+}
+
+.gallery-progress::-webkit-progress-value {
+  background: var(--color-ink);
+  transition: width 200ms ease;
+}
+
+.gallery-progress::-moz-progress-bar {
+  background: var(--color-ink);
+  transition: width 200ms ease;
+}
+
+/* css-reason: object-contain paints a smaller box than the stage. Caption, description
+   and the bottom shadow must wrap to that painted box, not the stage. cqh/cqw resolve
+   against this size container so the frame shrinks to the image's used size. */
+.gallery-viewer-media {
+  container-type: size;
+}
+
+.gallery-viewer-frame {
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.gallery-viewer-frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100cqw;
+  max-height: 100cqh;
+}

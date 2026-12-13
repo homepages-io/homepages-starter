@@ -1,0 +1,576 @@
+{
+  "listing_intent": "for_rent",
+  "description": "A furnished top-floor studio in a vintage brick building at Sixth and Washington in downtown Royal Oak. Three tall French doors open onto a Juliet balcony over West Sixth Street, beside a pier of the original brick and a corner window over the bed. The kitchen is open to the room, with a granite peninsula, two stools, a dishwasher and a full-size range and refrigerator. The sofa, armchair, rug and queen bed stay, and the bath has a tiled shower. Main Street's restaurants and the farmers market are a short walk.",
+  "address": {
+    "street": "318 West Sixth Street",
+    "unit": "406",
+    "city": "Royal Oak",
+    "state": "MI",
+    "postal": "48067",
+    "latitude": 42.485584,
+    "longitude": -83.146715
+  },
+  "uploads": [
+    {
+      "id": "exterior-front",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:00.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/exterior-front.jpg",
+        "name": "exterior-front.jpg",
+        "alt": null,
+        "account": "A photograph of the street front of a four-storey brick apartment building, taken outdoors in bright daylight under a clear blue sky. The upper three floors are red brick with stone-trimmed windows; grey panelled bays frame pairs of black-framed French doors, each behind a glass rail with a green top rail. The ground floor is pale stone and darker brick, with a glass entrance door under a metal canopy, a long yellow sign panel and, at the right end, a shopfront of tall glass windows. Two cars are parked at the curb on the left; a streetlight, a green metal box and a red fire hydrant stand on the sidewalk, and a no-parking sign stands near the entrance. The canopy, the sign panel, a sign on the shop door and a placard in one upper window are blurred and unreadable. A wide landscape shot from across the street at a slight angle, the whole building filling the frame.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "lobby",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:01.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/lobby.jpg",
+        "name": "lobby.jpg",
+        "alt": null,
+        "account": "A photograph of a building's entrance lobby, taken indoors in daylight. A short flight of pinkish marble steps rises beside a handrail of wood panels framing glass, and a stair with dark balusters continues up through an arched opening behind. The right-hand wall is exposed ribbed tan clay tile patched with red brick, lit by a caged wall lamp; two framed panels hung on it are blurred. A corrugated metal wainscot runs beneath the wall above a marble base, and the floor is small square tiles in earthy tones with occasional blue insets. A veined stone column stands out of focus in the left foreground, and a small glass side table holds a lamp, with a blurred object beneath it. A landscape shot at eye level, empty of people.",
+        "width": 2048,
+        "height": 1371,
+        "original": {
+          "width": 2048,
+          "height": 1371
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-entry",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:02.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-entry.jpg",
+        "name": "kitchen-entry.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight from the living area. A dark panelled door stands on the left beside a short white half-wall. Against a yellow wall are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and a green towel, a red microwave with a coffee maker on top, and a black refrigerator. A peninsula with a dark base and a speckled stone top holds a stainless steel sink, two placemats and two glass jars of colourful sweets, with two red metal stools in front and a black bin at its end. A white wall-mounted air-conditioning unit hangs at the upper right, and the corner of a dark grey tufted sofa with patterned cushions and the edge of a yellow and white patterned rug fill the foreground. A portrait shot at eye level; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-galley",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:03.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-galley.jpg",
+        "name": "kitchen-galley.jpg",
+        "alt": null,
+        "account": "A photograph of the narrow walkway of a furnished apartment's kitchen, taken indoors in daylight. On the left are a white half-wall with a light switch, a black range with towels on its handle, a red microwave with a coffee maker and coffee filters on it, and a black refrigerator under white upper cabinets and a black range hood. On the right, a peninsula with a dark base and a speckled stone top holds a stainless steel sink, two placemats, a paper-towel holder and a glass jar of colourful sweets, with a cabinet and a black dishwasher beneath it, under two metal pendant lights; a black bin stands at its end. A green mat lies on the dark wood-look floor between them. A portrait shot looking down the walkway; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:04.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen.jpg",
+        "name": "kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight with the pendant lights on. Against a yellow wall are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and green and white towels, a red microwave with salt and pepper shakers on it, and a black refrigerator. A peninsula with a dark base and a speckled stone top holds a black coffee maker with coffee filters, a stainless steel sink, a floral cutting board, a paper-towel holder and a glass jar of colourful sweets; two red metal stools stand at its end. A dark panelled door is at the left edge, and a white paper floor lamp and a wooden side table with a yellow lamp stand at the right. A wide landscape shot from beside the peninsula; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-stools",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:05.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-stools.jpg",
+        "name": "kitchen-stools.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight. Two red metal stools stand at a peninsula with a dark base and a speckled stone top holding two placemats, a paper-towel holder, a stainless steel sink, two glass jars of colourful sweets and a small remote. Behind it, against a yellow wall, are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and towels, a red microwave with a red coffee maker on it, and a black refrigerator, under two metal pendant lights. A dark panelled door stands at the left and a black bin beside the peninsula. A portrait shot straight on at eye level; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-peninsula",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:06.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-peninsula.jpg",
+        "name": "kitchen-peninsula.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished studio apartment, taken indoors in daylight from the kitchen. A peninsula with a dark base, a dishwasher and a speckled stone top holding a stainless steel sink, a floral cutting board, a black coffee maker and a paper-towel holder fills the left foreground under two lit metal pendant lights and a white wall-mounted air-conditioning unit; a red stool stands at its end. Across the room are a dark grey tufted sofa with patterned cushions, a green slipcovered armchair, two white paper floor lamps and a yellow and white patterned rug. The far wall holds three black-framed glass doors with blinds under a transom between sections of exposed brick, and the foot of a bed with a black and white medallion-print cover shows at the right edge. The floor is dark wood-look planks. A wide landscape shot; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-from-kitchen",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:07.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-from-kitchen.jpg",
+        "name": "living-from-kitchen.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished studio apartment's living area, taken indoors in bright daylight from behind the kitchen peninsula. The peninsula in the foreground has a speckled stone top with a stainless steel sink, two placemats, a paper-towel holder and a glass jar of colourful sweets, with a black bin below it. Beyond, a dark grey tufted sofa with black-and-white and multicoloured cushions stands against a pale wall, a black cast-iron radiator and a white paper floor lamp behind it. A green slipcovered armchair and a second paper floor lamp stand before three black-framed glass doors with blinds under a transom, beside a narrow section of exposed brick. A yellow and white patterned rug lies on the dark wood-look floor. A landscape shot; no people are present.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:08.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room.jpg",
+        "name": "living-room.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished living area in an apartment, taken indoors in daylight. A dark grey tufted sofa on wooden feet stands against a pale wall, holding black-and-white striped and multicoloured dot-print cushions. A green slipcovered tub armchair sits on a yellow and white patterned rug in front of three black-framed glass doors with blinds under a transom, the light behind them bright. A white paper floor lamp and a black cast-iron radiator stand in the corner beside a narrow section of exposed brick. The floor is dark wood-look planks. A wide landscape shot at a low angle; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "living-room-wide",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:09.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/living-room-wide.jpg",
+        "name": "living-room-wide.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished studio apartment, taken indoors in daylight from behind the kitchen peninsula, with low sunlight falling across the floor. The far wall has three black-framed glass doors with blinds under a transom, set between sections of exposed ribbed clay tile and brick, and a double-hung window with blinds to their right. A dark grey tufted sofa with patterned cushions stands on the left with a black cast-iron radiator behind it; a green slipcovered armchair and two white paper floor lamps stand by the doors, and a yellow and white patterned rug lies in the middle of the floor. On the right a bed with a black and white medallion-print cover stands against the brick beneath the window, under a ceiling fan. The speckled stone peninsula top with placemats and a jar of colourful sweets fills the foreground. A wide landscape shot; no people are present.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "sofa",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:10.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/sofa.jpg",
+        "name": "sofa.jpg",
+        "alt": null,
+        "account": "A detail photograph of a dark grey tufted fabric sofa, taken indoors in soft daylight. A long multicoloured cushion printed with large circles and a black-and-white striped cushion sit at the near end, and a matching pair sits at the far end. A black cast-iron radiator and a section of exposed brick show at the right edge, against a pale grey wall. A low landscape shot along the seat; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "balcony-doors",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:11.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/balcony-doors.jpg",
+        "name": "balcony-doors.jpg",
+        "alt": null,
+        "account": "A photograph of the window wall of a furnished studio apartment, taken indoors in daylight with sun coming through. Three black-framed glass doors with blinds sit under a transom between sections of exposed ribbed clay tile and brick, looking out over low rooftops. A dark grey tufted sofa with patterned cushions, still carrying white tags, stands against a pale grey wall on the left, a black cast-iron radiator behind it. A green slipcovered armchair, two white paper floor lamps and a yellow and white patterned rug sit in front of the doors, and the corner of a bed with a black and white medallion-print cover fills the right foreground. A landscape shot from beside the bed; no people are present.",
+        "width": 2048,
+        "height": 1536,
+        "original": {
+          "width": 2048,
+          "height": 1536
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "sleeping-area",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:12.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/sleeping-area.jpg",
+        "name": "sleeping-area.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished studio apartment, taken indoors on an overcast day. A bed with a black and white medallion-print cover, matching shams and a black accent pillow stands on the right against a wall of exposed ribbed clay tile and brick, beneath a double-hung window with blinds. Three black-framed glass doors with blinds under a transom are in the middle of the far wall. On the left, a dark grey tufted sofa with patterned cushions stands against a pale wall, with a green slipcovered armchair, a white paper floor lamp and a black radiator beside it and a yellow and white patterned rug before it. The floor is dark wood-look planks. A wide landscape shot from a corner; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "sleeping-area-window",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:13.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/sleeping-area-window.jpg",
+        "name": "sleeping-area-window.jpg",
+        "alt": null,
+        "account": "A photograph of the sleeping corner of a furnished studio apartment, taken indoors in daylight with sunlight on the floor. A bed with a black and white medallion-print cover, matching shams and a black accent pillow stands against a pale wall, with a black radiator behind its head. Behind it, a section of exposed ribbed clay tile and brick holds a double-hung window with blinds and trees outside, and a black-framed glass door with blinds under a transom stands to the left. A ceiling fan hangs overhead. A yellow and white patterned rug and the edge of a speckled stone counter with a placemat fill the foreground. A portrait shot; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "kitchen-from-living",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:14.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/kitchen-from-living.jpg",
+        "name": "kitchen-from-living.jpg",
+        "alt": null,
+        "account": "A photograph of a furnished apartment's kitchen, taken indoors in daylight from the living area. Against a yellow wall are white upper cabinets over a black range hood, a black electric range with a turquoise kettle and green and white towels, a red microwave with a coffee maker and coffee filters on it, and a black refrigerator. A peninsula with a dark base and a speckled stone top holds two placemats, a stainless steel sink, a paper-towel holder and two glass jars of colourful sweets, under two metal pendant lights; two red metal stools stand in front and a black bin at its end. A white half-wall stands at the left and a wall-mounted air-conditioning unit at the upper right; the corner of a yellow and white patterned rug shows at the bottom right. A portrait shot at eye level; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath-doorway",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:15.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath-doorway.jpg",
+        "name": "bath-doorway.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom seen through its open door, taken indoors under the lights over the mirror. Yellow-green walls surround a white toilet below a toilet-paper holder, and a pipe wrapped in white insulation runs up the corner. A wall-mounted white sink and a frameless mirror with two lights above it are at the right edge. The floor is large dark tiles with small white square tiles at the wall base, and a turquoise bath mat lies in front. A portrait shot from the doorway, the door's edge and knob at the left; no people are present.",
+        "width": 1536,
+        "height": 2048,
+        "original": {
+          "width": 1536,
+          "height": 2048
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "bath",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:16.000Z",
+      "mime": "image/jpeg",
+      "value": {
+        "url": "media/bath.jpg",
+        "name": "bath.jpg",
+        "alt": null,
+        "account": "A photograph of a small bathroom, taken indoors under artificial light. Yellow-green walls hold a toilet-paper holder above a white toilet, and a pipe wrapped in white insulation runs up the corner. A white sink with brushed-nickel faucets is mounted on the wall with its pipes exposed below, under a wide frameless mirror that reflects a shower curtain printed with black wavy lines and a dark door. The floor is large dark tiles with small white square tiles at the wall base, and a turquoise bath mat lies in front of the toilet. A landscape shot from the open doorway, the door's knob at the left; no people are present.",
+        "width": 2048,
+        "height": 1365,
+        "original": {
+          "width": 2048,
+          "height": 1365
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "plan-studio",
+      "kind": "image",
+      "added_at": "2026-01-01T00:00:17.000Z",
+      "mime": "image/png",
+      "value": {
+        "url": "media/plan-studio.png",
+        "name": "plan-studio.png",
+        "alt": null,
+        "account": null,
+        "width": 2360,
+        "height": 1640,
+        "original": {
+          "width": 2360,
+          "height": 1640
+        },
+        "crop": null,
+        "mobile": null
+      }
+    },
+    {
+      "id": "walkthrough",
+      "kind": "video",
+      "added_at": "2026-01-01T00:00:18.000Z",
+      "url": "https://vimeo.com/253164811",
+      "value": {
+        "url": "https://vimeo.com/253164811",
+        "name": "vimeo.com/253164811",
+        "alt": null,
+        "account": "A Vimeo video titled “1310 NW Naito”.",
+        "provider": "vimeo",
+        "width": null,
+        "height": null,
+        "duration_ms": 153000,
+        "captured_at": null,
+        "poster": {
+          "url": "https://i.vimeocdn.com/video/679981068-9b04d493a7ec843e1c76c0d5f9babbbd6c5b306d424d02da2d2941b5b3cb204e-d_640?region=us"
+        }
+      }
+    },
+    {
+      "id": "tour",
+      "kind": "tour",
+      "added_at": "2026-01-01T00:00:19.000Z",
+      "url": "https://my.matterport.com/show/?m=ogBwoSU76k3",
+      "value": {
+        "url": "https://my.matterport.com/show/?m=ogBwoSU76k3",
+        "name": "my.matterport.com/show/?m=ogBwoSU76k3",
+        "alt": null,
+        "account": null,
+        "provider": "matterport",
+        "scan_count": null,
+        "captured_at": null,
+        "poster": {
+          "url": "https://my.matterport.com/api/v2/player/models/ogBwoSU76k3/thumb/"
+        }
+      }
+    }
+  ],
+  "property_media": [
+    {
+      "media": "exterior-front"
+    },
+    {
+      "media": "lobby"
+    },
+    {
+      "media": "kitchen-entry"
+    },
+    {
+      "media": "kitchen-galley"
+    },
+    {
+      "media": "kitchen"
+    },
+    {
+      "media": "kitchen-stools"
+    },
+    {
+      "media": "kitchen-peninsula"
+    },
+    {
+      "media": "living-from-kitchen"
+    },
+    {
+      "media": "living-room"
+    },
+    {
+      "media": "living-room-wide"
+    },
+    {
+      "media": "sofa"
+    },
+    {
+      "media": "balcony-doors"
+    },
+    {
+      "media": "sleeping-area"
+    },
+    {
+      "media": "sleeping-area-window"
+    },
+    {
+      "media": "kitchen-from-living"
+    },
+    {
+      "media": "bath-doorway"
+    },
+    {
+      "media": "bath"
+    },
+    {
+      "media": "walkthrough"
+    },
+    {
+      "media": "tour"
+    }
+  ],
+  "floor_plans": [
+    {
+      "media": "plan-studio"
+    }
+  ],
+  "units": [
+    {
+      "id": "unit_406",
+      "label": "Unit 406",
+      "beds": 0,
+      "baths": 1,
+      "sqft": 460,
+      "price": "1250",
+      "floor_plans": [
+        {
+          "id": "plan-studio",
+          "image": {
+            "media": "plan-studio"
+          }
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "row_id": "aisyah-rahim"
+    }
+  ],
+  "comparables": [
+    {
+      "id": "comp-n-center",
+      "price": 1295,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 750,
+      "address": {
+        "street": "103 North Center Street",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.489894,
+        "longitude": -83.145574
+      }
+    },
+    {
+      "id": "comp-e-11-mile",
+      "price": 1090,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 800,
+      "address": {
+        "street": "609 East 11 Mile Road",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48067",
+        "latitude": 42.490047,
+        "longitude": -83.137799
+      }
+    },
+    {
+      "id": "comp-n-main",
+      "price": 1130,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 800,
+      "address": {
+        "street": "2019 North Main Street",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48073",
+        "latitude": 42.50677,
+        "longitude": -83.145111
+      }
+    },
+    {
+      "id": "comp-devon",
+      "price": 995,
+      "beds": 1,
+      "baths": 1,
+      "address": {
+        "street": "4005 Devon Road",
+        "city": "Royal Oak",
+        "state": "MI",
+        "postal": "48073",
+        "latitude": 42.523915,
+        "longitude": -83.166946
+      }
+    },
+    {
+      "id": "comp-e-lewiston",
+      "price": 1275,
+      "beds": 1,
+      "baths": 1,
+      "sqft": 680,
+      "address": {
+        "street": "590 East Lewiston Avenue",
+        "city": "Ferndale",
+        "state": "MI",
+        "postal": "48220",
+        "latitude": 42.464386,
+        "longitude": -83.129338
+      }
+    }
+  ]
+}

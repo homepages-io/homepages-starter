@@ -1,0 +1,15 @@
+/* css-reason: Slot.Image owns the visible editor selection frame. Only its inner
+   image is enlarged and translated for parallax, so selection stays within the crop. */
+.hero-parallax-image img {
+  top: 50%;
+  height: 115%;
+  transform: translateY(var(--hero-parallax-y, -50%));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-parallax-image img {
+    top: 0;
+    height: 100%;
+    transform: none;
+  }
+}
