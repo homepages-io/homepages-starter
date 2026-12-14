@@ -1,0 +1,469 @@
+{
+  "memos": {
+    "04851db5-4c3c-401d-af56-6bbbf6eb2e65": {
+      "holder": "org_contacts.julian-arce.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 667
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208267523
+    },
+    "0ad5e100-df3e-4fd4-a41b-66fa0dfd3e04": {
+      "holder": "org_contacts.maren-solberg.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208260249
+    },
+    "1c1ea457-a497-4946-84dd-636a625ee182": {
+      "holder": "org_contacts.maren-solberg.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a1254be6b58a5409bbc4213c22d45c171b94649c48d480da0cabdbcb46745974",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 715
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208260768
+    },
+    "2121dfa4-d3d5-4403-abec-237615c27d6a": {
+      "holder": "org_contacts.desmond-carrow.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d23dfb76a6ffcc811cb0680256be354d3c0bc2167bab4a8b8ac1edbb243b01d5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208270899
+    },
+    "2302aeb8-8c03-4e33-8ef0-7860df63ddbd": {
+      "holder": "org_contacts.leyla-haddad.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a7434ff4216dd3ef38709be5de21115057595313fc24d07d124061012e92c541",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208270289
+    },
+    "26ccf789-76b9-49ee-ac40-1786e110334b": {
+      "holder": "org_contacts.leyla-haddad.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "73940e6185b2c10dd8f7e43559e9745a608762f5b590fc177f01c02d0d186c0f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 731
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208281136
+    },
+    "2b7a417b-186a-4f2b-83ad-a6622acf0109": {
+      "holder": "org_contacts.desmond-carrow.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a5be5be050622d113fd20a97594f9fc896f5d3c643438aed5c09237659e5bbfd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 448
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208274641
+    },
+    "2de61731-78f3-443c-9778-989d0c997ca0": {
+      "holder": "org_contacts.leyla-haddad.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a5be5be050622d113fd20a97594f9fc896f5d3c643438aed5c09237659e5bbfd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 609
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208271682
+    },
+    "4b8620c8-26ab-4115-9ef0-549a9ffa7c83": {
+      "holder": "org_contacts.leyla-haddad.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "73940e6185b2c10dd8f7e43559e9745a608762f5b590fc177f01c02d0d186c0f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208268422
+    },
+    "514047bb-0733-4536-afa2-a707f599a084": {
+      "holder": "org_contacts.desmond-carrow.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a7434ff4216dd3ef38709be5de21115057595313fc24d07d124061012e92c541",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 716
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208276495
+    },
+    "66fc8590-622a-4dbc-87e2-dd99467d3456": {
+      "holder": "org_contacts.leyla-haddad.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a5be5be050622d113fd20a97594f9fc896f5d3c643438aed5c09237659e5bbfd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208268712
+    },
+    "6ece33e6-3b74-4334-9979-245be72f6d95": {
+      "holder": "org_contacts.maren-solberg.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208258095
+    },
+    "70332b4b-a77f-4172-8a29-f422163f72be": {
+      "holder": "org_contacts.julian-arce.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208263277
+    },
+    "74b3b1d5-4d50-4e80-9edc-f40fb865bcba": {
+      "holder": "org_contacts.owen-takeda.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "f376c5d2ef335b8c1b555d9cd101a9ffd0f5eb74676f9b08c6afc6e2b3f13347",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208264842
+    },
+    "88be313c-9cf6-4978-80a9-2d1fa9ce613b": {
+      "holder": "org_contacts.desmond-carrow.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d23dfb76a6ffcc811cb0680256be354d3c0bc2167bab4a8b8ac1edbb243b01d5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 446
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208286299
+    },
+    "8fd86d0d-7536-47ac-b765-a22d91285ca2": {
+      "holder": "org_contacts.leyla-haddad.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a7434ff4216dd3ef38709be5de21115057595313fc24d07d124061012e92c541",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 656
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208273328
+    },
+    "912c8268-070f-4fcd-b041-52990afe08f2": {
+      "holder": "org_contacts.desmond-carrow.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a7434ff4216dd3ef38709be5de21115057595313fc24d07d124061012e92c541",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208273601
+    },
+    "a7fcec09-d67a-4025-bd36-ced4b5cdb53a": {
+      "holder": "org_contacts.julian-arce.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "0190a869a7f30aae37a01f4244dd649c533ba86bd6b1dfdf059e5e8bc2e68ff9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 918
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208264570
+    },
+    "a963073b-6010-4f7f-939a-3d256b721fde": {
+      "holder": "org_contacts.julian-arce.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208264295
+    },
+    "acf5aed2-9405-43e4-af80-2c18e3f293ff": {
+      "holder": "org_contacts.maren-solberg.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a1254be6b58a5409bbc4213c22d45c171b94649c48d480da0cabdbcb46745974",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208257416
+    },
+    "b58d078e-2d96-49ab-8688-6512dc4b543a": {
+      "holder": "org_contacts.owen-takeda.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "f376c5d2ef335b8c1b555d9cd101a9ffd0f5eb74676f9b08c6afc6e2b3f13347",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 668
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208268255
+    },
+    "d219e56a-e400-4805-a670-bbf025d60157": {
+      "holder": "org_contacts.owen-takeda.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208266671
+    },
+    "d731f4d0-0596-407a-a73d-400976c0e239": {
+      "holder": "org_contacts.owen-takeda.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 453
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208270600
+    },
+    "eadef407-5861-4e34-b624-9e1aec259ef7": {
+      "holder": "org_contacts.maren-solberg.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 684
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208262999
+    },
+    "eb3b63f2-42c3-41bd-bb9f-5e60ce354c5b": {
+      "holder": "org_contacts.maren-solberg.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 629
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208264019
+    },
+    "eb7e43f5-2b58-4d56-b184-69c3a720d2f7": {
+      "holder": "org_contacts.desmond-carrow.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a5be5be050622d113fd20a97594f9fc896f5d3c643438aed5c09237659e5bbfd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208271957
+    },
+    "f645194d-e3b3-4c33-b51b-6b9e10fb74ef": {
+      "holder": "org_contacts.julian-arce.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 543
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208267795
+    },
+    "fa1220d5-5952-4e29-a47f-a17d734fe08b": {
+      "holder": "org_contacts.owen-takeda.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2081a8de8e0d7807e61717225e7ca2a3aeed7773f8b89ae24850cd62baf08163",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 568
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208269984
+    },
+    "fad5aff4-feb7-42a8-a6c4-a11591bbd342": {
+      "holder": "org_contacts.julian-arce.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "0190a869a7f30aae37a01f4244dd649c533ba86bd6b1dfdf059e5e8bc2e68ff9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208261060
+    },
+    "fe8ad6ce-6a9e-432e-aba6-32b315a50898": {
+      "holder": "org_contacts.owen-takeda.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "848907b4a4430d4c11a950bc3557b1a7b981af941fcd37f5947bd04a9bea0ac0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1040,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208267963
+    }
+  }
+}

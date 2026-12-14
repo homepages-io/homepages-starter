@@ -65,8 +65,8 @@ The uploaded walkthrough and its poster are from Jake Donahue's listing video
 ["11016 SW 61st"](https://commons.wikimedia.org/wiki/File:11016_SW_61st.webm) on Wikimedia
 Commons, under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/): the
 interior passage is cut out, the audio stripped, and the clip re-encoded to H.264.
-`walkthrough.mp4` and `walkthrough-poster.jpg` stay under CC BY-SA 3.0, and so does any
-adaptation of them.
+`walkthrough.mp4` stays under CC BY-SA 3.0, and so does any adaptation of it, a poster
+cut from it among them.
 
 Each file's own credit — its source page, the change made and the licence record captured
 at download — is its row in `sources.json` and its file under `evidence/`.

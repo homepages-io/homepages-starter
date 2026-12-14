@@ -1,0 +1,190 @@
+{
+  "memos": {
+    "15665de0-4911-42ee-8c51-9b48791ef563": {
+      "holder": "org_contacts.june-harada.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "00b01f6f4d859c90def76e2bcb3c09336dc142db15b36f001baee8321288fecc",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205883306
+    },
+    "2c824681-395f-45ee-8cd1-c6146f674cf4": {
+      "holder": "org_contacts.walt-brannock.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b4d5e99dfc571f310139ff94dd1e3b16e508b4deecc194ec77929a4b746f3a9d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205867134
+    },
+    "3ebb900f-800d-4d94-b21d-e645a5b70176": {
+      "holder": "org_contacts.walt-brannock.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a86a1d4381e9dd9447fafb701f9a5514bf9f8c7508872f4492865b26ae55ec74",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 621
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205872347
+    },
+    "46243cb5-aa13-442c-b5b7-321af8eda7fe": {
+      "holder": "org_contacts.walt-brannock.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a86a1d4381e9dd9447fafb701f9a5514bf9f8c7508872f4492865b26ae55ec74",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205864611
+    },
+    "505e2b9f-9497-4c4e-9c0b-1bcf74da2ae4": {
+      "holder": "org_contacts.walt-brannock.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b4d5e99dfc571f310139ff94dd1e3b16e508b4deecc194ec77929a4b746f3a9d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 398
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205876149
+    },
+    "51d05614-0f0e-4399-a899-87cbde00c637": {
+      "holder": "org_contacts.walt-brannock.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2d2cf964d255578cf54abb8edaeb8ab8eae1fc458459e597ea31cdd6e75eb612",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205868526
+    },
+    "627f7c9b-aa0f-4e5c-ad84-7e03ca52ae17": {
+      "holder": "org_contacts.june-harada.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "00b01f6f4d859c90def76e2bcb3c09336dc142db15b36f001baee8321288fecc",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 818
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205894777
+    },
+    "6302c156-7435-42f7-8a88-b4480625764c": {
+      "holder": "org_contacts.walt-brannock.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2d2cf964d255578cf54abb8edaeb8ab8eae1fc458459e597ea31cdd6e75eb612",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 490
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205878861
+    },
+    "a848f993-2a46-4248-8c3c-eb3136bf706c": {
+      "holder": "org_contacts.june-harada.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b4d5e99dfc571f310139ff94dd1e3b16e508b4deecc194ec77929a4b746f3a9d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205886265
+    },
+    "b6765dcf-5cdd-4b08-b39e-c574f0388559": {
+      "holder": "org_contacts.june-harada.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b4d5e99dfc571f310139ff94dd1e3b16e508b4deecc194ec77929a4b746f3a9d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 433
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205892761
+    },
+    "c4c17089-0a24-4ef1-9555-04af1e68d95b": {
+      "holder": "org_contacts.june-harada.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2d2cf964d255578cf54abb8edaeb8ab8eae1fc458459e597ea31cdd6e75eb612",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205889386
+    },
+    "df9bfd5b-2586-480a-9927-cb9ee52f3039": {
+      "holder": "org_contacts.june-harada.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2d2cf964d255578cf54abb8edaeb8ab8eae1fc458459e597ea31cdd6e75eb612",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 387
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205898971
+    }
+  }
+}

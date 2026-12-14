@@ -85,7 +85,8 @@ nearest advertised one-bedrooms, and an ad is taken down once its apartment is l
 
 ## Files
 
-- `property.json` — the property's facts, each file named by its path and each pick by its upload's id.
+- `property.json` — the property document: its facts, each file named by its path and each
+  pick by its upload's id (`{ "media": "<id>" }`).
 - `media/` — the files the property names.
 - `sources.json` — where each media file came from, the clearance it ships under and, for
   an openly licensed file, its credit.

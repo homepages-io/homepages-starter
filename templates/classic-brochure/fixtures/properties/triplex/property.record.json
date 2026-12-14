@@ -1,0 +1,1560 @@
+{
+  "marks": {
+    "comparables": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "contacts.graham-keough": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.a-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-kitchen-bar": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-kitchen-wide": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.a-living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-kitchen-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-kitchen-peninsula": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.b-kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.plan-unit-a": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-unit-b": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_documents.a-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-kitchen-bar": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-kitchen-wide": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.a-living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-kitchen-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-kitchen-peninsula": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.b-kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.fact-sheet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_documents.offering-summary": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_documents.plan-unit-a": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.plan-unit-b": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_documents.rent-roll": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-kitchen-bar": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-kitchen-wide": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.a-living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-kitchen-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-kitchen-peninsula": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.b-kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.plan-unit-a": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-unit-b": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.floor_plans.plan-unit-a": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.floor_plans.plan-unit-b": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.a-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-kitchen-bar": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-kitchen-wide": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.a-living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_a.photos.b-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-kitchen-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-kitchen-peninsula": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.b-kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_a.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.floor_plans.plan-unit-a": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.floor_plans.plan-unit-b": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.a-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-kitchen-bar": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-kitchen-wide": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.a-living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "units.unit_b.photos.b-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-bath-vanity": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-bedroom-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-kitchen-living": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-kitchen-peninsula": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.b-kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_b.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    }
+  },
+  "memos": {
+    "0b077232-e692-4934-abde-51467761ad73": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-kitchen-bar",
+      "inputHash": "v2:d3612adad62c3e56ae784131b1d94c7d99f4ce5e4038b899ea0962e5a856ca8c",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "0ba3af3d-da4a-44b8-a952-831516747971": {
+      "holder": "uploads.fact-sheet",
+      "bindingHash": "b92899cba15f260b7eeec456ec4296045a138981b48a93556ddeb7f2a246d6b7",
+      "element": "",
+      "inputHash": "3ccd1fbcb9956b6665d25e56bd2a006e55a330bbef359c1defda97560d5c74f5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "poster": "processed/page-rasters/fact-sheet/page-0.png"
+        }
+      },
+      "verb": "poster",
+      "decidedAt": 1797208156987
+    },
+    "0c019a15-39be-49b9-a39c-34909773810d": {
+      "holder": "uploads.b-kitchen-range",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "f53b8e7cc9fdc14d5627833163a9464e8859a400c9eddfbabee864dadab43c8e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1423
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208149341
+    },
+    "0e3ca4a5-a7da-491d-a482-c79a0a51a73d": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-bedroom-2",
+      "inputHash": "v2:332ac3ce948bf074e075ed8d72661d443e08aa0965168a816e4a489c326ea789",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "12fc83da-433a-4bda-9eb6-09a43a234bc0": {
+      "holder": "uploads.a-living",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "bd725277d56083495d7a57e37fc54aaf043e0024772f48fc91cbdb225f055eba",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1328,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208125721
+    },
+    "13ec417c-4c81-420e-a9be-dfc6306ec4fa": {
+      "holder": "uploads.b-bath",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "4f30bac320aff9917fc1724153e459c08d097f9c01070be933b00ce65109a036",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1361,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208148777
+    },
+    "13fd49b1-c3cf-4c76-9de9-8c73effbcc76": {
+      "holder": "uploads.a-bedroom-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "dca48e4eb04eed3bf07a5be249bc9d5d3c4d5e70a26373c8550b7f1d3b8e56ab",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1391
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208131825
+    },
+    "197aa137-8bab-4d62-af6f-8da4630fc8be": {
+      "holder": "uploads.b-kitchen-peninsula",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "dd7ab9130a0cb8389102dafb9e3a44ca03eaf91b3c8990cabcab6db61fa70b07",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1191
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208145940
+    },
+    "1b1f936e-33f1-47da-a618-2478289b2e6b": {
+      "holder": "uploads.b-bath",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "4f30bac320aff9917fc1724153e459c08d097f9c01070be933b00ce65109a036",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1217
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208152989
+    },
+    "1b2ce53e-3ca1-4db8-9642-e05329745dc4": {
+      "holder": "uploads.b-kitchen-living",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "144f8ec133a6476ecadf6e0518fa255ea557a76777c3a8c71e8d946251341aa4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1348,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208143864
+    },
+    "23767350-99ed-4d44-ba2d-f115988f6282": {
+      "holder": "uploads.a-bedroom-closet",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d5a807744ee17bff0f683266d35554f4856571f45110257bae15a2358214560a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 753
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208139356
+    },
+    "25e4241d-f70c-4f99-a191-1302783fe82c": {
+      "holder": "units.unit_c.floor_plans",
+      "bindingHash": "187d36f6e283d4be42592775b97ec7f92c49cd8ccb1a5e2d45c6539d783daaa3",
+      "element": "plan-unit-b",
+      "inputHash": "v2:7398abf77faa63acbbfb17257ebd5dcd6cd9665f82bc1126d4fe62e8a304e10a",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166185
+    },
+    "2ade6b5a-91d6-434a-81e4-9a26979aa061": {
+      "holder": "uploads.a-bath-vanity",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "92381b03a96240a95e3a37684212a5f95cb080ba929b0e57236afd8174f61ca7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1361
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208139779
+    },
+    "2c82e660-11ba-4bb6-b82c-6397575e30d3": {
+      "holder": "uploads.a-bath",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "1bd705c3a95c0a75af653451b99f2f4cfbf6b9c697670e22920e7e82a826172c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 998
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208140979
+    },
+    "3062c276-a05b-4df3-affa-6a72d8ad302b": {
+      "holder": "uploads.plan-unit-b",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "83726f9c296c0958c089beb00a307848ca4f6d50377871a7330f099cc66dc37b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1153
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208155529
+    },
+    "3068ba2b-b1d0-4850-890b-1fbe2ddc4d6a": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2fee8ce04cdacfb2274a26ac0623802ac36904566d651f6caa7c17f165552671",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2000,
+          "height": 1536
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208125535
+    },
+    "3241335a-0af7-46ff-8e13-f7b09737eacf": {
+      "holder": "uploads.b-kitchen-peninsula",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "dd7ab9130a0cb8389102dafb9e3a44ca03eaf91b3c8990cabcab6db61fa70b07",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1378
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208141198
+    },
+    "37c4c900-080b-48c5-a46c-ddc0dd8dcce0": {
+      "holder": "units.unit_c.floor_plans",
+      "bindingHash": "187d36f6e283d4be42592775b97ec7f92c49cd8ccb1a5e2d45c6539d783daaa3",
+      "element": "plan-unit-a",
+      "inputHash": "v2:b450c4cd6b699aa17d8aa69c29e7cb35bbd597f44888701cb713ac80d80347bb",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166185
+    },
+    "37da2962-103c-47d3-8a5d-4e4c732a1f47": {
+      "holder": "uploads.a-living-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "6afc1d3232cebdeff53ee6a1bec66f460ee2325269d937b69063cfb80247f979",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1331,
+          "height": 2047
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208125987
+    },
+    "3ac8fd84-b7c4-415e-934c-4bf108e2c232": {
+      "holder": "uploads.b-bedroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5fc492e0bb5ab7602f91eb116dc585a280b2915f89302e94f40aad46ed957841",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1069
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208150935
+    },
+    "3c1e984f-c9bd-4167-85a0-54caa7c8c38c": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-kitchen",
+      "inputHash": "v2:9c3b3cd0007d50ac26bc2b060c8ab4b6face5254226a43cbd5823403ce6e51c7",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "3cf59994-25f8-425a-8015-718371512cc8": {
+      "holder": "uploads.rent-roll",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "17aeacb97020c4cf5f313040960f358967909e0e108a5135757c9b9b5487fe2b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "page_count": 1
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208153282
+    },
+    "3d7c52b3-65d4-45a1-be57-2ed52897e3aa": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-living",
+      "inputHash": "v2:93d9bc1bdb35f2faec8e2b88520830d34650804ba813523f6f6989f1e9caef2a",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "3e7e00de-535b-48e2-95e6-bcdb5312a160": {
+      "holder": "uploads.a-kitchen-bar",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3fe44eb97a456ca9dce438ccb9bd917702577a2ac0e80134f392dc8c3c23ef17",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1340,
+          "height": 2047
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208126222
+    },
+    "474d3bef-8af3-47eb-b154-841a0436bf75": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-bedroom",
+      "inputHash": "v2:dc4d7649dbd02daf6d4b71920bb312da4bcf8ccd9b71fa3d46dfdd72821a1936",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "4c6bca3c-81bf-4a04-afa5-e7ab644271a3": {
+      "holder": "uploads.b-bedroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5fc492e0bb5ab7602f91eb116dc585a280b2915f89302e94f40aad46ed957841",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1286,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208144796
+    },
+    "4defd0be-de7d-4d48-8ac1-5504832bd18e": {
+      "holder": "uploads.b-bath-vanity",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "046c9b8279822ab4642d58edc12b4d590c37a49aed91b39d5cc8c270dc2501c6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1141
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208153518
+    },
+    "5194f929-20a6-4c20-a582-601f1d645959": {
+      "holder": "uploads.rent-roll",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "17aeacb97020c4cf5f313040960f358967909e0e108a5135757c9b9b5487fe2b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1576,
+          "parts": 1
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208158437
+    },
+    "55fb1af5-7c2d-4d6c-b6d6-88793ead1bce": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-bedroom-closet",
+      "inputHash": "v2:e9c7ce312da29c04b48d57558d2e2764944ea3e756084b75de5b6f65ad64fc4d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "57480bce-66d9-4b6b-bd5f-4020a4a1cb0f": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-bath",
+      "inputHash": "v2:2ea8e6837d9e440fb26ff12e2eed527b5fad76cb977f77c37f151d65eb4ffaf8",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "585ba3de-75a4-4e6f-a63b-9bb3919516bf": {
+      "holder": "uploads.a-kitchen-bar",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3fe44eb97a456ca9dce438ccb9bd917702577a2ac0e80134f392dc8c3c23ef17",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1276
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208130985
+    },
+    "5862b8d1-63b6-4b94-9ae3-0df9e177c083": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-bedroom-closet",
+      "inputHash": "v2:8152196dae89e1db7d6f7c7ea95deaf2dac777334fd242a593f7940f7f41b544",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "5b336fac-3313-4d7c-be09-960cc4c83a29": {
+      "holder": "uploads.offering-summary",
+      "bindingHash": "b92899cba15f260b7eeec456ec4296045a138981b48a93556ddeb7f2a246d6b7",
+      "element": "",
+      "inputHash": "11c38e744fe1604541afb6414fd47b7cd8ac1173d4a8a82469c80e71825e69d3",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "poster": "processed/page-rasters/offering-summary/page-0.png"
+        }
+      },
+      "verb": "poster",
+      "decidedAt": 1797208156420
+    },
+    "5ec72b19-54ab-4d79-9fac-0044f24ac9f5": {
+      "holder": "uploads.a-bedroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5c3103e2d97d97d64bfa6dd7cf28044cb1d10a03adfa96aec628208a90af7c39",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1058
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208139513
+    },
+    "6dabd880-1c95-4a2b-a0bc-3eb6a4f9463d": {
+      "holder": "uploads.offering-summary",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "dd0761f788e55a2123d444c62cef9c43653201c0214fc58909cd86f243b73149",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1723,
+          "parts": 1
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208160287
+    },
+    "735c2b4c-bf48-41ed-89b4-e8acf5448a25": {
+      "holder": "uploads.plan-unit-a",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3c128343120670d41f9dc291ce6c711fbe6361981a80a531c6ad55dd201dafac",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1065,
+          "height": 1386
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208150680
+    },
+    "75fe9bf8-ba0d-486d-8b7c-424a71530177": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-kitchen-living",
+      "inputHash": "v2:833b5633e18d11a45bec7c6798d27650f95f9e956e84adc805e81370412690e6",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "79863d79-289e-421b-8a39-37ed454c570c": {
+      "holder": "uploads.b-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3599972acecb1541a976fe1cced31ee96a16a888d29e75227185aea0cacbbf25",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1250
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208144316
+    },
+    "7a6f68bb-38da-48b6-b06d-36e227339614": {
+      "holder": "uploads.rent-roll",
+      "bindingHash": "b92899cba15f260b7eeec456ec4296045a138981b48a93556ddeb7f2a246d6b7",
+      "element": "",
+      "inputHash": "b41a135310719a83b7e8ddbac101e10303b978b85454675a2090da77286f418f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "poster": "processed/page-rasters/rent-roll/page-0.png"
+        }
+      },
+      "verb": "poster",
+      "decidedAt": 1797208154018
+    },
+    "813a2345-4f98-4a3c-b007-c1740d1e0be2": {
+      "holder": "uploads.a-kitchen-wide",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "61f0dec6d7376af64c06f30d0246df838f462bd02e0d0e2348981438017b4841",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1109
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208135219
+    },
+    "84428f3e-4ec9-41c1-8675-08a27d654277": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-bath-vanity",
+      "inputHash": "v2:27854ecbed043765c6c3d422e8e6a0b6847fcaea253032cb6bcf269275f10236",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "87531ef4-3b9f-4198-a7d9-d196927c8330": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-kitchen",
+      "inputHash": "v2:fc1174e2927746db26485e43fc3725b4a085665f271b2f51fc3e52f4c63a47a0",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "8b166abd-710b-45ef-a982-7116874035eb": {
+      "holder": "uploads.a-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3e3b735a3c094061c71b78ee80bc0e2eeeb4ed965253fe1093e538ca03a9e0b0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1341
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208130406
+    },
+    "8b1e51c5-b9f5-416c-b1ca-21bcf5961c2c": {
+      "holder": "uploads.b-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3599972acecb1541a976fe1cced31ee96a16a888d29e75227185aea0cacbbf25",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1393
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208140015
+    },
+    "9358a299-8cb9-4eb3-ac76-337f04f8bce9": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-kitchen-range",
+      "inputHash": "v2:9289a68d273b13293f1edd4f07b24a12c7d8325cdb6d7366d873e0da1b6a62a8",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "9f1f44cb-22b0-47fa-9117-f4035d2b36ab": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-bath-vanity",
+      "inputHash": "v2:0a2719f1662fdb8fe51d9eb722070062a513079562fb35b3e81b2f7385d07b08",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "a046a8c4-9dd5-4a08-9eac-585fcd6c0299": {
+      "holder": "uploads.fact-sheet",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "52463b093c6fc7ef7aeb52545209d9d8e490721d77bc095bd94db07d29462b22",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1762,
+          "parts": 1
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208162043
+    },
+    "a2b014ee-2508-4125-86ab-165ddacb6402": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "exterior-front",
+      "inputHash": "v2:f9c6dbbc1ac91254f830fcafef6c81f429d97d7ad658a25216f3c0fd3ea0c262",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "a94c28b5-f23c-44c0-a13c-587de2e5360a": {
+      "holder": "uploads.a-bath",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "1bd705c3a95c0a75af653451b99f2f4cfbf6b9c697670e22920e7e82a826172c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1361,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208136663
+    },
+    "aa9786b9-fd4b-45ba-ae82-6ae96f127c5e": {
+      "holder": "uploads.a-kitchen-wide",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "61f0dec6d7376af64c06f30d0246df838f462bd02e0d0e2348981438017b4841",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1316
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208131498
+    },
+    "aef89be4-84fd-41fe-b745-18b2984525c2": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-bath",
+      "inputHash": "v2:00c18178b574f478bd15dac0bbcdc5c378a3438bbc12ed69bba27887f87b8b98",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "af57e65b-b8fa-4c44-9b39-1ce94e335832": {
+      "holder": "uploads.fact-sheet",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "52463b093c6fc7ef7aeb52545209d9d8e490721d77bc095bd94db07d29462b22",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "page_count": 1
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208156226
+    },
+    "b2a45c4e-159f-47eb-bfee-72e62b597ad5": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-living-kitchen",
+      "inputHash": "v2:5890b9bd55b3170368dd7b52098b65dac258a1aff1023a9df6b7dfe61e0fba27",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "c174bf9e-9c02-4b00-953a-284351f749f3": {
+      "holder": "uploads.plan-unit-a",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3c128343120670d41f9dc291ce6c711fbe6361981a80a531c6ad55dd201dafac",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1463
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208155831
+    },
+    "c22bd4e8-178e-43dc-b657-bcbca205b3bc": {
+      "holder": "uploads.a-bedroom-closet",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d5a807744ee17bff0f683266d35554f4856571f45110257bae15a2358214560a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1331,
+          "height": 2047
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208135934
+    },
+    "ca9c1193-8583-4f2f-a506-3be2251b2007": {
+      "holder": "uploads.a-bath-vanity",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "92381b03a96240a95e3a37684212a5f95cb080ba929b0e57236afd8174f61ca7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 803
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208143604
+    },
+    "cbc59893-4c4e-440e-a47b-55e051391f14": {
+      "holder": "uploads.b-bath-vanity",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "046c9b8279822ab4642d58edc12b4d590c37a49aed91b39d5cc8c270dc2501c6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1361,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208149594
+    },
+    "cc034fd9-f659-4a07-ab4a-fa1ae45f1e3d": {
+      "holder": "uploads.a-living",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "bd725277d56083495d7a57e37fc54aaf043e0024772f48fc91cbdb225f055eba",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1645
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208130175
+    },
+    "cf254e1a-c9e5-4863-ad65-252886f35cfb": {
+      "holder": "uploads.a-bedroom-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "dca48e4eb04eed3bf07a5be249bc9d5d3c4d5e70a26373c8550b7f1d3b8e56ab",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1240
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208135702
+    },
+    "d6f6142f-23e8-4605-8d4c-e6da7d71e320": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "b-kitchen-peninsula",
+      "inputHash": "v2:646b99294c3b0c4c4d7a16efd2e37233940734189de78feec1955d157294c816",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "ded4b3c8-70d0-41d3-a44a-4c1f0118a83f": {
+      "holder": "uploads.b-kitchen-living",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "144f8ec133a6476ecadf6e0518fa255ea557a76777c3a8c71e8d946251341aa4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1204
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208148475
+    },
+    "e1ff4667-20f4-463c-bc17-9a00109e5b4f": {
+      "holder": "uploads.offering-summary",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "dd0761f788e55a2123d444c62cef9c43653201c0214fc58909cd86f243b73149",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "page_count": 1
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208154306
+    },
+    "e342c58b-b90c-4d93-b6a2-bafbab155a21": {
+      "holder": "uploads.a-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3e3b735a3c094061c71b78ee80bc0e2eeeb4ed965253fe1093e538ca03a9e0b0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1535
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208136408
+    },
+    "e3a90e3c-f12a-49b1-b0b9-907e108dd8a8": {
+      "holder": "uploads.plan-unit-b",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "83726f9c296c0958c089beb00a307848ca4f6d50377871a7330f099cc66dc37b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 984,
+          "height": 1386
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208151207
+    },
+    "e489a070-d8de-4d0c-9779-77144fef81f4": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-bedroom",
+      "inputHash": "v2:52604de69fb734595bc13b0226844bb13c7d8763af87da818919c77ad4054ffa",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "e4b2bcdb-f059-457b-a3e6-20823b2a7f00": {
+      "holder": "uploads.a-bedroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5c3103e2d97d97d64bfa6dd7cf28044cb1d10a03adfa96aec628208a90af7c39",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1376
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208135452
+    },
+    "ea6af926-6537-4f25-bfcb-d62ef32b95fe": {
+      "holder": "units.unit_c.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "a-kitchen-wide",
+      "inputHash": "v2:094d939e83b5ff02919c1a2a9879ecf83b3d68b2ade2cf7a949beaae24851de1",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208166417
+    },
+    "eb342cda-afff-4e11-8075-a20594944df5": {
+      "holder": "uploads.a-living-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "6afc1d3232cebdeff53ee6a1bec66f460ee2325269d937b69063cfb80247f979",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1496
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208131176
+    },
+    "ecdd79e6-e073-4852-8e4b-c96597c2a3cf": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2fee8ce04cdacfb2274a26ac0623802ac36904566d651f6caa7c17f165552671",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 982
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208144152
+    },
+    "f1057f53-0c1d-4bf9-a790-4cfce1737da8": {
+      "holder": "uploads.b-bedroom-closet",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b7f929053e6dc94e7b4c53bb0509e4a5ee65cfbf2bb117331c2cf356945ec925",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1342,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208146202
+    },
+    "fab8d4df-cb66-4f09-9773-8744866eac99": {
+      "holder": "uploads.b-kitchen-range",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "f53b8e7cc9fdc14d5627833163a9464e8859a400c9eddfbabee864dadab43c8e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1361,
+          "height": 2048
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208144587
+    },
+    "fbc2574c-c35c-40c1-8161-691ac988c7e7": {
+      "holder": "uploads.b-bedroom-closet",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b7f929053e6dc94e7b4c53bb0509e4a5ee65cfbf2bb117331c2cf356945ec925",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1164
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208150431
+    }
+  }
+}

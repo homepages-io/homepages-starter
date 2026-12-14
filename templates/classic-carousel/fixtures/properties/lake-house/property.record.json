@@ -1,0 +1,2068 @@
+{
+  "marks": {
+    "comparables": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "contacts.darnell-whitlock": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "contacts.lucia-varela": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.aerial": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bath-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bath-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bedroom-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bedroom-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bedroom-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.bunk-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.covered-patio": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.dock": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.dock-seating": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.exterior-garage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.foyer": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.half-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.kitchen-dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.lake-view": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.lakeside": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.living-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.living-room-patio": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.outdoor-dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.plan-main": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-upper": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.primary-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.primary-bath-tub": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.primary-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.primary-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.stairs": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.aerial": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bath-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bath-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bedroom-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bedroom-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bedroom-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.bunk-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.covered-patio": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.dock": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.dock-seating": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.exterior-garage": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.foyer": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.half-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.home-tour": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.kitchen-dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.kitchen-range": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.lake-view": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.lakeside": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.living-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.living-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.living-room-patio": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.outdoor-dining": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.plan-main": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-upper": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.primary-bath": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.primary-bath-tub": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.primary-bedroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.primary-bedroom-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.stairs": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.tour": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.walkthrough": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_01.floor_plans.plan-main": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "units.unit_01.floor_plans.plan-upper": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    }
+  },
+  "memos": {
+    "005eb3f2-7373-4a1c-b008-0f66957de85a": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "kitchen-range",
+      "inputHash": "v2:be6ac7c4a001056a5207057b7802ce6b8d5ae9996ab597e66076e5cb9396c1aa",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "00dc2350-000b-4f20-b491-548abd62330d": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "kitchen-dining",
+      "inputHash": "v2:88ca932e75b6ea70ae2bd3276c90320973fc4cd8f2404a00467d52fa3621bb18",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "02b063db-e414-476f-b11e-f4cfb3341c77": {
+      "holder": "uploads.living-room",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "0dad08ef13ecd9777bdb8366e2c293f595ed2feb84cd5db7d17e0071380f1a63",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1338
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208304257
+    },
+    "0565a228-986d-40b5-9025-5b4c7c8c4fe5": {
+      "holder": "uploads.bedroom-6",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "cd369f63b0d6d3dc8d924b929fd6bbb1149f68cdb487b433b212729794e8c367",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208331706
+    },
+    "07372f3f-ebf0-4934-918d-87001e657cba": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3b8f4547dc2c8d368947b94941a330f798a0ecc0d64e03823bbd87535245f74d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208298383
+    },
+    "08d3af11-609c-428b-917e-447288042989": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "exterior-front",
+      "inputHash": "v2:b8302bc51fcef052187a8c9b4a80e9d58f52ae5da05e655a769905e5f0829014",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "0c0489f8-1c33-4caa-b659-e7fce0dfd03c": {
+      "holder": "uploads.dining",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "39b8030b7497711517a92fc0524639fbb08426bccde588ca289c7a0cac5e86a2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1529
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208313194
+    },
+    "0d468723-6810-4133-9148-0f0ae09eae96": {
+      "holder": "uploads.bedroom-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "41e81d6f029ad95e187f1467e76f32c5c329c4b22056e1d3f5eb7bbe4ca756e2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1352
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208326890
+    },
+    "11f1b764-a04a-4fd6-96ce-1354756ac8d5": {
+      "holder": "uploads.kitchen-dining",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "ff34595503d0fa72608bb1fadc5c77aee83644328d37601901b679a8ecba82d1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208310641
+    },
+    "13ad4194-861e-4a1b-b4ff-6db43d9906f2": {
+      "holder": "uploads.walkthrough",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "88713d3c74ce6b9d099ed6c2a3c64c0f57baea1d4a6d8d4cdaf71a927e132c7d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 2857,
+          "posterAtMs": 1000
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208367611
+    },
+    "13b28f7b-6f80-4593-8b8b-aa839df1b587": {
+      "holder": "comparables.comp-28-forrest-way.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "751913e8893ff11a64a9305884a20ea01b982662e3801ec265a513c9d59d071d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1366
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208360111
+    },
+    "13c6799d-d8f6-4b9e-baab-31a0765b3ae0": {
+      "holder": "uploads.bedroom-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "de6694a43bf0cce6ac19a16d3e0a842ee9f31a9de605980fd51df51bc0640342",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208323898
+    },
+    "13d1ca7c-f436-4242-85db-568a57422200": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "primary-bedroom-2",
+      "inputHash": "v2:5d54134e0e40f5353e45e506ce4f29dafae41e25639cc2f704371eeda7f9f39e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "13dc9bc4-0451-416f-8ec8-8e832fcb5b8a": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bedroom-4",
+      "inputHash": "v2:7b2045438427937d1abf275aba193d9b02049cd9063215fa031035f5c66c87b4",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "144d78f3-399b-4d51-b7f0-955048debaa8": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "primary-bath",
+      "inputHash": "v2:6ba2b63bc0977264437ab6e7067f099e8c2178a3df946ce168b563e520f0db07",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "14885408-587c-44e2-8e30-5c3a2fb75c31": {
+      "holder": "uploads.kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b5c0491f62f5599f591519a35de5029d78de8b2ca9544b80755881fb0d03e8fd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208309067
+    },
+    "149d8f2b-0a66-4230-b741-978e16f70d5a": {
+      "holder": "comparables.comp-451-hagan.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "63f0a74793f289ef08aec6b5665c3ac6ca89673d5c5a9474efe03c46a0e7c2f7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 989
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208374904
+    },
+    "154b3dec-09a8-4920-b40b-099262ba3f65": {
+      "holder": "uploads.dining",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "39b8030b7497711517a92fc0524639fbb08426bccde588ca289c7a0cac5e86a2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1177
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208319039
+    },
+    "16b10ee9-06cb-423a-998d-cd320066ecef": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bath-2",
+      "inputHash": "v2:37123169cc0d3ce88c1ac58beab6ae4fb2cbcad60b0e6f526cc670e306c65635",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "18ecb7e4-2a56-4ad0-8dd0-4e4b8f1e630b": {
+      "holder": "uploads.brochure",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5138387f92caf1bd18681feff1d46dd0267cab06956b43945e0cba575885ddf2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "page_count": 2
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208358396
+    },
+    "19336cf6-c4cf-4c1d-b93e-d3231e1ca297": {
+      "holder": "comparables.comp-193-driftwood-point.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "735942971adeecfb5f6ea9f8c1eb82542073ec316bbb884fd022a8cf3406bb6e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1106
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208375484
+    },
+    "198ce4e3-836e-47da-9296-dd7ec6a7f3d3": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "stairs",
+      "inputHash": "v2:69da31b776e039d03e33eb7fd5a2b52279f582a4d6e3088c45f4d973cd739f4f",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "212a095d-6e37-4d78-a3a5-f0d922725aff": {
+      "holder": "comparables.comp-325-sears-bluff.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8c300edab1230a59eefedd8a53e0f96abe3f4e35d19d2b572bdec9811485d189",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1087
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208370935
+    },
+    "22892906-7eb2-4bf6-a4d2-557e303b0f33": {
+      "holder": "uploads.lakeside",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "6e64e0b01059fb7689e903b819e90af9878b27e9e6286a37a624de2133cef3d6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 968
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208354448
+    },
+    "25b285af-8a7d-486f-97a4-b67cd338a055": {
+      "holder": "uploads.bath-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "80622aa30e7706ac2c8a5deaca0726bef95674f31e1831d14de9143acf7cb053",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1841
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208340177
+    },
+    "25edaa6a-de80-4225-93a8-b62c367a648e": {
+      "holder": "uploads.primary-bedroom-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b13c296f72b6cbf22be6b8f54657f704d0683a8b42d775fee9e01745abd6e456",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1583
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208322059
+    },
+    "2b0bf8d3-9025-4b35-8741-7faf575cdb0c": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "primary-bedroom",
+      "inputHash": "v2:1ea03b0956556798f851ec1f1d34a42b6382e0b4acae9cc115ab3e761506b058",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "2f04138d-4ada-4f2e-acbd-708ab1db4f26": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3b8f4547dc2c8d368947b94941a330f798a0ecc0d64e03823bbd87535245f74d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 926
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208312182
+    },
+    "2f8b7d83-df69-403c-b99e-357cb32ef2c1": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "primary-bath-tub",
+      "inputHash": "v2:bfcd91079436a47685617831a6d6f87e49a1cb50a1c46b5988198383a6b85703",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "2fdb1b11-cb5d-4eaf-b5a9-da17fd152ae5": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "living-kitchen",
+      "inputHash": "v2:bc35b3618e324fff42f705fb82721fefcb3c424d53c8a694116c1973bad06862",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "30d7d733-d893-42ea-b0e6-2ee36d66e4b7": {
+      "holder": "uploads.plan-main",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8722b2d202555a0d6b30a72e4b0f9b9312bd7f37603757ccbf07223ce5b3d504",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1866
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208357030
+    },
+    "320216e9-0fa6-4065-845b-7aed3357f6a5": {
+      "holder": "uploads.aerial",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "779013e33d5eb7ed698b0e9cc023bed12dddadfd1c19316c35b725a3ea98321e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1090
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208355826
+    },
+    "328ca8e5-c911-474a-9c35-c497a96313e1": {
+      "holder": "uploads.outdoor-dining",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3734ef4d793b95e4ab13959933945f0d5df48e15d1ad09993ce28ffc31fb261a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208337471
+    },
+    "36f616ad-14e6-454d-825e-3d8e9555d850": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "lake-view",
+      "inputHash": "v2:8ca3f7e947b28b84da9567fd9799f857e8aa826dbb295b39421ce976c3986e13",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "3874c9a7-346e-456f-afe2-1fe9b682f760": {
+      "holder": "uploads.brochure",
+      "bindingHash": "b92899cba15f260b7eeec456ec4296045a138981b48a93556ddeb7f2a246d6b7",
+      "element": "",
+      "inputHash": "fdfaf17f3e17c2898881c6decd8e8d6856233000a1060d4715fc2f6b9431f8ac",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "poster": "processed/page-rasters/brochure/page-0.png"
+        }
+      },
+      "verb": "poster",
+      "decidedAt": 1797208359200
+    },
+    "3a57acb6-d7c2-4df2-9e73-06dccfdf12a0": {
+      "holder": "uploads.dock",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "db18f228b38ff1e54193fd0261737aae76c638bf5a6b44a276d5de890a9e6513",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208341988
+    },
+    "3ab13398-4a01-437a-976f-9069e2079ecb": {
+      "holder": "comparables.comp-28-forrest-way.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "751913e8893ff11a64a9305884a20ea01b982662e3801ec265a513c9d59d071d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 973
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208375138
+    },
+    "3bcd87d7-69bc-42a0-b616-cf520ad938fb": {
+      "holder": "uploads.lake-view",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "cc94f8011e8c636d7546c45f2900d9b7a402864dce08e501e5b8fbcb26249fb9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1285
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208350651
+    },
+    "3e9245b9-544d-4def-b9c5-df6dcb52d513": {
+      "holder": "uploads.home-tour",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a3edd289f58b0b7ad81c55dda66e9702f5f0731f93876759cea77d401e25060e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1011
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208399628
+    },
+    "403928ed-272a-462a-965d-bed8a77f18ee": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "lakeside",
+      "inputHash": "v2:5246bfd03eceeaa24b85532578ab68b85b010809a577b1a670af3634a3ee4958",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "432f2e04-8386-4dba-bdf0-3cfe48cef189": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "living-room",
+      "inputHash": "v2:c35b353a238002fcca26bc89377c28e86a8f96895b897973eb45964ff0d4d071",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "43a457f0-3b2b-40ab-b588-14db924362fb": {
+      "holder": "uploads.covered-patio",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "49674a9535648a7cff50e59f9ba92baaae865e534e8028dc372a6afb50d938f0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1536
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208335821
+    },
+    "46bfed2c-c682-4511-b469-0d7f10474d5a": {
+      "holder": "comparables.comp-325-sears-bluff.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8c300edab1230a59eefedd8a53e0f96abe3f4e35d19d2b572bdec9811485d189",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1365
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208367105
+    },
+    "48589825-bbc3-4302-932b-013f2f87609f": {
+      "holder": "uploads.dock-seating",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9271d8db0a24e5f743f52b80c45cae3775312a5cfa9ae14ddf111af41131237a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208342813
+    },
+    "48bdcc97-3a15-4f03-a465-3603e2592a7e": {
+      "holder": "uploads.living-room-patio",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "11b6b36529bb686fed5a7f25db80d325aaecb599b66076c822cd0dca62600baa",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208303911
+    },
+    "4adf3022-d7ca-4e04-a31c-8edd7d4b62d3": {
+      "holder": "uploads.bunk-room",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b7e593aa7d7c62869f961af2be549a572872f4ff8b65634dfa736bc18ab73cc7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1374
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208341252
+    },
+    "4c740c0c-e428-41c1-af04-c1c47065f21c": {
+      "holder": "uploads.foyer",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9a172c94398ecf205517daccf5d224dc8388eb1cc06643201325fcedae7666b4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208299075
+    },
+    "4cb48566-13b4-4abb-9077-374395823201": {
+      "holder": "uploads.stairs",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5a8ed3c29f8230bf15ce4f67618df198d7bb43d980f1cf902dcd4af214e666e1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1500
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208334823
+    },
+    "4e783c17-392e-4d62-81d9-838f85c0174e": {
+      "holder": "uploads.outdoor-dining",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3734ef4d793b95e4ab13959933945f0d5df48e15d1ad09993ce28ffc31fb261a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1553
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208342439
+    },
+    "51f9638b-6a81-4132-bf92-b8aa343d13cd": {
+      "holder": "comparables.comp-390-hickory.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "c6a73ed18e3ed0cb78de2562adf6666259e69baf73eef61bb8f97f00c31d80e8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 851
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208390685
+    },
+    "53408f76-93dc-49e8-a4a5-d0eb808e0b8d": {
+      "holder": "uploads.bedroom-6",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "cd369f63b0d6d3dc8d924b929fd6bbb1149f68cdb487b433b212729794e8c367",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1549
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208337030
+    },
+    "54c488af-fb67-40d6-9373-5a5cb41383e3": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "half-bath",
+      "inputHash": "v2:bfea43f02339cdba746540ffc57ebcf2ba6d40b79db615ae132ced54542b7042",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "55590bf5-f355-4a8a-b171-3162bc426b51": {
+      "holder": "uploads.primary-bath",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "e06b8a10d2f69503028f1eeb2b0de573e150ac86f40625ccc56da8decd7dfd8c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208318641
+    },
+    "5745f591-0e8c-40cf-9eb2-44f050e8e851": {
+      "holder": "uploads.kitchen-range",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "6544ab1d8a28c98e984c07a6acef84ceab388d40eddad225beddd0e29d73cd81",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208312791
+    },
+    "599f2cfb-8143-4447-84af-6c58c86c2f2b": {
+      "holder": "uploads.half-bath",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "e504c905e92b54b034a0660695ec2645ef71635b6cca4aa32a5a1e2cd149e704",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208324936
+    },
+    "5e10df32-cbc0-4612-843d-000f93bfa50f": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "living-room-patio",
+      "inputHash": "v2:296e7d4a83a1a8e252cf4ec4aa9e87cf1a9e4c3313986c31da68d11e732010c5",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "5eb0e4dc-e209-44d4-8a60-13ff4a95132e": {
+      "holder": "comparables.comp-26-castaway-circle.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "c4682e4ee25fce695dc3388c81822943a4f64f9da5e093a886cadda09ab3a457",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1365
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208375741
+    },
+    "61915f7b-6005-4c26-9489-eb3841692289": {
+      "holder": "uploads.dock",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "db18f228b38ff1e54193fd0261737aae76c638bf5a6b44a276d5de890a9e6513",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 993
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208345787
+    },
+    "62e94529-7b80-461e-ad4b-c6ba3b4f40e7": {
+      "holder": "uploads.living-room",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "0dad08ef13ecd9777bdb8366e2c293f595ed2feb84cd5db7d17e0071380f1a63",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208299435
+    },
+    "67c7f7a8-c28d-4d96-ac76-e98f3adf7ba2": {
+      "holder": "uploads.exterior-garage",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f3ad9a57d122f82ecbf98822159ba2a5f2795d9f0e499bf16e1ef1550c9b5f8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208298629
+    },
+    "72716a55-af04-4225-89c7-1e717c3d6a9d": {
+      "holder": "comparables.comp-390-hickory.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "c6a73ed18e3ed0cb78de2562adf6666259e69baf73eef61bb8f97f00c31d80e8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1366
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208376406
+    },
+    "790fc7a8-655f-4fb3-b3db-272e96ff77d4": {
+      "holder": "comparables.comp-451-hagan.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "63f0a74793f289ef08aec6b5665c3ac6ca89673d5c5a9474efe03c46a0e7c2f7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208359545
+    },
+    "7b77ff8d-2e34-4420-acfa-ffe62b1ace83": {
+      "holder": "uploads.covered-patio",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "49674a9535648a7cff50e59f9ba92baaae865e534e8028dc372a6afb50d938f0",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1668
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208340974
+    },
+    "7fd12fba-e344-4fae-92ca-3ecaf9570ccc": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "dock-seating",
+      "inputHash": "v2:06402d9138ceab0d8d3af4b53eb8d6c3a41123fa935ac75b41a754edb1196fa1",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "893c4b4b-d3d8-4dad-827f-7393df94c92b": {
+      "holder": "uploads.bedroom-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "840d2ffaf06f8ea6efb6c405277dd85d7b81e15f6c6389ab6b0aa2bdf27b6669",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208330348
+    },
+    "8ca043fd-cf56-4483-b06a-5010df67d668": {
+      "holder": "uploads.tour",
+      "bindingHash": "3b6eecae8ca020405ae1fcd809c92a6439093f4601a06d8ca10b822c58fe2d2e",
+      "element": "",
+      "inputHash": "abf16cfebe6d51c2d33ff960c0a20ea4c410d176599e7e669b2c3dcf76cd511f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "via": "api",
+          "poster": "processed/link-posters/tour/89cd71c098a25cd8.jpg"
+        }
+      },
+      "verb": "fetch",
+      "decidedAt": 1797208357344
+    },
+    "8d300e40-84b9-4a0a-97f3-bc93f9fbd3ef": {
+      "holder": "uploads.stairs",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5a8ed3c29f8230bf15ce4f67618df198d7bb43d980f1cf902dcd4af214e666e1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208327199
+    },
+    "8db50bf2-eef7-4c27-b6a5-540ba1238ded": {
+      "holder": "uploads.plan-upper",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "df2ce38d246c7c2e2aecfdd62ddb6f1371cd532e6a2e54a1c0dfc08b96000b81",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1423
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208351098
+    },
+    "90f96102-f670-490e-b137-ce5834b5d373": {
+      "holder": "uploads.aerial",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "779013e33d5eb7ed698b0e9cc023bed12dddadfd1c19316c35b725a3ea98321e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1152
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208341624
+    },
+    "9124ca1e-0a38-4937-ad53-f0e941c8784b": {
+      "holder": "uploads.bedroom-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "840d2ffaf06f8ea6efb6c405277dd85d7b81e15f6c6389ab6b0aa2bdf27b6669",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1239
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208335052
+    },
+    "91f93ad9-43c5-4766-987c-cbef3db1ed18": {
+      "holder": "comparables.comp-116-water-oak.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3fd3a73dda5ee0499e90ed528680fe18765904f3aa57b169af649255a6270678",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1015
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208386245
+    },
+    "92aac7ad-8641-4914-b3c2-ea36e8d903b3": {
+      "holder": "uploads.brochure",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5138387f92caf1bd18681feff1d46dd0267cab06956b43945e0cba575885ddf2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 2878,
+          "parts": 1
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208366745
+    },
+    "9742ff75-a060-4e2d-af1a-d61c09cbf4ec": {
+      "holder": "uploads.bedroom-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "de6694a43bf0cce6ac19a16d3e0a842ee9f31a9de605980fd51df51bc0640342",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1400
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208331344
+    },
+    "97d17c3f-6eca-4d03-a807-3428f65d9acc": {
+      "holder": "uploads.kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b5c0491f62f5599f591519a35de5029d78de8b2ca9544b80755881fb0d03e8fd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1321
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208313398
+    },
+    "9bd049bf-67c5-4987-b65a-88c58e8e3a30": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bunk-room",
+      "inputHash": "v2:a944f9b85d1b7d3df1d6861370100308db6c8250068702c63667bc5439e98be8",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "9d5319b8-6938-4755-94ec-45d28ad3c178": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bedroom-2",
+      "inputHash": "v2:8d6ffa864818f1d6ef1687feaec5a2d897613ddb522b714991235dd17db36096",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "9e1245d4-3be4-4ea2-83ef-7502829b8e08": {
+      "holder": "uploads.primary-bath-tub",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "e1a5fe930249f354b8f44e36ceb7500e01e09ea7217ba3fcc49eed6879822a2a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1604
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208323660
+    },
+    "9f4d64df-f3ed-47f8-b381-e5d10abf053c": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "dock",
+      "inputHash": "v2:026064770507177cfdff4e2f928b735de395453d39444f1ffd82cb1c0dbac97e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "9fef0af6-c129-493d-95a2-ff5ec0ae7ed3": {
+      "holder": "uploads.primary-bedroom-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b13c296f72b6cbf22be6b8f54657f704d0683a8b42d775fee9e01745abd6e456",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208316908
+    },
+    "a14a433c-6437-40cc-adc3-efbec403d728": {
+      "holder": "uploads.kitchen-dining",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "ff34595503d0fa72608bb1fadc5c77aee83644328d37601901b679a8ecba82d1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1975
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208316471
+    },
+    "a20a7fd7-9800-41cb-8f29-975cdee706ef": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "foyer",
+      "inputHash": "v2:6afd696ab13881a0f8fb5e8e3a5ae4f14d9b2800ab69de29a2665fc3c88b049f",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "a284a45b-6178-4e13-a7c1-7081079ed538": {
+      "holder": "uploads.bedroom-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "41e81d6f029ad95e187f1467e76f32c5c329c4b22056e1d3f5eb7bbe4ca756e2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208322406
+    },
+    "a286f131-dcf7-4c15-9be6-b5a2b5f30bcc": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "covered-patio",
+      "inputHash": "v2:2f253ddd9d4d7ae8290588ee1317c877cff7e4c4106bca978662763e85dcab2c",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "a54d2e04-aa47-4a23-bfa8-041b5f0ae477": {
+      "holder": "uploads.primary-bath",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "e06b8a10d2f69503028f1eeb2b0de573e150ac86f40625ccc56da8decd7dfd8c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1784
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208324328
+    },
+    "a7f51955-e246-4416-85f2-620f6666fb2e": {
+      "holder": "uploads.kitchen-range",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "6544ab1d8a28c98e984c07a6acef84ceab388d40eddad225beddd0e29d73cd81",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1563
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208318235
+    },
+    "b02e083e-25c3-490a-987c-f679ace4a6ed": {
+      "holder": "uploads.plan-main",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8722b2d202555a0d6b30a72e4b0f9b9312bd7f37603757ccbf07223ce5b3d504",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1423
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208346996
+    },
+    "b493d478-4a4b-4c47-b1ae-57801c81a502": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bedroom-3",
+      "inputHash": "v2:69023958efab4a0f183317d067a7d4a5f1476b7d41da4b35266b79266815d077",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "b7607ceb-6d66-4101-97fb-ca453628ac23": {
+      "holder": "uploads.half-bath",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "e504c905e92b54b034a0660695ec2645ef71635b6cca4aa32a5a1e2cd149e704",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1405
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208329680
+    },
+    "b7aa2ed6-3235-468f-acd9-a21b1ff5ce5f": {
+      "holder": "comparables.comp-26-castaway-circle.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "c4682e4ee25fce695dc3388c81822943a4f64f9da5e093a886cadda09ab3a457",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1154
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208388592
+    },
+    "b86db490-f665-4fd5-be3f-2200a7632535": {
+      "holder": "uploads.bunk-room",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b7e593aa7d7c62869f961af2be549a572872f4ff8b65634dfa736bc18ab73cc7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208330747
+    },
+    "b9fabb35-39e6-4c3e-a2a8-caf26c1459ae": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bedroom-6",
+      "inputHash": "v2:9514a33c20d3a711c1a27d253d427b0648055ddaeb96c9656ee0e848c55c6c96",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "bef0f936-d214-4107-bbc8-8b60606c0895": {
+      "holder": "comparables.comp-193-driftwood-point.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "735942971adeecfb5f6ea9f8c1eb82542073ec316bbb884fd022a8cf3406bb6e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1365
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208368007
+    },
+    "bf1fd51a-d56f-48f4-85df-d54b0bedc1d9": {
+      "holder": "uploads.bath-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "80622aa30e7706ac2c8a5deaca0726bef95674f31e1831d14de9143acf7cb053",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208335482
+    },
+    "c451eda9-1489-4e87-9c9e-f85e8423292d": {
+      "holder": "uploads.bath-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "e254dfb7b662dcc8627cd218fd18a44e66680e01f4dda58e1f8c82e0919132f7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1381
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208330084
+    },
+    "c64f05fb-9b03-407b-a735-0b50954d8da1": {
+      "holder": "uploads.dock-seating",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9271d8db0a24e5f743f52b80c45cae3775312a5cfa9ae14ddf111af41131237a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1010
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208346611
+    },
+    "c6ef7bb1-4096-4eea-9ad5-ddc1f25d819c": {
+      "holder": "uploads.primary-bath-tub",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "e1a5fe930249f354b8f44e36ceb7500e01e09ea7217ba3fcc49eed6879822a2a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208319373
+    },
+    "c8cdc7be-b5bb-49b3-89bf-421be8ebf4c6": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "exterior-garage",
+      "inputHash": "v2:24db2847a7429c34122aae38db5acc37b4d3fdaaf5f573ed387d537ba6fce692",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "c992f5fe-3986-46a3-8255-85b13def67c3": {
+      "holder": "uploads.plan-upper",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "df2ce38d246c7c2e2aecfdd62ddb6f1371cd532e6a2e54a1c0dfc08b96000b81",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1041
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208355437
+    },
+    "ca82990b-eade-488e-a72a-07ba9eed3f2e": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "aerial",
+      "inputHash": "v2:f246e69fd90419b3bb67e7f711666726ba5effd9537eee6da437002e6a9ef55d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "ccea5e8b-f143-4fbc-9cc9-ce346e4b918f": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "bath-3",
+      "inputHash": "v2:3ff537edbc9263d03172bb38eeeae18c38a092235639d6b695e593ecc1a52192",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "cd1bae2a-c34d-490b-abab-6788b5ba8cc6": {
+      "holder": "uploads.lakeside",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "6e64e0b01059fb7689e903b819e90af9878b27e9e6286a37a624de2133cef3d6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1152
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208340599
+    },
+    "ce09e079-6a67-4a93-8367-7a6be5bcd1aa": {
+      "holder": "uploads.living-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "87e9ac57a2ed24e9bbfe35e9f746ac79d0cbc586cf0903504619f695feebd5b8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208304624
+    },
+    "d167823d-a9a2-45b5-8005-5cbec0927e80": {
+      "holder": "uploads.primary-bedroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "e166f5b92086cc112f8bb6a71f91ca248f8f8ae500dbc05c5d07beefe66c2704",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1340
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208323308
+    },
+    "d32192fe-e623-4008-b7d0-03ddcb7df44e": {
+      "holder": "uploads.living-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "87e9ac57a2ed24e9bbfe35e9f746ac79d0cbc586cf0903504619f695feebd5b8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1889
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208310193
+    },
+    "d6720c0b-bdae-4772-99f8-da16bed4e8cf": {
+      "holder": "comparables.comp-116-water-oak.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3fd3a73dda5ee0499e90ed528680fe18765904f3aa57b169af649255a6270678",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1365
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208371338
+    },
+    "db489aa3-74e6-4b95-9b39-7f594475fe63": {
+      "holder": "uploads.lake-view",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "cc94f8011e8c636d7546c45f2900d9b7a402864dce08e501e5b8fbcb26249fb9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2047,
+          "height": 1152
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208346169
+    },
+    "df0082e2-8675-441f-93d4-633bc644fde8": {
+      "holder": "uploads.living-room-patio",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "11b6b36529bb686fed5a7f25db80d325aaecb599b66076c822cd0dca62600baa",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1697
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208308570
+    },
+    "e5ffdd06-1c64-4a33-8f2b-00d70c9ceac2": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "kitchen",
+      "inputHash": "v2:7bd14c770933ad960447d7ff8fa9e3a8c86170b84e7573f5f15557eb65eea5d3",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "e63feeec-beb8-433d-ba90-e9d7b11b578a": {
+      "holder": "uploads.foyer",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9a172c94398ecf205517daccf5d224dc8388eb1cc06643201325fcedae7666b4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1508
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208303529
+    },
+    "e6c82637-0050-448a-b83b-f624f7b9f1de": {
+      "holder": "comparables.comp-61-olona.photo",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b538ea34e60dc904ea5248240216ede9f74065ac132b44f8741032fd977b7b3a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1050
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208393507
+    },
+    "e7616d7d-82ba-4859-8c13-030d95ed552e": {
+      "holder": "uploads.primary-bedroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "e166f5b92086cc112f8bb6a71f91ca248f8f8ae500dbc05c5d07beefe66c2704",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208313791
+    },
+    "eade292a-892a-4464-a451-d84a0313f55a": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "outdoor-dining",
+      "inputHash": "v2:4ae879c280bff80d812fa5f5af4228cc58645da54cf48c952cfc3cd8808012d9",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "ec04e187-af3c-42b7-9918-9ee40d68bed2": {
+      "holder": "uploads.tour",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a81d3b46b60a38057ddfaaa147363dfb0884996ed533d1ec0065ecfcaa41f4a7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1307
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208400014
+    },
+    "ed18bf2f-882f-48e5-b68f-53eacc6f557e": {
+      "holder": "uploads.walkthrough",
+      "bindingHash": "b92899cba15f260b7eeec456ec4296045a138981b48a93556ddeb7f2a246d6b7",
+      "element": "",
+      "inputHash": "da2a41ef3a3c855749e0eb1e85168cae3e49a8100d25d7675b01e36e0f29dc14",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "poster": "processed/video-posters/walkthrough/at-1000ms.png",
+          "poster_at_ms": 1000
+        }
+      },
+      "verb": "poster",
+      "decidedAt": 1797208401502
+    },
+    "f27e21cf-e98d-4127-9e41-16f0afb44577": {
+      "holder": "uploads.walkthrough",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "88713d3c74ce6b9d099ed6c2a3c64c0f57baea1d4a6d8d4cdaf71a927e132c7d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1920,
+          "height": 1080,
+          "duration_ms": 40040
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208354940
+    },
+    "f3a02584-e08f-466d-b619-b9f8a87fbf80": {
+      "holder": "uploads.home-tour",
+      "bindingHash": "3b6eecae8ca020405ae1fcd809c92a6439093f4601a06d8ca10b822c58fe2d2e",
+      "element": "",
+      "inputHash": "5f3a6fcf774627dcc8b1dd2fab9042a2a76048d062c7bea248ad71e7cdc5df2b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "via": "oembed",
+          "poster": "processed/link-posters/home-tour/07d93e79e125100a.jpg"
+        }
+      },
+      "verb": "fetch",
+      "decidedAt": 1797208356548
+    },
+    "f71157c3-f537-4f1c-bfef-4c2c08d98d46": {
+      "holder": "uploads.exterior-garage",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f3ad9a57d122f82ecbf98822159ba2a5f2795d9f0e499bf16e1ef1550c9b5f8",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 878
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208312565
+    },
+    "f77242db-53a4-4e43-80c5-6e632bd72c8a": {
+      "holder": "comparables.comp-61-olona.photo",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b538ea34e60dc904ea5248240216ede9f74065ac132b44f8741032fd977b7b3a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1366
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208376111
+    },
+    "f7768aba-4ea2-430b-8bf5-b7eb6f123b28": {
+      "holder": "units.unit_01.photos",
+      "bindingHash": "c84bcd3eeccdc46f00e11cef470841e37ba4814344421442bb0ccb0007aef4c4",
+      "element": "dining",
+      "inputHash": "v2:731e2a6e3c12de1b05f2445e297012e4aa81b3cd7645d4aa951c71408b5fc90d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797208398557
+    },
+    "fa14d668-1485-4173-80d8-b80eefbf7a6a": {
+      "holder": "uploads.bath-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "e254dfb7b662dcc8627cd218fd18a44e66680e01f4dda58e1f8c82e0919132f7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2048,
+          "height": 1537
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208324540
+    }
+  }
+}

@@ -85,10 +85,11 @@ download — is its row in `sources.json` and its file under `evidence/`.
   and `plan-d.jpg` from ["370 Marina Point Rd Unit E103"](https://www.flickr.com/photos/lakemartinvoice/albums/72177720335456207),
   each with its address header painted out.
 - **Jake Donahue**, under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/):
-  `walkthrough.mp4` and its poster `walkthrough-poster.jpg`, from the Wikimedia Commons file
+  `walkthrough.mp4`, from the Wikimedia Commons file
   ["1310 NW Naito.webm"](https://commons.wikimedia.org/wiki/File:1310_NW_Naito.webm), cut
   to two interior passages with the exterior, balcony views and end card dropped and the
-  audio stripped. They and any adaptation of them stay under CC BY-SA 3.0.
+  audio stripped. It and any adaptation of it, a poster cut from it among them, stay under
+  CC BY-SA 3.0.
 
 Every photograph is resized to 2048 px on the long side with its metadata stripped. The
 linked YouTube video and the two Matterport tours are stored as links; nothing from them is

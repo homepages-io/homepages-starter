@@ -532,18 +532,6 @@
       "evidence": "evidence/flickr-55472913474.json"
     },
     {
-      "file": "media/walkthrough-poster.jpg",
-      "provenance": "commons-jakedonahue",
-      "clearance": "Jake Donahue's listing videos on Wikimedia Commons (commons.wikimedia.org), each under the Creative Commons Attribution-ShareAlike licence its row names and its file page records — redistribution and modification permitted, commercially included, with the credit the row carries; the file and any adaptation of it stay under that licence",
-      "from": "a frame of Jake Donahue's listing video \"11016 SW 61st\" on Wikimedia Commons (File:11016 SW 61st.webm), original 1920x1080",
-      "sha256": "bce092f38eb38126023be8d7472f03d2224fcd2823ae047abcc8eeddf359b63e",
-      "author": "Jake Donahue",
-      "source_url": "https://commons.wikimedia.org/wiki/File:11016_SW_61st.webm",
-      "license": "CC-BY-SA-3.0",
-      "modified": "the frame 4 s into this folder's trimmed walkthrough.mp4 (0:14.2 of the original), exported as a 1920x1080 JPEG, metadata stripped",
-      "evidence": "evidence/commons-11016-sw-61st.json"
-    },
-    {
       "file": "media/walkthrough.mp4",
       "provenance": "commons-jakedonahue",
       "clearance": "Jake Donahue's listing videos on Wikimedia Commons (commons.wikimedia.org), each under the Creative Commons Attribution-ShareAlike licence its row names and its file page records — redistribution and modification permitted, commercially included, with the credit the row carries; the file and any adaptation of it stay under that licence",

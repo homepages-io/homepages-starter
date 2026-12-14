@@ -1,0 +1,190 @@
+{
+  "memos": {
+    "15a0d0b7-c887-46f8-8e39-36523094a7f8": {
+      "holder": "org_contacts.avery-lin.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9eb0c72c0785e5e02845c84ae8151fd91ae97e5cfdf363d81bc94d8507274589",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205515437
+    },
+    "39b68b14-889c-4212-a04d-df35ac756256": {
+      "holder": "org_contacts.avery-lin.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9eb0c72c0785e5e02845c84ae8151fd91ae97e5cfdf363d81bc94d8507274589",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 496
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205526491
+    },
+    "6397c1ed-6da3-405e-a835-07c8e0a1f6e0": {
+      "holder": "org_contacts.harjit-sandhu.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d383d4b9ff1e15c55931a823e2516d311160af2eb8ebb2adaae2055cf93f891f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 565
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205506786
+    },
+    "6f3de053-3a57-40cb-bf79-96a34fe7b0f1": {
+      "holder": "org_contacts.harjit-sandhu.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205502292
+    },
+    "84c65606-79dd-4a2e-abc6-a58fd045b3e0": {
+      "holder": "org_contacts.harjit-sandhu.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 471
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205520334
+    },
+    "95fa187e-585a-4df3-8d46-f2b076035d4f": {
+      "holder": "org_contacts.harjit-sandhu.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205498258
+    },
+    "9f1275e7-43e4-4a92-9837-1882150e3488": {
+      "holder": "org_contacts.avery-lin.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 601
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205540600
+    },
+    "b2cf4d1c-2f2a-41e8-893a-dbf12a311bde": {
+      "holder": "org_contacts.avery-lin.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205537019
+    },
+    "cb47838d-bfb1-460f-ac86-6e9bb63ca00a": {
+      "holder": "org_contacts.avery-lin.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205533190
+    },
+    "dbdf9bbb-0dba-40b5-8165-521752146c9f": {
+      "holder": "org_contacts.avery-lin.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 712
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205544311
+    },
+    "dcc18ac7-fc30-431b-a265-3e2f3cfc89d2": {
+      "holder": "org_contacts.harjit-sandhu.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 474
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205513484
+    },
+    "eb44e3ce-60c0-4c67-ad1c-f69f5e7720d5": {
+      "holder": "org_contacts.harjit-sandhu.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d383d4b9ff1e15c55931a823e2516d311160af2eb8ebb2adaae2055cf93f891f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205493101
+    }
+  }
+}

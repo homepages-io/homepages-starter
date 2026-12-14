@@ -36,7 +36,8 @@ house number are invented, and no real agent appears as a contact.
 
 ## Files
 
-- `property.json`: the property's facts, each file named by its path and each pick by its upload's id.
+- `property.json`: the property document: its facts, each file named by its path and each
+  pick by its upload's id (`{ "media": "<id>" }`).
 - `media/`: the files the property names.
 - `sources.json`: where each media file came from, the clearance it ships under and its
   credit.

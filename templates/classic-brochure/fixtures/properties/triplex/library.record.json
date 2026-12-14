@@ -1,0 +1,97 @@
+{
+  "memos": {
+    "0810faed-2dcd-48bc-9851-214737f164f7": {
+      "holder": "org_contacts.graham-keough.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3083586c531d920b01a3892370f4b9e4d9f1cc3ae988962d7fc74c344f5ca765",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 629
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208161067
+    },
+    "315c52a1-6174-47f3-8372-d9fc80c7943e": {
+      "holder": "org_contacts.graham-keough.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "7e5f53501fab08c3f3c05d0d5b91446fb0e3d77ed9a9f208f799d153ddd357d2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 709
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208161241
+    },
+    "35d6cb0a-bacc-4a2d-94b7-f7ce4151a032": {
+      "holder": "org_contacts.graham-keough.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "63f3fa91e0c47ad1a046578ffa0d6a280b9a29a6f0b997f4911b76b10734a8fa",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208160503
+    },
+    "474e7eb2-997b-41bf-8883-dfa6913ec78e": {
+      "holder": "org_contacts.graham-keough.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "7e5f53501fab08c3f3c05d0d5b91446fb0e3d77ed9a9f208f799d153ddd357d2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208157257
+    },
+    "76be750a-1745-4c71-a975-ea33af89f606": {
+      "holder": "org_contacts.graham-keough.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "63f3fa91e0c47ad1a046578ffa0d6a280b9a29a6f0b997f4911b76b10734a8fa",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 704
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208164034
+    },
+    "8f70391a-3200-484d-bdbe-3a3168c324ec": {
+      "holder": "org_contacts.graham-keough.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3083586c531d920b01a3892370f4b9e4d9f1cc3ae988962d7fc74c344f5ca765",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208158661
+    }
+  }
+}

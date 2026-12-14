@@ -1,0 +1,35 @@
+{
+  "memos": {
+    "73a08ad8-95a3-4519-995f-a84835731b29": {
+      "holder": "org_contacts.aisyah-rahim.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "575d8041ff749f857659fab754f1ca10859295a7c75c33856634b23602e60557",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 601
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205998535
+    },
+    "b5c568a9-812d-4c85-9ba6-f19ef6438158": {
+      "holder": "org_contacts.aisyah-rahim.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "575d8041ff749f857659fab754f1ca10859295a7c75c33856634b23602e60557",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205995616
+    }
+  }
+}

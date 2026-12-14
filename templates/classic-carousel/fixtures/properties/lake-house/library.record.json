@@ -1,0 +1,190 @@
+{
+  "memos": {
+    "06321cfc-3bd5-4b4a-9616-a9aae03ad8a9": {
+      "holder": "org_contacts.darnell-whitlock.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "7521959d52c75b2d9a8e0a1c53947ef2cbc301dea73c64302f1a8ae29eb3cea9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 804
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208396210
+    },
+    "20dde6ba-fa98-4b11-aee7-58e76b320454": {
+      "holder": "org_contacts.lucia-varela.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "7521959d52c75b2d9a8e0a1c53947ef2cbc301dea73c64302f1a8ae29eb3cea9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 401
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208392938
+    },
+    "315ad1f3-d4af-4bd2-9e46-5344889028c2": {
+      "holder": "org_contacts.darnell-whitlock.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2ec5001c782069bc955fcc40bc0620a98b153c56fb29f862b7987fd0b2b689df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208391916
+    },
+    "42cf8a16-0b49-40f0-b7c1-1f6e713af7c9": {
+      "holder": "org_contacts.lucia-varela.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "7521959d52c75b2d9a8e0a1c53947ef2cbc301dea73c64302f1a8ae29eb3cea9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208390008
+    },
+    "69eb2c52-b9e8-4551-8200-4164ecfe500f": {
+      "holder": "org_contacts.lucia-varela.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2ec5001c782069bc955fcc40bc0620a98b153c56fb29f862b7987fd0b2b689df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208388860
+    },
+    "99083bd6-97c5-4f29-920b-8df3b91f259e": {
+      "holder": "org_contacts.darnell-whitlock.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "019f9932476752fc3f601ae7ebf8d929a9496fb2824d9f4736508f1e2f8f6e7d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 813
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208394761
+    },
+    "b2487970-10c3-46a3-a8f3-028af6f948b8": {
+      "holder": "org_contacts.darnell-whitlock.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "019f9932476752fc3f601ae7ebf8d929a9496fb2824d9f4736508f1e2f8f6e7d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208390990
+    },
+    "b5c9dc97-c499-4370-b920-cad837706c8e": {
+      "holder": "org_contacts.darnell-whitlock.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2ec5001c782069bc955fcc40bc0620a98b153c56fb29f862b7987fd0b2b689df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 655
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208394589
+    },
+    "c2399575-4a00-4c81-9dd7-3b9648f56dc0": {
+      "holder": "org_contacts.lucia-varela.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2ec5001c782069bc955fcc40bc0620a98b153c56fb29f862b7987fd0b2b689df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 522
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208391486
+    },
+    "d4387b1a-15dd-4783-b19d-5720aa854f09": {
+      "holder": "org_contacts.darnell-whitlock.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "7521959d52c75b2d9a8e0a1c53947ef2cbc301dea73c64302f1a8ae29eb3cea9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 980,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208393206
+    },
+    "d64192ea-6aa4-4462-b2b4-a8acc0824b02": {
+      "holder": "org_contacts.lucia-varela.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "feba335d8609df491597a255eaffac2c01e3daeb3b13ebbb5485cfcfac2b2e73",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797208386526
+    },
+    "dd2b402a-d35d-4909-a36b-dd825c3adb11": {
+      "holder": "org_contacts.lucia-varela.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "feba335d8609df491597a255eaffac2c01e3daeb3b13ebbb5485cfcfac2b2e73",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 776
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797208389731
+    }
+  }
+}

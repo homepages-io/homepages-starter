@@ -1,0 +1,190 @@
+{
+  "memos": {
+    "26e03c5c-552f-4eed-ab73-000518498e11": {
+      "holder": "org_contacts.wade-pruett.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "56b53b21580279f66654214d9e9563e28230c320f26e80faca73b0c4153b59be",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204946489
+    },
+    "278b20ec-b470-49ff-90cd-b6300f9efa3f": {
+      "holder": "org_contacts.corinne-haverty.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "98c76b006a78c70639c7f07a6c10a48c9aacc192f07a896734b49e7bb307297f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204898193
+    },
+    "6ce4bb07-b89a-4d09-84bc-ffea07710599": {
+      "holder": "org_contacts.wade-pruett.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "44e5e8649fce6b0d8fda7c2965d3eb750c5184ed649f7cae681a11bcffdf235d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204947381
+    },
+    "85148438-c423-48f7-b898-cb02856bce9d": {
+      "holder": "org_contacts.wade-pruett.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "44e5e8649fce6b0d8fda7c2965d3eb750c5184ed649f7cae681a11bcffdf235d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 412
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204955508
+    },
+    "8aa3addc-e08e-4230-98fd-a96e27ea3776": {
+      "holder": "org_contacts.corinne-haverty.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "44e5e8649fce6b0d8fda7c2965d3eb750c5184ed649f7cae681a11bcffdf235d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204925832
+    },
+    "930c4af9-4e83-487b-ab88-ac56eb16bc34": {
+      "holder": "org_contacts.corinne-haverty.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "98c76b006a78c70639c7f07a6c10a48c9aacc192f07a896734b49e7bb307297f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 509
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204919584
+    },
+    "aad77e79-a8af-4ef3-9195-ea81d089e2da": {
+      "holder": "org_contacts.corinne-haverty.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "61d0bd7009c9974afecad8b8cce9d6bd998d8e73beefd469d5b4b222715aa066",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204932356
+    },
+    "c06e404e-46b0-43a2-b8bb-d1e76a1139c0": {
+      "holder": "org_contacts.wade-pruett.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "61d0bd7009c9974afecad8b8cce9d6bd998d8e73beefd469d5b4b222715aa066",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 397
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204959328
+    },
+    "c81fe548-af29-45e5-bcdc-3f85b650c6cb": {
+      "holder": "org_contacts.wade-pruett.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "61d0bd7009c9974afecad8b8cce9d6bd998d8e73beefd469d5b4b222715aa066",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797204957385
+    },
+    "cce5d6e5-7414-4bd6-8c15-1cb17f835677": {
+      "holder": "org_contacts.corinne-haverty.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "44e5e8649fce6b0d8fda7c2965d3eb750c5184ed649f7cae681a11bcffdf235d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 609
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204935636
+    },
+    "f1899eec-8ee2-4e27-84d5-c20ddf48388f": {
+      "holder": "org_contacts.corinne-haverty.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "61d0bd7009c9974afecad8b8cce9d6bd998d8e73beefd469d5b4b222715aa066",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 462
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204942533
+    },
+    "fbcab70d-853f-4aa0-aabc-608728190fb2": {
+      "holder": "org_contacts.wade-pruett.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "56b53b21580279f66654214d9e9563e28230c320f26e80faca73b0c4153b59be",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 810
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797204952145
+    }
+  }
+}

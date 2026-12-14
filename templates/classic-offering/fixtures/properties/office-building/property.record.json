@@ -1,0 +1,4920 @@
+{
+  "marks": {
+    "commercial_spaces": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_100.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_100.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_110.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_110.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_120.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_120.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_130.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_130.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_140.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_140.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "commercial_spaces.suite_150.photos.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "commercial_spaces.suite_150.photos.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "contacts.june-harada": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "contacts.walt-brannock": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "floor_plans.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "floor_plans.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "hero": {
+      "by": "job",
+      "memoId": "9650ba67-22d7-4a3e-9268-2ea1d8d2e150",
+      "absent": false
+    },
+    "property_media.entrance": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.exterior-front": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.plan-suite-100": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-suite-110": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-suite-120": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-suite-130": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-suite-140": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.plan-suite-150": {
+      "by": "user",
+      "memoId": null,
+      "absent": true
+    },
+    "property_media.s100-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s100-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s110-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s120-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-file-room": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-kitchen": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-reception": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s130-service-closet": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-conference": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-front-office": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-front-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-lobby": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-lobby-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-reception-window": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s140-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-breakroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-hall": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-1": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-2": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-3": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-4": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-5": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-office-6": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-restroom": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    },
+    "property_media.s150-storage": {
+      "by": "user",
+      "memoId": null,
+      "absent": false
+    }
+  },
+  "memos": {
+    "00ed16e2-cc7a-4b11-b882-1980d4b8c21f": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-office-5",
+      "inputHash": "v2:59700fa9d1ec944d84cdb6e13a126103abe6021d21d9481a3918f34998db048d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "00f36187-0884-40ef-b14b-35d498231d96": {
+      "holder": "uploads.s100-office-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "cdd5987ea5a5eaf83abf71a5c0e004ca293dde7d9dd3bb814e930831d65f0cd2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1062
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205584715
+    },
+    "01d5d2d4-e4e9-498b-8296-182b42681f01": {
+      "holder": "uploads.s110-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "927d9aac1e502525ac893656633c7f36470b6cb479047873e09f6e54456eea1d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205611271
+    },
+    "03889f3e-7396-48a3-b8a3-f0462d54c13c": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-1",
+      "inputHash": "v2:0191ba8b33a0b30b681204510d79ee75eacca30ea6c457242ed50bf2a29ed2ee",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "06321108-5587-4cd0-b2bd-90279efb71b3": {
+      "holder": "uploads.plan-suite-140",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2f2fccc0f739ce8cbd7ace3a762a072be78b6287041f851ab692975ff181a54f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205858369
+    },
+    "07182eba-6322-4ff3-ba65-2ed7fc9aff1e": {
+      "holder": "uploads.s150-office-6",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "dc3ecbf5f129f4082fd974beff8ee128756108a9c5cc8739f3637c134e077cef",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1080
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205824486
+    },
+    "0776207b-7d97-4109-b8be-c0e2134812ad": {
+      "holder": "uploads.s110-restroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "87216ab443478ce245d9a9c35e3d1dafff1fdbe01b3244d6e1183280ee6ce0c1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205637269
+    },
+    "0ca73cc4-65cc-45b3-bcec-cfe57249b829": {
+      "holder": "uploads.s110-office-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "7f206469eb8faf76ff91623fe9e672b48d5d2f832ba407c43e72997f4043ca17",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 954
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205623754
+    },
+    "0e2587bf-8aff-4cd8-b9ea-884304fb25d3": {
+      "holder": "uploads.s120-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "4210b531e0543e9db2fc5643c1dec37ca218d337f936beaea280438e8717c7bd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 971
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205702491
+    },
+    "0e9f834e-bf4b-4458-8579-30029d175e5f": {
+      "holder": "uploads.entrance",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "68f49a5cb057d753809238cf3a646df885ef706679d04b4c683733efe61fec0a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205561611
+    },
+    "0f293942-0e5d-425c-be21-e8b6bd33514c": {
+      "holder": "uploads.s120-office-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "16f8aba6e33976b161bdc73de8a5d6921179bbc55251c1d82286024046ba6ab1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205686149
+    },
+    "131837c1-7014-436b-89df-3d385c391576": {
+      "holder": "uploads.s120-reception",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "18166d9139e0be84ceaf47a115e77e95dc5fe8da29c953701a5c992de7756486",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1543
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205659673
+    },
+    "139f2a0f-4551-46b8-a74f-51adaea68b0f": {
+      "holder": "uploads.s100-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d2cec244b14dfdc85c3a5f28ea450c01a66ecd4446e87e39aa8cf98fcdde61a4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1048
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205579274
+    },
+    "140c7c52-ea87-4359-a789-8a9be81dd339": {
+      "holder": "uploads.s150-restroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2b46180e176eed9ced9dc30b237ae431b0e25156422a70e5d0efa050071d45ed",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1123
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205835680
+    },
+    "14850400-953d-4ca0-8efa-73b38d420f48": {
+      "holder": "uploads.plan-suite-130",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "0b6261d36ca6d6474c40cf7bd344d01bd1797085f0517efc759207ec81f83c99",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1825
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205859038
+    },
+    "1788590f-0479-4595-9bbd-098809d1ec0b": {
+      "holder": "uploads.s150-hall",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "165339f6094df93e56d481f91ab15a8d2f1e3b001e462f3561641fb11aaa9886",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1001
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205799454
+    },
+    "17c7f74c-6a72-4976-951b-0ea63af39813": {
+      "holder": "uploads.s130-service-closet",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "741fa52080b32cd9adea276222b857b5288243481b03e1540880dd0bd26e181c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205763987
+    },
+    "1a61523c-26d9-426f-bff7-041dc9ec0d22": {
+      "holder": "uploads.s150-office-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "eaa66bdc35a4f284530d23a36729cfdb1261a26600659f7f730968b610ba022c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205805944
+    },
+    "1b927147-39e4-472a-911c-347628539583": {
+      "holder": "uploads.s140-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b53c27b2a0d91a0f5cd8e6dfac864a6fa41531ac0f402705ff0f42efadce73ab",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205786590
+    },
+    "1bcb0a51-2e55-454d-80d5-aa3aafc3fe3a": {
+      "holder": "uploads.s120-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5de32a53d6428e8e1c8309215ef5685aade0ef8e643f8f5911d43b3901d890cd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205662262
+    },
+    "1bd2b0bf-7eca-4548-b708-dfdd35b687a4": {
+      "holder": "uploads.s120-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5de32a53d6428e8e1c8309215ef5685aade0ef8e643f8f5911d43b3901d890cd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1149
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205667736
+    },
+    "1c9e179c-0313-4f12-a17a-d34705c363f0": {
+      "holder": "uploads.s150-breakroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "499998c50e33502bb0584b8d86bc5220906d8203ba316ae5a7e7f4ac2f6836d6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205825897
+    },
+    "1cff2341-e84e-4996-bb98-e76c69cd6493": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-front-office-2",
+      "inputHash": "v2:10a099fd2d227fd4fcece21f80cf51cbafea750f31e52dca89356445e5a7ddba",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "1ebe39d1-4b8b-4ca2-9bc2-0a3fa63a6083": {
+      "holder": "uploads.s150-office-5",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "3f43f89680f0ebf786a1c24b2a82b688fb55c6d70d0e17caf95a06886236c80b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205810533
+    },
+    "1f9d37ad-277b-4acd-bcee-d9c40cce97cb": {
+      "holder": "uploads.s120-restroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "24c418722d303631780693355ae793193624e8dcaae787a19a3cd0dd530702c5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205697791
+    },
+    "21801e03-7f67-4d46-978b-dc1efc75d48a": {
+      "holder": "uploads.s100-restroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5939d43ad7ab9030725e74c8e101b509a22c28b3597f87e5066b79c673c15550",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1666
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205608491
+    },
+    "21e373de-ef30-4041-ba7c-92c716326f28": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-file-room",
+      "inputHash": "v2:7945ca886c0c9bbe091cf3dee01006e4317b3896e01cc40a286506c10c4cda57",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "256ecb5c-541b-47b4-a2c2-b41c295029fe": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-150",
+      "inputHash": "v2:71e3b7382720dad2399fa46f3da823a5685085f3a6cdcafc79416a9fe1f30fa8",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "27ccad90-d571-4a40-a36b-63abddb60008": {
+      "holder": "uploads.s130-office-5",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9b8a4e635af6a48c78b66a1a8d0a2283928b261ed8db7c85903af350694c35df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1108
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205746919
+    },
+    "284e4535-a4c8-456a-8887-a60f21c88a3f": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-office-1",
+      "inputHash": "v2:0b57fa77850d8483480907c3be0a96a1e7933f339d0f6bd2b0cb22c0b2fe6247",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "289cf9e2-8169-4893-95fe-81d22bb43beb": {
+      "holder": "uploads.s110-office-5",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "c3e7277d28a82ec957da6b3c9e8fa679be6feafa42579a4145733703b04e57be",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1064
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205635102
+    },
+    "2be17da4-6833-44dd-89d3-2f95d57576ca": {
+      "holder": "uploads.s140-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "fdbd2bd3a682012cc7e2b2d4c6a1a8629287736571c3e16da55b868c497a9d4a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 950
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205793765
+    },
+    "2cce88bc-ff79-4d63-8757-43e6be5b6d3a": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-2",
+      "inputHash": "v2:219bc160468a0fd3a8e6d41930839db3402308a57785c3bf01f8cecdfae4a5dd",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "2dbab76b-5f22-4126-be77-6c0785fac2cd": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-6",
+      "inputHash": "v2:89b8b4dec9134eecb3ab12c12c661f081d6be832a2ee6aba0e10b6c0c87bc47d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "2e3fa107-32fe-4b6b-b8bc-fd6da8ab1943": {
+      "holder": "uploads.s130-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "f385b59402ff879a8b9c91cda227fc404c23190cb4bbe6694ca302c5d3fee356",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205719237
+    },
+    "3363d8a2-84eb-4b0f-9d39-bceab7ede04d": {
+      "holder": "uploads.s100-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9e05a4437bf8b0c407f274e7fa69bb42a4fd400f3b17ac8508e1f20cc750ae53",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 927
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205571487
+    },
+    "34b5fdd6-cf02-4dc8-81ff-5546cf62fbba": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-service-closet",
+      "inputHash": "v2:2cab78e60b4901ad1587a92236e3c2ac63ecf5d20c0606761bde5d4540030692",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "3555aae1-7e45-4e28-9b4e-af5e1bc54490": {
+      "holder": "uploads.s130-office-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d70d03d2aa8275670ab1e9e45ea0cd13214cc4bf92d5a4fa0f97324e61aa8208",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1022
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205740001
+    },
+    "3761188c-7258-41ca-b3bf-9f7bb59788a6": {
+      "holder": "uploads.s150-office-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "eaa66bdc35a4f284530d23a36729cfdb1261a26600659f7f730968b610ba022c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1180
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205814358
+    },
+    "3a30129a-e472-40b4-8d8f-04e51891b05f": {
+      "holder": "uploads.plan-suite-100",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "f0c5ba2f3853da79d52bea9b6a5852dbc9f33671adb896d576e770296ad90e8b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1622
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205841751
+    },
+    "3aa5ca5a-fa4e-4af1-81a8-2cc0c9b12eeb": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-140",
+      "inputHash": "v2:f4d1325253bace7fb2adf1ee239568ffcc3c160924bf691ca18c77321f77c30d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "3c7aaa88-ad1c-4b19-b047-6d863027769f": {
+      "holder": "units",
+      "bindingHash": "a884f82d9dae422ed818eab33a4efc31bd056dd8606625080b6df96122f59a0f",
+      "element": "",
+      "inputHash": "v2:02f9c064688f192ec62ac3bd9548c41e3c1539aa907ebfbf7cd2a61803dfb223",
+      "outcome": "abstained",
+      "wrote": null,
+      "verb": "write",
+      "decidedAt": 1797205916682
+    },
+    "3d2ca56a-c9e2-44e3-bfa9-ee698c3f146a": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-office-1",
+      "inputHash": "v2:762609b0f3fff5c34183e09805b824691962f8e758f5636370d14a17408ddba0",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "3fececf7-be6e-4752-832a-d3c001f74ded": {
+      "holder": "uploads.s140-conference",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "94d12fbe79f4ac60318d2cea8ee0d45355dd429f12841cd5d1f057800913ed89",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1140
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205788354
+    },
+    "40b68f16-d992-47cf-bd86-0ba8e2000abb": {
+      "holder": "uploads.s120-office-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "16f8aba6e33976b161bdc73de8a5d6921179bbc55251c1d82286024046ba6ab1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1214
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205689343
+    },
+    "44f06697-d667-4c76-96be-3a6b2a5036ad": {
+      "holder": "uploads.s110-reception",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9b309aded82423bde1a28ba618da800ca38856aefda79962feef17a7bc12f47c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1402
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205615078
+    },
+    "4506a53a-d871-4a4f-a951-b5ed2fc05c0a": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-file-room",
+      "inputHash": "v2:9c9bbd3ab3f57992bfa0f41b7a7dab78ed7b3649aa9bd6f0bd072e1c484c4b5f",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "46fb414f-3229-4790-a9e2-f2f5e437d13e": {
+      "holder": "uploads.s150-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "659274d4a55f8c58745b2f500106574a6f707c5808c8a245de02b8b1789f364e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1214
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205806865
+    },
+    "4a516a48-d688-44a4-bd8e-7eb670960755": {
+      "holder": "uploads.s100-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d2cec244b14dfdc85c3a5f28ea450c01a66ecd4446e87e39aa8cf98fcdde61a4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205567952
+    },
+    "4bb934ee-b3c4-4b88-ac4b-fde50b47330d": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "eacda999c08222113523a61647a00bc50801d4c56144d173b865f07cb1308265",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1183
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205573569
+    },
+    "4c135860-158f-46c9-bfa2-1a0acfd89c66": {
+      "holder": "uploads.s130-office-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b8f5affbde05b6fd66b6ab677ab9136e7989bc5890e284c5b03d852f606b1ccf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205728753
+    },
+    "4e0f0850-263d-40ae-8440-6cc142278d5b": {
+      "holder": "uploads.s120-reception",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "18166d9139e0be84ceaf47a115e77e95dc5fe8da29c953701a5c992de7756486",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205653091
+    },
+    "4f2e466c-ed09-4bce-81c8-a8b4a38e9d6d": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-reception",
+      "inputHash": "v2:4553d33b239d41792da9ee1cacb48b7fb7f6e694f2a472ae3a83cf99f8a48b6e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "4fa1c06a-8322-4fce-9e62-d3334952642f": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-reception-window",
+      "inputHash": "v2:95cab78a7d973a55f203b1aa5a147b69602302974cb734397cf29da96f2a3532",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "53aed864-a522-4ff4-b9de-b5e77160d794": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-office-4",
+      "inputHash": "v2:c7657dd2065baa9bce0878a64626f4b05de418b5e717487796a8326928f2bcf2",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "56400f72-4e4b-47de-86b0-3ccdec5ca326": {
+      "holder": "uploads.s110-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "927d9aac1e502525ac893656633c7f36470b6cb479047873e09f6e54456eea1d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 947
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205617313
+    },
+    "569d8486-92fa-4ce9-a626-43efc67bf51d": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-restroom",
+      "inputHash": "v2:e668be17c437231a0839483a8002d59277004e80df880931f7e200e24ec96176",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "57077319-a056-48d0-a676-2f5b7c9d9391": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "entrance",
+      "inputHash": "v2:d59ad3a2bdb66106c1dc053e94daab89757f7830ed26fcee4b91da573681286e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "5813afbb-577a-43f8-8f8d-638347c2ce06": {
+      "holder": "uploads.s100-reception",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "60f1a296b688317f5e36220e8355410f9356349cb8c83942ec655e61943dd0ec",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205591739
+    },
+    "583514ce-8579-49f8-8032-0aa3d8a7192e": {
+      "holder": "uploads.plan-suite-150",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "f439531fd280078da23f727cc19a3b3b25f8de57d6f78ce3c5d64651a010d7eb",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1352
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205866595
+    },
+    "5ab53cc8-aedb-4420-9e92-c020ed863172": {
+      "holder": "uploads.s140-front-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "72b806e1dfd4338281cd62a78c20abccface9b1cf9dac89fab27cd0bd2fb3a6d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1350
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205785459
+    },
+    "5aba5cc9-b408-4e98-85d4-ae789495a0bb": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-office-1",
+      "inputHash": "v2:e01a68f7fee4771a7cf43549a56dd30136884e4b1ed1061a72016a7c079c33b9",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "5c259134-a80b-4588-8bc7-3fcdc5b7d174": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-restroom",
+      "inputHash": "v2:8e919b28380a1f47506031473d1db19c839b26a1d39ef16a05941fac55c369de",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "5db09da5-7d11-4c5a-b334-7ce8d7730dc0": {
+      "holder": "uploads.s140-front-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "72b806e1dfd4338281cd62a78c20abccface9b1cf9dac89fab27cd0bd2fb3a6d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205781237
+    },
+    "5e1e4445-e554-47a3-adca-ad106b9b24d5": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-office-2",
+      "inputHash": "v2:a0ee5829c7b350624e53b94724c2537787f741f71977f60a564d2a4440da8351",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "5f294059-c9ca-4909-b44e-bfe89db4cdf0": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-office-3",
+      "inputHash": "v2:8ee9b81c64cdaf7296985de9cece87186f61e4a1a795813b8bc4e2c93ed17e44",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "618279b7-e7ec-4f8a-b3bc-ca231e86d35f": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-130",
+      "inputHash": "v2:9f19d8ca2be341a794ee7f5a051b2e0dd78ff46a3af610c48434c0ee2f1cae21",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "63fe0739-fd8d-4979-9728-96a07a029d09": {
+      "holder": "uploads.s130-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "f385b59402ff879a8b9c91cda227fc404c23190cb4bbe6694ca302c5d3fee356",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1209
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205724761
+    },
+    "66bdb3e7-b53c-41bf-a80b-b91079219dd7": {
+      "holder": "comparables",
+      "bindingHash": "2031f440f8644d62d4bc16ab5d523c9770645015ddcc38e679d4adca7304a28f",
+      "element": "",
+      "inputHash": "v2:6ab9b4a604174968574d97b837b35cab680771bd266380d66137c03c7c5bbefb",
+      "outcome": "abstained",
+      "wrote": null,
+      "verb": "write",
+      "decidedAt": 1797205908770
+    },
+    "672d1860-fd6c-4bd4-aad6-40d8963d1712": {
+      "holder": "uploads.plan-suite-110",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "87ee5c804ba7baa68334bbabef27b445e34e166294cb7f74bf326762ea195b6a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205844714
+    },
+    "67dd5e7e-ad67-4a14-8f21-d46609f233bf": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-reception",
+      "inputHash": "v2:7f3bc42267487e8b1f0d698ef16afcce976141179d05d59ea8d569cb26d09d92",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "695446ed-9779-45a3-8986-97a4d7cbc450": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-kitchen",
+      "inputHash": "v2:d842620873c222de010abcab5c0564eb4c4e8281d3cde1d5a873d0278550076e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "6d6e6609-3e2f-49e2-b743-67b9a48f1241": {
+      "holder": "uploads.entrance",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "68f49a5cb057d753809238cf3a646df885ef706679d04b4c683733efe61fec0a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1047
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205576411
+    },
+    "6e3c0bda-0704-4c8f-8473-817d4dd9046e": {
+      "holder": "uploads.s130-file-room",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "53bace31f489297d5af47ee63886de8b8192718b08094f95cdd887e8ebe39ee7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205750876
+    },
+    "73dfe7c4-3e69-4762-8f19-8159ef2a922d": {
+      "holder": "uploads.s110-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2809676265b71fff64c84d9b395e4b8a964e443006c388010e7bf0306253dfa4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1637
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205642511
+    },
+    "77ce5374-ddfe-4b70-84ad-586168bc8cdb": {
+      "holder": "uploads.s150-breakroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "499998c50e33502bb0584b8d86bc5220906d8203ba316ae5a7e7f4ac2f6836d6",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1377
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205830039
+    },
+    "77d3ca9a-0a08-4697-b9c2-fd1583301b10": {
+      "holder": "uploads.s100-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5340c09c915b6311febebb04fb789a9c2bebb2241b1f48acb272efc26cea2aa5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205600164
+    },
+    "784a689e-3458-4d0a-88cb-61abb9210953": {
+      "holder": "uploads.s110-restroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "87216ab443478ce245d9a9c35e3d1dafff1fdbe01b3244d6e1183280ee6ce0c1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1491
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205647428
+    },
+    "7c0da0cb-6071-44ed-9a86-d86f95cbf56b": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-reception",
+      "inputHash": "v2:20a929aa87d431afe3899130e6c1bb46ee1a6383ba52b42dff3062c12d663daf",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "7c4cbb15-360e-42b5-b8d8-caefdc75d969": {
+      "holder": "uploads.plan-suite-100",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "f0c5ba2f3853da79d52bea9b6a5852dbc9f33671adb896d576e770296ad90e8b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205839373
+    },
+    "7eb14cc9-b172-4e7b-950f-21c4e434739c": {
+      "holder": "uploads.s120-office-5",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d6e6145de95540f1d27704e68cc43b7c335dd0efd0f22160a4cf699c2dd8ab0b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205693331
+    },
+    "806effdf-ba8a-44b0-8acc-0b07c57062bd": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-office-2",
+      "inputHash": "v2:430948e64ba1eb01358dee3c01d8de346134f0618ef457be9f4a733fe9c30580",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "8326d1b9-1547-490e-bbaf-2e6bd26214a8": {
+      "holder": "uploads.s140-front-office",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "ea0e22dae945f8e10f7ce15f495a9f49b80075547b2b3afb293675b0a0bbc1e9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205778333
+    },
+    "8355d102-9a8a-43f2-822b-86bb7d1c595b": {
+      "holder": "uploads.plan-suite-140",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "2f2fccc0f739ce8cbd7ace3a762a072be78b6287041f851ab692975ff181a54f",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1091
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205861715
+    },
+    "837079d4-2361-487b-a5ba-78b22a5312ae": {
+      "holder": "uploads.plan-suite-130",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "0b6261d36ca6d6474c40cf7bd344d01bd1797085f0517efc759207ec81f83c99",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205852146
+    },
+    "83783946-9923-4789-8a3a-24a3886d3bf7": {
+      "holder": "uploads.s130-office-5",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9b8a4e635af6a48c78b66a1a8d0a2283928b261ed8db7c85903af350694c35df",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205741032
+    },
+    "8595c8e3-fd12-413b-b7c1-dfa9eda4a8f6": {
+      "holder": "uploads.s120-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "0e38dec186a4b5acf89b34f5768a51350ffcd2107eafd86ea92a75152e6afc0d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205665677
+    },
+    "85b82dfc-91ef-4ccd-a8cb-7e571ad034cd": {
+      "holder": "uploads.s110-office-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "7f206469eb8faf76ff91623fe9e672b48d5d2f832ba407c43e72997f4043ca17",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205619801
+    },
+    "86f23947-e1a3-4dcd-8192-3f969e48c104": {
+      "holder": "uploads.s100-file-room",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "ec832d5223c8e27942c997e63203d6ae23df9b8655362a4a2a7655556bcfea4c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205594699
+    },
+    "875cef84-d477-4058-98cf-d4889cdeaa27": {
+      "holder": "uploads.s100-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "5340c09c915b6311febebb04fb789a9c2bebb2241b1f48acb272efc26cea2aa5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1283
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205607155
+    },
+    "8782440d-40e8-4512-9d65-e20ecd2f7e8b": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-office-1",
+      "inputHash": "v2:4f62a417217aa57833ec6abdfadb25772fbc30d089c5ac796177a225d1698cf3",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "894d8972-7f70-45a2-8e74-2b84ab5afcd2": {
+      "holder": "uploads.plan-suite-120",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "961b7afd1d7d1292eeea5414ff87d0ea4ef17280168f7c2ef15206d0f7124718",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1109
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205856078
+    },
+    "89675968-a280-4954-9ca7-a6e18340d3f9": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-lobby",
+      "inputHash": "v2:3b0af0daca416cd8bb6c3ca408c74468fd960e8dd9374e71adec781efeda3553",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "8ae8dbdb-06f1-45ef-bf25-1ac577e34782": {
+      "holder": "uploads.s140-lobby",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "0b8a96137bb52d20f63bdd4aa62d5ff2f4a6b79d755b375b1233e608faba3d9c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1417
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205772943
+    },
+    "8c76d58a-22e1-4843-9863-f5cf16018909": {
+      "holder": "uploads.s130-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "705e29207b6b6014ae656537df6b472590278006b4510cf13889dffdc3327a3e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205745364
+    },
+    "8e718afd-2846-4173-b452-fd83add18c31": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-120",
+      "inputHash": "v2:6b7c210f899a7e18720057e421a494156b435e09ae2b6e0a85dee9cd1141b6e6",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "8f1beb1d-2ff8-44ca-9e0f-d30e88f4ecb2": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-conference",
+      "inputHash": "v2:f108c80ec6d17bff6acaf8f3a77052863108f84851be2e443ebc2e68058e3309",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "901e3179-d081-4802-bd89-3f52a9cc5d4d": {
+      "holder": "uploads.s150-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "7938525573d8f35ba45be1d0178b84ac5a351549af0d9bdbc0e25705b81cc757",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1038
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205803895
+    },
+    "90405a29-d82d-420d-9f24-33f8721eac25": {
+      "holder": "uploads.s120-office-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b86d5eb3b6982064b587e5a146d62afdd737f41fb7b3dbc569fa5a5a64797af1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205676402
+    },
+    "9223a5a0-6284-4722-9f20-fe4ddb681442": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-hall",
+      "inputHash": "v2:ec9a39171f29adc939bafc06a6bf15944be9384451320a9b813aee902d2681c6",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "92e372fd-05ba-4bb6-8133-5572c4299982": {
+      "holder": "uploads.s150-storage",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "9bd7a8b26424cae839447bc65cf2f142b581b624831a8b1813c37ac955b25766",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1001
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205836743
+    },
+    "933cb0fc-8483-4782-b647-20970e8e617b": {
+      "holder": "uploads.s100-restroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "5939d43ad7ab9030725e74c8e101b509a22c28b3597f87e5066b79c673c15550",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205604561
+    },
+    "94ec2467-6561-400d-830a-a7d0837c6437": {
+      "holder": "uploads.s140-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "fdbd2bd3a682012cc7e2b2d4c6a1a8629287736571c3e16da55b868c497a9d4a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205789068
+    },
+    "95068e59-fe0c-49c4-bf0d-d033bf328ea0": {
+      "holder": "uploads.s140-lobby",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "0b8a96137bb52d20f63bdd4aa62d5ff2f4a6b79d755b375b1233e608faba3d9c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205767777
+    },
+    "9650ba67-22d7-4a3e-9268-2ea1d8d2e150": {
+      "holder": "hero",
+      "bindingHash": "ea87fdb6eaaa937484843e013e5ce4e39b11d0e85eda40c50b9f2ad371c97c46",
+      "element": "",
+      "inputHash": "v2:064cafa14109e25f0dd06becf9150255d0cef0a68a8c9e9bfd62cbcd1c2ae7a3",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [
+          "hero"
+        ]
+      },
+      "verb": "pick",
+      "decidedAt": 1797205912703
+    },
+    "9780fc3d-2359-43ce-aef6-f5fa6428e76c": {
+      "holder": "uploads.s120-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "0e38dec186a4b5acf89b34f5768a51350ffcd2107eafd86ea92a75152e6afc0d",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 994
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205671675
+    },
+    "97cd7f16-7cdb-452c-a2e2-91e9a53eb245": {
+      "holder": "uploads.s110-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2809676265b71fff64c84d9b395e4b8a964e443006c388010e7bf0306253dfa4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205633065
+    },
+    "97f50879-9c88-4de0-a13b-700b0b16bea1": {
+      "holder": "uploads.s140-lobby-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d21c62c7d0d3ed243ae1dcd3693a5d7736c03c5af68ec14d699f0e19e91c2539",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1509
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205777377
+    },
+    "9943bca6-a3fd-47fc-b289-33ae316ae5e9": {
+      "holder": "uploads.s130-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8ec19b252597a8fbd7cb1af981a43141e94403248c622bf9e2b7418eae6f2fd9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 884
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205716863
+    },
+    "9b22d67e-c359-4980-9bd6-36eed7261431": {
+      "holder": "uploads.s130-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8ec19b252597a8fbd7cb1af981a43141e94403248c622bf9e2b7418eae6f2fd9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205709503
+    },
+    "9d0b5dc0-3e00-4c56-89c0-9a3319d451c4": {
+      "holder": "uploads.s140-lobby-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d21c62c7d0d3ed243ae1dcd3693a5d7736c03c5af68ec14d699f0e19e91c2539",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205771113
+    },
+    "9d55cddc-0bb4-495f-84e6-fbeccaf6a1c9": {
+      "holder": "uploads.s110-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "aee5a76fea8d152cd82683dba6e75023671864049890175d07d374f9d83573c4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205612359
+    },
+    "9f33bfc6-1550-43e6-8cf1-6bafe9ab7de5": {
+      "holder": "uploads.s130-file-room",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "53bace31f489297d5af47ee63886de8b8192718b08094f95cdd887e8ebe39ee7",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 991
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205759956
+    },
+    "9f734bdd-1224-4b75-b13f-09939809f9e4": {
+      "holder": "uploads.s100-office-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "c7686ea1267e01e24bdf919146ad3e68d00c072d58d96861d7880eb785a98fcf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1140
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205589767
+    },
+    "a2e015a7-8f73-439a-a6f2-5227db5c9f30": {
+      "holder": "uploads.s150-office-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "b2461da14ceb7e29700611e4160b2a14dc1fb984c948fcbf2bee9576fe25a95e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205803143
+    },
+    "a337cc06-0505-4246-9287-669061b18122": {
+      "holder": "uploads.s140-restroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "a06b25b0d1693cf0f121cd282664d3745e51621b85de8eae3bef1c692c911d31",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1100
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205796292
+    },
+    "a3d43f11-fd94-4648-9b3e-e4ed1cf3e34a": {
+      "holder": "uploads.s120-office-5",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "d6e6145de95540f1d27704e68cc43b7c335dd0efd0f22160a4cf699c2dd8ab0b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 869
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205694604
+    },
+    "a422d7ea-debd-45a8-a5a6-c7516907c86e": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-restroom",
+      "inputHash": "v2:eb222056bb3944c468f6255aa30770a36a306bf8dc07ddbe34e5e99339c275e6",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "a6338294-fdb3-46bb-ab08-e5b9e21d5bb6": {
+      "holder": "uploads.s140-office-1",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b53c27b2a0d91a0f5cd8e6dfac864a6fa41531ac0f402705ff0f42efadce73ab",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1180
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205790120
+    },
+    "a95754fb-c138-4044-b6e7-4e569aaddbc0": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-office-4",
+      "inputHash": "v2:e3404d9eebd1a713affd17cf81415f50d076b5d092f23491523ee8ddada020ef",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "af1cc3e5-3362-44b7-a9c7-97d23924ff2e": {
+      "holder": "uploads.s130-reception",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "283663e8e566c7ebe1b6a23f680d03e4ea0e50e89dbdfa122245854d4e235950",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205700214
+    },
+    "af26f4c5-e6d7-406f-9143-5a2877dc5eb4": {
+      "holder": "uploads.s140-reception-window",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "db5a16b1a10b767b195f330bda8f418ef35e47fc522b080c95d28dded60083fe",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1158
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205780203
+    },
+    "b0575e81-e1ae-42c3-bf0a-d430e23ce00c": {
+      "holder": "uploads.s150-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "7938525573d8f35ba45be1d0178b84ac5a351549af0d9bdbc0e25705b81cc757",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205800387
+    },
+    "b0e2e476-f667-4a77-970c-776e2894e0b4": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-storage",
+      "inputHash": "v2:32d28f568ec3796202cc7ea0333e1115cc1b1629710463e80474257b411f7934",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b2986c72-d654-44e1-98e4-db8f32497dda": {
+      "holder": "uploads.s110-reception",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9b309aded82423bde1a28ba618da800ca38856aefda79962feef17a7bc12f47c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205609601
+    },
+    "b2c4eba7-3e3f-478a-953f-183e907ba2cb": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-office-5",
+      "inputHash": "v2:10f6ce9ec715f1cd89808754c86d3a6a3a257aeee158ea8ea51b36aae92a17cb",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b2f01cba-84b4-43bc-89c8-823ad8cd450d": {
+      "holder": "uploads.s120-office-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b86d5eb3b6982064b587e5a146d62afdd737f41fb7b3dbc569fa5a5a64797af1",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1117
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205682076
+    },
+    "b2fe3233-4905-44aa-98bd-32393bddcb97": {
+      "holder": "uploads.s140-conference",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "94d12fbe79f4ac60318d2cea8ee0d45355dd429f12841cd5d1f057800913ed89",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205783942
+    },
+    "b3c83546-dae7-4f78-ab26-bbe9c2fce3e6": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-kitchen",
+      "inputHash": "v2:f723d0d680625a17681e8cab53cde78f660347d1c9050c639f5cc45fc625f03a",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b3d18ea2-5107-4c67-8ab9-d7596823dc76": {
+      "holder": "uploads.s110-office-4",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "19e2d9128827a525ec20de1cecfbc9961910a3a3e268b99df4e2f91acaf2ac48",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 996
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205630859
+    },
+    "b4f86540-bc7f-40e4-a508-aae014adce9e": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-office-1",
+      "inputHash": "v2:cb74570346fadaeafe2fa3e67efce18a9fb90627d627f4b344e993ac6e57c5d6",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b4fbf023-208f-4da6-a8a8-6fa6044054ba": {
+      "holder": "uploads.plan-suite-150",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "f439531fd280078da23f727cc19a3b3b25f8de57d6f78ce3c5d64651a010d7eb",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205863368
+    },
+    "b5c4b9a0-3fe9-44aa-af25-f3a313c31c1e": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-reception",
+      "inputHash": "v2:aa3a02f83defcd817f608553638bd77a4db4351a97978e5e48cbe3a072b45dc4",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b773378e-9001-41a9-8cc2-3c2d86469103": {
+      "holder": "uploads.s100-office-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "c7686ea1267e01e24bdf919146ad3e68d00c072d58d96861d7880eb785a98fcf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205586583
+    },
+    "b7897245-52ff-45a6-b5bd-ac42cd71c607": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-5",
+      "inputHash": "v2:fa2c47dc3fbf50c8fda23c75e68d913d0c2af1be7bff8c21062c9f43a4dbc085",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b7d1c730-4a8d-467c-ba3d-d1251a087d1c": {
+      "holder": "uploads.s110-office-5",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "c3e7277d28a82ec957da6b3c9e8fa679be6feafa42579a4145733703b04e57be",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205627889
+    },
+    "b80e8a8a-a72e-4b7b-9c67-2f27fa249ffa": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-office-2",
+      "inputHash": "v2:22a4a7aeda7a6230233dc74da15a54c16a5f25aa4429c41411ce6fe142185fb3",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "b9304823-89bf-44d4-9717-b5f334c48e7e": {
+      "holder": "uploads.s100-reception",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "60f1a296b688317f5e36220e8355410f9356349cb8c83942ec655e61943dd0ec",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 740
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205597238
+    },
+    "bf5a8d5d-054d-4c09-bb04-9b3b1e05242c": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-office-4",
+      "inputHash": "v2:34c98d8ff4f55538e608731d05aae8779972faad6011c3747de0cc5b4b5c2b6e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "c05861dd-7ea4-405a-820e-d9a094da9c9d": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-office-4",
+      "inputHash": "v2:867a2a38a27ca49676b83a1dea72d016e10d843cb42ce83b3fc9dddd7338ba9b",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "c0b19977-328b-4925-8444-395b1e19449a": {
+      "holder": "uploads.s100-file-room",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "ec832d5223c8e27942c997e63203d6ae23df9b8655362a4a2a7655556bcfea4c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1350
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205602200
+    },
+    "c369e8ad-416b-4d81-9246-0a83e594d4e3": {
+      "holder": "uploads.s130-kitchen",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "705e29207b6b6014ae656537df6b472590278006b4510cf13889dffdc3327a3e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1470
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205754267
+    },
+    "c4194409-5dc5-4b5b-8d63-0d9012870b4b": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-office-3",
+      "inputHash": "v2:5310dd4c7034607188d10caa1271273408818a0ab9137361526bdcf6fa729a9d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "c9fd0f9c-fa7c-409e-9945-6fc5a215877b": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-110",
+      "inputHash": "v2:1765093d1ae3eb33a1590e0af23f515dcd59890c4579af8f37028d8b57133faf",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "cc0e50ab-d91d-4665-a95b-3284559e62ec": {
+      "holder": "uploads.s130-service-closet",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "741fa52080b32cd9adea276222b857b5288243481b03e1540880dd0bd26e181c",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1207
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205765481
+    },
+    "ce18a0dc-98fb-4aff-9f65-8d2a8771d8d5": {
+      "holder": "uploads.s140-reception-window",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "db5a16b1a10b767b195f330bda8f418ef35e47fc522b080c95d28dded60083fe",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205775078
+    },
+    "ce2600a9-e13e-4d4c-ba62-c0b37b493f62": {
+      "holder": "uploads.s150-office-6",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "dc3ecbf5f129f4082fd974beff8ee128756108a9c5cc8739f3637c134e077cef",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205818894
+    },
+    "cebea317-2817-4bfe-b198-c45da6cb5e0c": {
+      "holder": "uploads.s130-reception",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "283663e8e566c7ebe1b6a23f680d03e4ea0e50e89dbdfa122245854d4e235950",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1363
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205715215
+    },
+    "d1de4243-6996-4bee-9450-6fb1101939c2": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-breakroom",
+      "inputHash": "v2:3c8e53d232a36aaec86a5eccaeb26f2fd98bc958c145b4f69775e10aea54ed0b",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "d293e09c-080a-4279-a5e8-e0b69057ab43": {
+      "holder": "uploads.s130-office-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "d70d03d2aa8275670ab1e9e45ea0cd13214cc4bf92d5a4fa0f97324e61aa8208",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205736338
+    },
+    "d4ea6507-6841-4904-a0bc-3d2530621cf9": {
+      "holder": "uploads.s140-restroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "a06b25b0d1693cf0f121cd282664d3745e51621b85de8eae3bef1c692c911d31",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205791493
+    },
+    "d5fc44c8-bd23-4af7-9041-6b8a2ac0764d": {
+      "holder": "uploads.plan-suite-120",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "961b7afd1d7d1292eeea5414ff87d0ea4ef17280168f7c2ef15206d0f7124718",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 2360,
+          "height": 1640
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205846467
+    },
+    "d78ef980-4aec-4d76-a1fb-df7f0765db0c": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "exterior-front",
+      "inputHash": "v2:721864735a36dca5f4f33d2f0f4e87a6958b3d1aa65ea0de12f19cd58ded9709",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "d804fff8-3a7c-4c83-bdef-11a470bb17ee": {
+      "holder": "uploads.s100-office-1",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9e05a4437bf8b0c407f274e7fa69bb42a4fd400f3b17ac8508e1f20cc750ae53",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205565543
+    },
+    "d89d8c33-b1a4-42ad-8e46-e1b4b8746f42": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s120-office-2",
+      "inputHash": "v2:ac577b77f13ae072e729ca43ae314485a226a3a0543d384520e2a644b3a140e7",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "da593a9c-85b4-4885-94fd-18192467d149": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-restroom",
+      "inputHash": "v2:6a60970edf850a29b0b61328645a29227293cfefb4f14f57fe9f2d225a5a1de0",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "dca4054a-8ad9-4d65-a3e1-31f0d3321c82": {
+      "holder": "uploads.s100-office-3",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "cdd5987ea5a5eaf83abf71a5c0e004ca293dde7d9dd3bb814e930831d65f0cd2",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205582811
+    },
+    "dd2c543d-9c69-4572-80a5-6bbe22870519": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-lobby-2",
+      "inputHash": "v2:dacea57e0db3c84bda354dacb2a75c0583a0cea438e3f5c7b052a94650594997",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "dd5f496c-93c0-47af-b5df-e5fe6531e752": {
+      "holder": "uploads.s110-office-2",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "aee5a76fea8d152cd82683dba6e75023671864049890175d07d374f9d83573c4",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 893
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205620629
+    },
+    "e14e23ae-36dc-4afe-925e-25598081c63a": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-3",
+      "inputHash": "v2:4a71d9c0d86a6c217e964d481d26542b2918b924007cad600f8784904376b26e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "e4444840-ea86-4cbb-845a-19b0efaa7b48": {
+      "holder": "uploads.exterior-front",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "eacda999c08222113523a61647a00bc50801d4c56144d173b865f07cb1308265",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205559183
+    },
+    "e468f9df-fb2f-4c7b-bd2d-aa5146d95504": {
+      "holder": "uploads.s120-kitchen",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "4210b531e0543e9db2fc5643c1dec37ca218d337f936beaea280438e8717c7bd",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205696057
+    },
+    "e60b6251-a9b2-4703-b5b6-162af7a88848": {
+      "holder": "uploads.s150-office-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b2461da14ceb7e29700611e4160b2a14dc1fb984c948fcbf2bee9576fe25a95e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1038
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205808693
+    },
+    "e61be325-7d08-4bc7-ae99-59993dd746cf": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-office-3",
+      "inputHash": "v2:ed023ffb217059b877daec4a85fcd35c3789153e8981bf1c74b5d316f4d7fa44",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "e864f0f3-4072-4b33-892c-bf37ef7e8b22": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s140-front-office",
+      "inputHash": "v2:ab9106f3bf17698ed0e16dc74aa2636de5947a7df944c08be3f4362aec347c3d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "e96a9048-7f71-40ae-83c6-6cde30b558e6": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-office-3",
+      "inputHash": "v2:31ee7183b9fec809213c62b3516aff6bdf765da5665c8ec0b56d79099d8e9730",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "eacb84dd-03d4-4075-a069-37b221d698a5": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-office-5",
+      "inputHash": "v2:6e99f0a6f004a4ba923f1421b00cfe54082e4d005bfe23036b2c1cf316c5c73e",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "eacf12d3-bd40-472b-9f1a-07e816505cc2": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s100-office-2",
+      "inputHash": "v2:704f2b252d3f3ff487d6683ae239178c4d0ad0bffe1e1f9243d9559d9e4de39d",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "eb1d1d93-caed-4501-929f-c5a020019c79": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s130-kitchen",
+      "inputHash": "v2:dcaee262f00e6730d46dcb9f95b39da1e1c032f7c86114845f2c2d6f53ab3e1b",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "eca775c9-6a15-4fc1-bc35-6b50cdeb942a": {
+      "holder": "uploads.s130-office-3",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "b8f5affbde05b6fd66b6ab677ab9136e7989bc5890e284c5b03d852f606b1ccf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1059
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205733624
+    },
+    "ecc46709-4830-4976-b826-92b7e06d4465": {
+      "holder": "uploads.s120-restroom",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "24c418722d303631780693355ae793193624e8dcaae787a19a3cd0dd530702c5",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1343
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205705976
+    },
+    "eebe6751-93cd-4b22-8f86-b3eb48f6ffb7": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-office-4",
+      "inputHash": "v2:0df3bd1424d844803faff32b629f5ec24383070c0f78f2ddc0c12da39ce8c197",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "ef4721c9-d1e5-403e-b64c-4f71914e9879": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s110-kitchen",
+      "inputHash": "v2:94c948e30cf3d49b2167c0c3c4a9ecb144514844e66c9395afb678f44fb9a3a4",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "ef66e4f6-8cb1-45b5-9438-746f832a2e1f": {
+      "holder": "uploads.s110-office-4",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "19e2d9128827a525ec20de1cecfbc9961910a3a3e268b99df4e2f91acaf2ac48",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205624345
+    },
+    "ef6efcc9-c0a0-408d-933f-708f5bb3b1f7": {
+      "holder": "uploads.s150-hall",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "165339f6094df93e56d481f91ab15a8d2f1e3b001e462f3561641fb11aaa9886",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205795225
+    },
+    "f0694abb-8ad0-471a-9bd2-fb3e09d4048b": {
+      "holder": "uploads.s150-restroom",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "2b46180e176eed9ced9dc30b237ae431b0e25156422a70e5d0efa050071d45ed",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205827898
+    },
+    "f07065d6-72e3-4be6-9eaf-d4b142997a81": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "plan-suite-100",
+      "inputHash": "v2:31acee5de30868335fb7cce5b89df55044d8ea4cdb351b16e926e74c27cd6414",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "f192a3c3-d2e7-45bd-b674-90dc230be640": {
+      "holder": "uploads.s150-storage",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "9bd7a8b26424cae839447bc65cf2f142b581b624831a8b1813c37ac955b25766",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205831843
+    },
+    "f233b9ac-e2a7-476e-b767-f180c9246b61": {
+      "holder": "uploads.plan-suite-110",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "87ee5c804ba7baa68334bbabef27b445e34e166294cb7f74bf326762ea195b6a",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1962
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205850227
+    },
+    "f3dad07e-ea2b-46a6-a97d-38653b711e70": {
+      "holder": "uploads.s150-office-2",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "659274d4a55f8c58745b2f500106574a6f707c5808c8a245de02b8b1789f364e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 1440,
+          "height": 1080
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797205801523
+    },
+    "f44309d3-6923-4f94-9f4a-dc1d5edd230f": {
+      "holder": "property_documents",
+      "bindingHash": "07496a354ff341d83eab21466219b7679c50ed0a08c2440c1cacce117a871058",
+      "element": "s150-restroom",
+      "inputHash": "v2:9b2ec2f230c2f62c63eb40c6ee3d3fdf2841f44b35621ef43d01654edfa5b28a",
+      "outcome": "excluded",
+      "wrote": null,
+      "verb": "pick",
+      "decidedAt": 1797205906065
+    },
+    "f5f2b25c-d9ca-4f40-8c56-396721294991": {
+      "holder": "uploads.s150-office-5",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "3f43f89680f0ebf786a1c24b2a82b688fb55c6d70d0e17caf95a06886236c80b",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1024
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205821830
+    },
+    "fcba99d1-1508-40a7-8753-fc4b706a60ae": {
+      "holder": "uploads.s140-front-office",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "ea0e22dae945f8e10f7ce15f495a9f49b80075547b2b3afb293675b0a0bbc1e9",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 1141
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797205782772
+    }
+  }
+}

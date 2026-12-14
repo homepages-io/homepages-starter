@@ -1,0 +1,283 @@
+{
+  "memos": {
+    "0f1e1448-52c4-4b88-9105-1e6d1f170177": {
+      "holder": "org_contacts.marisol-ibarra.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "875dcb5e898f92e1befd1593cdd303cdd9691ed4274b584f90b8a2d10a179493",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206328916
+    },
+    "114460dd-98bf-4275-8d46-8fd03bdccf43": {
+      "holder": "org_contacts.rohan-desai.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 448
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206334367
+    },
+    "19d81dd4-daaa-41f4-a4a0-9559db9bdde9": {
+      "holder": "org_contacts.marisol-ibarra.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206332282
+    },
+    "1b351740-c823-414f-b83d-7abbcfcf20ab": {
+      "holder": "org_contacts.rohan-desai.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "ccbbc0cd2558f8cd5fbf0e3624f866537fa9f956470333356e73e4bb54b70a49",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206320660
+    },
+    "1ea0bbdc-35fc-486a-8340-0de03e7bea07": {
+      "holder": "org_contacts.rohan-desai.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 740
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206327889
+    },
+    "35c7e7be-c400-4e2a-8631-bd1be90d9a6c": {
+      "holder": "org_contacts.rohan-desai.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206323484
+    },
+    "4a4d5bc4-2fca-4964-912a-634d04208249": {
+      "holder": "org_contacts.monique-albright.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 504
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206322696
+    },
+    "4c6ab036-decb-4164-a969-be869b66e4da": {
+      "holder": "org_contacts.marisol-ibarra.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206329372
+    },
+    "5cd9116f-a78f-4962-8c5d-08b4189e82bd": {
+      "holder": "org_contacts.monique-albright.logo_dark",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206318428
+    },
+    "5e91ff24-40b6-4617-80ba-9e7e6a29e3f1": {
+      "holder": "org_contacts.marisol-ibarra.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "875dcb5e898f92e1befd1593cdd303cdd9691ed4274b584f90b8a2d10a179493",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 707
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206331791
+    },
+    "68138055-b163-4030-9508-9dacf4074636": {
+      "holder": "org_contacts.monique-albright.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "34dc6d94f62d6dfb3b0c9516c487a14bebe62efb10f8c642ca4d8f3d4c4c7fbf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 642
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206328270
+    },
+    "792fd406-d0e8-4e8d-865a-5346c63e63d1": {
+      "holder": "org_contacts.rohan-desai.headshot",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "ccbbc0cd2558f8cd5fbf0e3624f866537fa9f956470333356e73e4bb54b70a49",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 471
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206324352
+    },
+    "8edd5529-547d-4fce-9e7e-8f0a7d5ceffe": {
+      "holder": "org_contacts.rohan-desai.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206324984
+    },
+    "8febff2e-a114-40be-a2d2-bc2b784a3945": {
+      "holder": "org_contacts.monique-albright.headshot",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "34dc6d94f62d6dfb3b0c9516c487a14bebe62efb10f8c642ca4d8f3d4c4c7fbf",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 800,
+          "height": 1000
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206316073
+    },
+    "b6302dd5-1b55-4c76-b208-c8c1b49183c6": {
+      "holder": "org_contacts.monique-albright.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 417
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206332737
+    },
+    "daf18309-bb56-4a15-bfcc-4efa290f9c9c": {
+      "holder": "org_contacts.monique-albright.logo_light",
+      "bindingHash": "e5b16df7803cc9201686ad7f1101d41c4b51847c5295d75567f99ec69bb90dd9",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "width": 960,
+          "height": 220
+        }
+      },
+      "verb": "probe",
+      "decidedAt": 1797206320019
+    },
+    "e4bfc17e-23a7-4b31-97d8-027633e9708c": {
+      "holder": "org_contacts.marisol-ibarra.logo_light",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "42cfd851fb9985a35da4a266e9f4f092edc357faf907bd1659b59a185038ab47",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 370
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206334939
+    },
+    "ebe2e022-7162-47de-88d6-6b333ec2143a": {
+      "holder": "org_contacts.marisol-ibarra.logo_dark",
+      "bindingHash": "91a8616e8f8c4530be127ca2474ed51af84d0d0b0dccddc436dee77320388a49",
+      "element": "",
+      "inputHash": "8f5cd4a2546e514f768c3c4af509659ba882df5c2df6e9872df167e5f7e99b7e",
+      "outcome": "wrote",
+      "wrote": {
+        "paths": [],
+        "output": {
+          "accountChars": 560
+        }
+      },
+      "verb": "understand",
+      "decidedAt": 1797206340826
+    }
+  }
+}
