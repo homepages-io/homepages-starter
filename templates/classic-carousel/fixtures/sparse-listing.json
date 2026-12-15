@@ -193,9 +193,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=1745215188098663272&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 3024,
-                "attribution": "Harrison C. Davies"
-              }
+                "height": 3024
+              },
+              "photo_credit": "Harrison C. Davies"
             },
             {
               "id": "poi_ChIJK_hhYiCy2YgRG_t0Ztcz-xk",
@@ -210,9 +210,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=1872147070332500763&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 2743,
-                "height": 1828,
-                "attribution": "Harrison C. Davies"
-              }
+                "height": 1828
+              },
+              "photo_credit": "Harrison C. Davies"
             }
           ],
           "blurb": "Miami-Dade public schools close to home."
@@ -233,9 +233,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=17102359235159330547&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 3024,
-                "attribution": "Le Va"
-              }
+                "height": 3024
+              },
+              "photo_credit": "Le Va"
             },
             {
               "id": "poi_ChIJg14hHCmy2YgRoLax1-6j0pc",
@@ -270,9 +270,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=15342302708983294414&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 3024,
-                "attribution": "Patrick Prentice"
-              }
+                "height": 3024
+              },
+              "photo_credit": "Patrick Prentice"
             },
             {
               "id": "poi_ChIJ4SRcNxSy2YgRP3U2f6TZYEk",
@@ -289,9 +289,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=5287465263065101631&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 2048,
-                "height": 1536,
-                "attribution": "Mount Sinai Miami Shores"
-              }
+                "height": 1536
+              },
+              "photo_credit": "Mount Sinai Miami Shores"
             }
           ],
           "blurb": "North Shore Medical Center is close by."

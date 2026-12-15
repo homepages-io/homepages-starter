@@ -892,9 +892,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Crane_cove_park_san_francisco.jpg/960px-Crane_cove_park_san_francisco.jpg",
               "width": 960,
-              "height": 720,
-              "attribution": "Dandouna321"
-            }
+              "height": 720
+            },
+            "photo_credit": "Dandouna321"
           },
           {
             "id": "poi_park_2",
@@ -928,9 +928,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Warm_Water_Cove_Park%2C_San_Francisco_.jpg/960px-Warm_Water_Cove_Park%2C_San_Francisco_.jpg",
               "width": 960,
-              "height": 720,
-              "attribution": "LuisVilla"
-            }
+              "height": 720
+            },
+            "photo_credit": "LuisVilla"
           }
         ],
         "shopping": [
@@ -995,9 +995,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Southbound_platform_at_20th_Street_station%2C_January_2018.JPG/960px-Southbound_platform_at_20th_Street_station%2C_January_2018.JPG",
               "width": 960,
-              "height": 720,
-              "attribution": "Pi.1415926535"
-            }
+              "height": 720
+            },
+            "photo_credit": "Pi.1415926535"
           },
           {
             "id": "poi_transit_2",
@@ -1015,9 +1015,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/22nd_Street_Caltrain_station_from_22nd_Street_January_2026.jpg/960px-22nd_Street_Caltrain_station_from_22nd_Street_January_2026.jpg",
               "width": 960,
-              "height": 720,
-              "attribution": "4300streetcar"
-            }
+              "height": 720
+            },
+            "photo_credit": "4300streetcar"
           }
         ],
         "arts_culture": [
@@ -1037,9 +1037,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg/960px-Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg",
               "width": 960,
-              "height": 640,
-              "attribution": "Clyde Charles Brown"
-            }
+              "height": 640
+            },
+            "photo_credit": "Clyde Charles Brown"
           },
           {
             "id": "poi_arts_2",
@@ -1058,9 +1058,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg/960px-Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg",
               "width": 960,
-              "height": 1280,
-              "attribution": "Clyde Charles Brown"
-            }
+              "height": 1280
+            },
+            "photo_credit": "Clyde Charles Brown"
           },
           {
             "id": "poi_arts_3",
@@ -1078,9 +1078,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Minnesota_Street_Project_2022.png/960px-Minnesota_Street_Project_2022.png",
               "width": 960,
-              "height": 692,
-              "attribution": "PigeonChickenFish"
-            }
+              "height": 692
+            },
+            "photo_credit": "PigeonChickenFish"
           }
         ]
       }

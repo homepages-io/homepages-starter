@@ -211,9 +211,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=10795419782893738295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 2448,
-                "height": 3264,
-                "attribution": "wanda stewart"
-              }
+                "height": 3264
+              },
+              "photo_credit": "wanda stewart"
             },
             {
               "id": "poi_ChIJ71xptWkLjIgRbZ6pUEiyt64",
@@ -228,9 +228,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=12589727306998193773&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 2714,
-                "height": 1803,
-                "attribution": "Dark Rush"
-              }
+                "height": 1803
+              },
+              "photo_credit": "Dark Rush"
             }
           ],
           "blurb": "Alexander City schools a short drive away."
@@ -251,9 +251,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=308093236067133719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 3024,
-                "attribution": "David McGirt"
-              }
+                "height": 3024
+              },
+              "photo_credit": "David McGirt"
             },
             {
               "id": "poi_ChIJG0zSbpcLjIgRfn0F5TLaBQM",
@@ -270,9 +270,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=217820069122899326&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 1000,
-                "height": 1000,
-                "attribution": "Greyhound: Bus Stop"
-              }
+                "height": 1000
+              },
+              "photo_credit": "Greyhound: Bus Stop"
             }
           ],
           "blurb": "A local airport and a Greyhound stop in town."
@@ -294,9 +294,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=9922061487244842816&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4800,
-                "height": 3200,
-                "attribution": "Russell Medical"
-              }
+                "height": 3200
+              },
+              "photo_credit": "Russell Medical"
             },
             {
               "id": "poi_ChIJvS1msDZljIgRM8ifwqgDwRA",
@@ -313,9 +313,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=1207250198466644019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 1523,
-                "height": 1033,
-                "attribution": "Lake Martin Community Hospital"
-              }
+                "height": 1033
+              },
+              "photo_credit": "Lake Martin Community Hospital"
             }
           ],
           "blurb": "Russell Medical in Alexander City is close by."

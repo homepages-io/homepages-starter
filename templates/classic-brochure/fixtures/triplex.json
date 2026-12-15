@@ -276,9 +276,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Portsmouth_Park_%28Portland%2C_Oregon%29.jpg/960px-Portsmouth_Park_%28Portland%2C_Oregon%29.jpg",
               "width": 960,
-              "height": 640,
-              "attribution": "Visitor7"
-            }
+              "height": 640
+            },
+            "photo_credit": "Visitor7"
           },
           {
             "id": "poi_12",
@@ -296,9 +296,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/McKenna_Park%2C_Portland%2C_Oregon.JPG/960px-McKenna_Park%2C_Portland%2C_Oregon.JPG",
               "width": 960,
-              "height": 720,
-              "attribution": "Another Believer"
-            }
+              "height": 720
+            },
+            "photo_credit": "Another Believer"
           }
         ],
         "shops": [],

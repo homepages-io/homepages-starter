@@ -885,9 +885,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Royal_Oak_train_platform.jpg/960px-Royal_Oak_train_platform.jpg",
               "width": 960,
-              "height": 579,
-              "attribution": "Stanthejeep at English Wikipedia"
-            }
+              "height": 579
+            },
+            "photo_credit": "Stanthejeep at English Wikipedia"
           },
           {
             "id": "poi_transit_2",
@@ -937,9 +937,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Royal_Oak_Music_Theatre_Marquee.jpg/960px-Royal_Oak_Music_Theatre_Marquee.jpg",
               "width": 960,
-              "height": 720,
-              "attribution": "Souvams"
-            }
+              "height": 720
+            },
+            "photo_credit": "Souvams"
           },
           {
             "id": "poi_arts_3",

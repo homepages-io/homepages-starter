@@ -207,9 +207,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=3747990030934206379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 3024,
-                "height": 2570,
-                "attribution": "Tony S"
-              }
+                "height": 2570
+              },
+              "photo_credit": "Tony S"
             },
             {
               "id": "poi_ChIJd0ViBaLPJIgRs1FRvRROR8Y",
@@ -224,9 +224,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=14287474193838723507&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 3024,
-                "height": 4032,
-                "attribution": "THE JERM"
-              }
+                "height": 4032
+              },
+              "photo_credit": "THE JERM"
             }
           ],
           "blurb": "Royal Oak schools a short walk from home."
@@ -248,9 +248,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=6584226620858919098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4800,
-                "height": 3492,
-                "attribution": "Aaron B"
-              }
+                "height": 3492
+              },
+              "photo_credit": "Aaron B"
             },
             {
               "id": "poi_ChIJ8Quf4EPPJIgRJItBA0KMbXo",
@@ -266,9 +266,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=8821861460239026980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 2268,
-                "attribution": "Jacque Steudtel"
-              }
+                "height": 2268
+              },
+              "photo_credit": "Jacque Steudtel"
             }
           ],
           "blurb": "Amtrak and the transit center around the corner."
@@ -290,9 +290,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=1961091947249739463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 1080,
-                "height": 606,
-                "attribution": "Corewell Health William Beaumont University Hospital"
-              }
+                "height": 606
+              },
+              "photo_credit": "Corewell Health William Beaumont University Hospital"
             },
             {
               "id": "poi_ChIJgT0rpxXPJIgRmX0_hdUf4z0",
@@ -309,9 +309,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=4459443057950948761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 1080,
-                "height": 608,
-                "attribution": "Corewell Health Urgent Care - Downtown Royal Oak"
-              }
+                "height": 608
+              },
+              "photo_credit": "Corewell Health Urgent Care - Downtown Royal Oak"
             }
           ],
           "blurb": "Urgent care a few blocks away downtown."

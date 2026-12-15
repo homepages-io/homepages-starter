@@ -354,9 +354,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Crane_cove_park_san_francisco.jpg/1280px-Crane_cove_park_san_francisco.jpg",
               "width": 1280,
-              "height": 960,
-              "attribution": "Dandouna321"
-            }
+              "height": 960
+            },
+            "photo_credit": "Dandouna321"
           }
         ],
         "shops": [
@@ -408,9 +408,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Northbound_train_at_20th_Street_station%2C_January_2018.JPG/1280px-Northbound_train_at_20th_Street_station%2C_January_2018.JPG",
               "width": 1280,
-              "height": 960,
-              "attribution": "Pi.1415926535"
-            }
+              "height": 960
+            },
+            "photo_credit": "Pi.1415926535"
           }
         ],
         "culture": [
@@ -431,9 +431,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg/1280px-Letterform_Archive%2C_San_Francisco%2C_California%2C_US.jpg",
               "width": 1280,
-              "height": 853,
-              "attribution": "Clyde Charles Brown"
-            }
+              "height": 853
+            },
+            "photo_credit": "Clyde Charles Brown"
           },
           {
             "id": "poi_12",
@@ -452,9 +452,9 @@
             "photo": {
               "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg/960px-Museum_of_Craft_and_Design%2C_San_Francisco%2C_California%2C_US.jpg",
               "width": 960,
-              "height": 1280,
-              "attribution": "Clyde Charles Brown"
-            }
+              "height": 1280
+            },
+            "photo_credit": "Clyde Charles Brown"
           }
         ]
       }

@@ -211,9 +211,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=9991184379132706034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 1224,
-                "height": 1632,
-                "attribution": "Paul Bodner"
-              }
+                "height": 1632
+              },
+              "photo_credit": "Paul Bodner"
             },
             {
               "id": "poi_ChIJ415kURh-j4ARZNfFgiw8yes",
@@ -228,9 +228,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=16990177231102138212&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 3024,
-                "height": 4032,
-                "attribution": "Sandra"
-              }
+                "height": 4032
+              },
+              "photo_credit": "Sandra"
             }
           ],
           "blurb": "San Francisco public schools close to home."
@@ -251,9 +251,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=6664157453167796283&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 3024,
-                "height": 4032,
-                "attribution": "Jeff Palaad"
-              }
+                "height": 4032
+              },
+              "photo_credit": "Jeff Palaad"
             },
             {
               "id": "poi_ChIJyRDpIrd_j4ARIiDdEyIYEx8",
@@ -270,9 +270,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=2239159974374481954&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 2268,
-                "attribution": "Div M"
-              }
+                "height": 2268
+              },
+              "photo_credit": "Div M"
             }
           ],
           "blurb": "The T Third light rail and Caltrain nearby."
@@ -294,9 +294,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=12427039180427455099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 2048,
-                "height": 1152,
-                "attribution": "UCSF Medical Center at Mission Bay"
-              }
+                "height": 1152
+              },
+              "photo_credit": "UCSF Medical Center at Mission Bay"
             },
             {
               "id": "poi_ChIJG9bTskt-j4ARBhzzHMYn48c",
@@ -313,9 +313,9 @@
               "google_maps_uri": "https://maps.google.com/?cid=14403399765103680518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
               "photo": {
                 "width": 4032,
-                "height": 3024,
-                "attribution": "Adam Litzenberger"
-              }
+                "height": 3024
+              },
+              "photo_credit": "Adam Litzenberger"
             }
           ],
           "blurb": "UCSF's Mission Bay hospital is close by."
