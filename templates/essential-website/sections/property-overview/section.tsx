@@ -1,4 +1,4 @@
-import { compute, facts, fill, image, list, object, row, Section, section, text } from "@homepages/concrete";
+import { compute, facts, fill, image, list, object, Section, section, text } from "@homepages/concrete";
 import { PROPERTY } from "@/fill-reads";
 
 import { partnerLogoContacts } from "./lib/partner-logos";
@@ -44,19 +44,18 @@ export const PropertyOverview = section(
         label: "Partner logos",
         min: 0,
         source: compute({ reads: [facts.contacts] }, (contacts) => partnerLogoContacts(contacts)),
-        item: (el) => {
-          const contact = row({ label: "Partner", from: facts.contacts, source: el });
-          const name = text.short({ label: "Partner name", cap: 80, hidden: true, source: contact.org_name });
-          return object({
-            label: name,
-            fields: {
-              contact,
-              name,
+        // The list follows its source, so the item states the table its element is one of.
+        item: (el) =>
+          object({
+            label: compute({ reads: [el] }, (contact) => contact?.org_name || null),
+            from: facts.contacts,
+            source: el,
+            fields: (contact) => ({
+              name: text.short({ label: "Partner name", cap: 80, hidden: true, source: contact.org_name }),
               // Dark artwork belongs on this section's light background.
               logo: image({ label: "Partner logo", source: contact.logo_dark, crop: { mode: "free" } }),
-            },
-          });
-        },
+            }),
+          }),
       }),
     },
   },

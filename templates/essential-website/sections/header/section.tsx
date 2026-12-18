@@ -1,18 +1,13 @@
 import "./styles.css";
 
-import { compute, email, facts, image, list, object, row, Section, section, text } from "@homepages/concrete";
+import { compute, email, facts, image, list, object, Section, section, text } from "@homepages/concrete";
 
 import ContactFlow from "./ContactFlow.island";
 
-// The primary contact: whatever row sits first in `facts.contacts`, so the page
-// follows the user's order in Details. Hidden: the order is chosen in Details, and the
-// footer, available-units and favorite-places mirror this row as `Header.slots.agent`.
-const agent = row({
-  label: "Agent",
-  from: facts.contacts,
-  hidden: true,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact: the first of `facts.contacts`, so the page follows the user's
+// order in Details, where the order is chosen. The footer, available-units and
+// favorite-places state this same rule.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // The sticky top bar and the contact dialog it opens. Its editor cards are the objects
 // `property_identity` (the bar's street-and-city lockup) and `listing_agent` (the card above
@@ -23,7 +18,6 @@ export const Header = section(
     label: "Header",
     required: true,
     slots: {
-      agent,
       property_identity: object({
         label: compute(() => "Property identity"),
         fields: {
@@ -68,11 +62,14 @@ export const Header = section(
         hidden: true,
         min: 0,
         source: compute({ reads: [facts.units] }, (units) => units),
-        item: (el) => {
-          const unit = row({ label: "Unit", from: facts.units, source: el });
-          const name = text.short({ label: "Unit name", cap: 80, hidden: true, source: unit.label });
-          return object({ label: name, fields: { unit, name } });
-        },
+        // The list follows its source, so the item states the table its element is one of.
+        item: (el) =>
+          object({
+            label: compute({ reads: [el] }, (unit) => unit?.label || null),
+            from: facts.units,
+            source: el,
+            fields: (unit) => ({ name: text.short({ label: "Unit name", cap: 80, hidden: true, source: unit.label }) }),
+          }),
       }),
     },
   },

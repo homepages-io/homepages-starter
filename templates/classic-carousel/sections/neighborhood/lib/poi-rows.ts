@@ -6,7 +6,7 @@ import type { PoiValue } from "@homepages/concrete";
 /** Whether a row prints on its card: a cleared name stays in storage, and would print as
  *  a blank line. */
 export function isNamed(row: PoiValue): boolean {
-  return row.name !== null && row.name !== "";
+  return row.name !== "";
 }
 
 /** Whether a row gets a pin: named, with a finite pair. */

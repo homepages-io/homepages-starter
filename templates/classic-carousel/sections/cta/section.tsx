@@ -4,7 +4,7 @@
 // question's and the line's caps are the most the slide holds between the header and the
 // footer, both at their caps at once; their own lengths are their briefs'. The reply takes
 // the most its one line holds.
-import { address, compute, email, facts, fill, phone, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { address, compute, email, facts, fill, phone, Section, section, select, Slot, text } from "@homepages/concrete";
 
 import { SlideFooter } from "@/components/SlideFooter";
 import { SlideHeader } from "@/components/SlideHeader";
@@ -14,15 +14,9 @@ import { displayUrl } from "@/lib/format";
 import { bandCity, bandName } from "@/lib/wordmark";
 import { addressOneLine } from "./lib/address-one-line";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  required: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts], requires: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts], requires: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 export const Cta = section(
   {
@@ -31,10 +25,10 @@ export const Cta = section(
     required: true,
     display: {
       // A fill sees exactly its own reads, so the website it judges is named here: the
-      // contacts table, in order, since a display entry's fill carries no row-member read
-      // (`agent.website`) to the model.
+      // contacts table, in order, since a display entry's fill carries no member read of the
+      // agent rule (`agent.website`) to the model.
       variant: select({
-        from: ["button", "urlbar"],
+        values: ["button", "urlbar"],
         source: fill.pick({
           reads: [...PROPERTY, facts.contacts],
           brief: "Urlbar when the agent's website URL is short and clean enough to read as a browser bar; button otherwise, including when there is no URL. Judge it by the primary contact's website.",
@@ -42,7 +36,6 @@ export const Cta = section(
       }),
     },
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       headline: text.short({

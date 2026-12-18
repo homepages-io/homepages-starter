@@ -1,6 +1,6 @@
 import "./styles.css";
 
-import { bindItems, compute, facts, fill, image, list, number, object, poi, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { bindItems, compute, facts, fill, floorPlan, image, list, number, object, poi, Section, section, select, Slot, text } from "@homepages/concrete";
 
 import { ArrowIcon } from "@/components/icons";
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
@@ -52,14 +52,12 @@ const units = list({
   source: facts.units,
   label: "Floor plans",
   when: "floor-plans",
-  item: (el) => {
-    const unit = row({ label: "Unit", from: facts.units, source: el });
+  item: (unit) => {
     // A single home's one unit often has no label: its street heads its specs instead.
-    const name = text.short({ label: "Residence", source: compute({ reads: [unit.label, facts.address.street] }, (label, street) => label ?? street) });
+    const name = text.short({ label: "Residence", source: compute({ reads: [unit.label, facts.address.street] }, (label, street) => label || street) });
     return object({
       label: name,
       fields: {
-        unit,
         name,
         // The building floor the unit sits on, worded for its pill; a row draws it.
         floor: text.short({ label: "Floor", source: compute({ reads: [unit.floor] }, (floor) => floorLabel(floor)) }),
@@ -70,10 +68,7 @@ const units = list({
         plans: list({
           label: "Floor plans",
           source: unit.floor_plans,
-          item: (entry) => {
-            const plan = row({ label: "Plan", from: unit.floor_plans, source: entry, hidden: true });
-            return object({ fields: { plan, image: image({ label: "Floor plan", source: plan.image }) } });
-          },
+          item: floorPlan({ fields: { floor: { hidden: true } } }),
         }),
       },
     });
@@ -101,7 +96,7 @@ export const Right = section(
       // Starts from the units' plans and the places found; the user may switch to any case.
       // `few-places` leads, so a failed compute lands on the case every property can draw.
       variant: select({
-        from: ["few-places", "many-places", "floor-plans"],
+        values: ["few-places", "many-places", "floor-plans"],
         source: compute({ reads: [units, cafes, restaurants, parks, shops, transit, culture] }, (rows, ...found) =>
           rightCase(
             (rows ?? []).some((unit) => (unit.plans?.length ?? 0) > 0),

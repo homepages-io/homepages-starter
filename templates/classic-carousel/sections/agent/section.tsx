@@ -6,7 +6,7 @@
 // its brief's. The title's is the most its two lines hold, the eyebrow's its one; the
 // name's and the agent title's the most a line of the split's column holds, and the bio's
 // the most the portrait holds with the quote at its cap.
-import { compute, email, facts, fill, image, phone, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, email, facts, fill, image, phone, Section, section, select, Slot, text } from "@homepages/concrete";
 // Per-icon module, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import UserRound from "lucide-react/dist/esm/icons/user-round.mjs";
 
@@ -16,15 +16,9 @@ import { SlideHeader } from "@/components/SlideHeader";
 import { PROPERTY } from "@/fill-reads";
 import { bandCity, bandName } from "@/lib/wordmark";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  required: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts], requires: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts], requires: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 export const Agent = section(
   {
@@ -34,9 +28,9 @@ export const Agent = section(
     display: {
       // A call on the bio alone: the headshot is a bake, not a fact a fill reads, and the
       // quote is this section's own write. It reads the contacts table rather than
-      // `agent.bio`, since a display entry's fill carries no row-member read to the model.
+      // `agent.bio`, since a display entry's fill carries no member read of a rule to the model.
       variant: select({
-        from: ["portrait", "split"],
+        values: ["portrait", "split"],
         source: fill.pick({
           reads: [...PROPERTY, facts.contacts],
           brief: "Portrait when the agent's bio is substantial enough to carry a stacked column of its own; split when it is short or absent, so the slide leans on the photo and the contact block instead. Judge it by the primary contact's bio.",
@@ -44,7 +38,6 @@ export const Agent = section(
       }),
     },
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       title: text.short({ label: "Title", when: "portrait", cap: 31, source: compute(() => "Get to meet the realtor") }),

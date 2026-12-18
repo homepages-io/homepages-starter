@@ -3,7 +3,7 @@
 // and its own pick brief; the rows are the one open-ended list. A card's name and words
 // and a row take the most their one line holds; the title's cap is the most the slide
 // holds over four rows at theirs, and its own length is its brief's.
-import { compute, facts, fill, image, list, object, row, Section, section, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, list, object, Section, section, Slot, text } from "@homepages/concrete";
 // Per-icon modules, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import Check from "lucide-react/dist/esm/icons/check.mjs";
 import ImageIcon from "lucide-react/dist/esm/icons/image.mjs";
@@ -14,14 +14,9 @@ import { SlideHeader } from "@/components/SlideHeader";
 import { PROPERTY } from "@/fill-reads";
 import { bandCity, bandName } from "@/lib/wordmark";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 const feature_1_image = image({
   label: "Feature 1 photo",
@@ -50,7 +45,6 @@ export const Amenities = section(
     label: "Amenities",
     required: true,
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       title: text.short({

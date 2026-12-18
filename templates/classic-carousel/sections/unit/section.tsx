@@ -4,7 +4,7 @@
 // caps are the most the slide holds, both at their caps at once, until the plan's well is
 // down to half its height; their own lengths are their briefs'. The unit's label, its
 // price and the three figures take the most their line or card holds.
-import { compute, facts, fill, image, object, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, object, Section, section, select, Slot, text } from "@homepages/concrete";
 // Per-icon module, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import LayoutPanelLeft from "lucide-react/dist/esm/icons/layout-panel-left.mjs";
 
@@ -16,23 +16,12 @@ import { formatPrice } from "@/lib/format";
 import { bandCity, bandName } from "@/lib/wordmark";
 import { StatCard } from "./components/StatCard";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
-// The first unit, in the same order and hidden for the same reason.
-const unit = row({
-  label: "Unit",
-  hidden: true,
-  required: true,
-  from: facts.units,
-  source: compute({ reads: [facts.units], requires: [facts.units] }, (units) => units[0] ?? null),
-});
+// The first unit, in the same order and a rule for the same reason.
+const unit = compute({ reads: [facts.units], requires: [facts.units] }, (units) => units[0] ?? null);
 
 const floor_plan = image({
   label: "Floor plan",
@@ -49,13 +38,11 @@ export const Unit = section(
     display: {
       // `visible` leads the cases so a failed compute leaves the slide shown.
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [floor_plan] }, (plan) => (plan ? "visible" : "hidden")),
       }),
     },
     slots: {
-      agent,
-      unit,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       // An unlabelled unit reads null, and the render heads it "The Residence".

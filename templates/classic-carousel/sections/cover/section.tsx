@@ -9,7 +9,7 @@
 // of the eyebrow or the rail at the most it holds, each cell's figure and word on one line
 // with every other cell's. The unit's beds, baths and price print on the residence slide
 // too, so they take the lower of the two slides' caps.
-import { compute, facts, fill, image, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, Section, section, select, Slot, text } from "@homepages/concrete";
 // Per-icon modules, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import Bath from "lucide-react/dist/esm/icons/bath.mjs";
 import BedDouble from "lucide-react/dist/esm/icons/bed-double.mjs";
@@ -32,16 +32,9 @@ import { priceFrom, rangeOf } from "./lib/unit-figures";
 // units list, and the figures either case prints are the property's units'.
 const unitMode = (beds: readonly (number | null)[]): "single" | "multi" => (beds.length > 1 ? "multi" : "single");
 
-// The first unit, in the user's order in Details; its members write back through the row.
-// Hidden: which unit this is follows that order, and a top-level row draws no marker to
-// choose it with.
-const unit = row({
-  label: "Unit",
-  hidden: true,
-  required: true,
-  from: facts.units,
-  source: compute({ reads: [facts.units], requires: [facts.units] }, (units) => units[0] ?? null),
-});
+// The first unit, in the user's order in Details; the fields reading it write back to it. A
+// rule, not a slot: which unit this is follows that order, and nobody chooses another here.
+const unit = compute({ reads: [facts.units], requires: [facts.units] }, (units) => units[0] ?? null);
 
 export const Cover = section(
   {
@@ -49,10 +42,9 @@ export const Cover = section(
     label: "Cover",
     required: true,
     display: {
-      variant: select({ from: ["single", "multi"], source: compute({ reads: [facts.units.beds] }, unitMode), hidden: true }),
+      variant: select({ values: ["single", "multi"], source: compute({ reads: [facts.units.beds] }, unitMode), hidden: true }),
     },
     slots: {
-      unit,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       address_line: text.short({

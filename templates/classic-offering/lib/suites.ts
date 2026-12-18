@@ -3,7 +3,7 @@
 // plan slides are. Page k draws the property's k-th commercial space; a page past the
 // last space hides itself and drops out of the PDF. No price is read or printed: the rental
 // rate is always "Upon request". No JSX: the sections' `compute()`s import this.
-import { compute, facts, fill, image, number, row, select, text, url } from "@homepages/concrete";
+import { compute, facts, fill, image, number, select, text, url } from "@homepages/concrete";
 
 import { frameSlots } from "./frame-slots";
 
@@ -26,7 +26,7 @@ const photoAt = (i: number, n: number, label: string) =>
     crop: { mode: "free" },
     source: compute({ reads: [SPACES.photos] }, (photos) => {
       const media = photos[i]?.[n];
-      return media?.kind === "image" ? media : null;
+      return media?.option === "image" ? media : null;
     }),
   });
 
@@ -38,16 +38,11 @@ const captionAt = (n: number) => text.short({ label: `Photo ${String(n)} caption
 /** Suite page `k`'s slots (1-based). */
 export function suiteSlots(k: number) {
   const i = k - 1;
-  const space = row({
-    label: "Space",
-    hidden: true,
-    from: SPACES,
-    source: compute({ reads: [SPACES] }, (spaces) => spaces[i] ?? null),
-  });
+  // The page's space, the k-th of the property's: a rule, not a slot.
+  const space = compute({ reads: [SPACES] }, (spaces) => spaces[i] ?? null);
   const reads = [...NOTES, space.label, space.use, space.amenities] as const;
   return {
     ...frameSlots(),
-    space,
     name: text.short({ label: "Suite", cap: 28, source: space.label }),
     meta: text.short({
       label: "Floor and size",
@@ -68,8 +63,8 @@ export function suiteSlots(k: number) {
       label: "Floor plan",
       crop: { mode: "free" },
       source: compute({ reads: [SPACES.floor_plans] }, (plans) => {
-        const media = plans[i]?.[0]?.image;
-        return media?.kind === "image" ? media : null;
+        const media = plans[i]?.[0]?.media;
+        return media?.option === "image" ? media : null;
       }),
     }),
     photo_1: photoAt(i, 0, "Photo 1"),
@@ -92,14 +87,14 @@ export function suiteDisplay(k: number) {
   const i = k - 1;
   return {
     visibility: select({
-      from: ["hidden", "visible"],
+      values: ["hidden", "visible"],
       source: compute({ reads: [SPACES.label] }, (labels) => (i < labels.length ? "visible" : "hidden")),
     }),
     variant: select({
-      from: ["standard", "wide"],
+      values: ["standard", "wide"],
       source: compute({ reads: [SPACES.floor_plans] }, (plans) => {
-        const media = plans[i]?.[0]?.image;
-        return media?.kind === "image" && media.width && media.height && media.width / media.height > WIDE ? "wide" : "standard";
+        const media = plans[i]?.[0]?.media;
+        return media?.option === "image" && media.value.width && media.value.height && media.value.width / media.value.height > WIDE ? "wide" : "standard";
       }),
     }),
   } as const;
@@ -131,7 +126,7 @@ export function suitePhotoDisplay(k: number) {
   const i = k - 1;
   return {
     visibility: select({
-      from: ["hidden", "visible"],
+      values: ["hidden", "visible"],
       source: compute({ reads: [SPACES.label, SPACES.photos] }, (labels, photos) =>
         i < labels.length && (photos[i] ?? []).length >= 5 ? "visible" : "hidden",
       ),

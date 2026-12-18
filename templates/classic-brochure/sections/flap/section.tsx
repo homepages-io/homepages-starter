@@ -24,7 +24,7 @@ const SPECS_BRIEF =
 const VALUE_BRIEF =
   "The value on the right of one row of the spec list on the brochure's flap, read at a glance beside the row's label, the `spec` its element carries. It is that label's figure and no other row's, as a spec sheet prints it: for residences the count of units, in the form \"<count> Units\"; for bed-bath the bedrooms and baths, in the form \"<beds> / <baths>\", a range across a building's units; for interior the square feet with no unit, a range across a building's units; for outdoor the outdoor space and for parking what parking comes with the home, each in a few words; for hoa the monthly fee; for lot the lot size; for elevator the elevator access; for year-built the year; for price the asking price; for a label a user typed, the figure it names. The bare value alone, never a sentence.";
 
-const spec = select({ label: "Label", from: SPEC_LABELS, creatable: true });
+const spec = select({ label: "Label", values: SPEC_LABELS, creatable: true });
 const figure = text.short({ label: "Value", cap: 36, source: fill.write({ reads: [...PROPERTY, spec], brief: VALUE_BRIEF }) });
 
 // Both paragraphs are one slot: they share one design, so the value carries the blank line

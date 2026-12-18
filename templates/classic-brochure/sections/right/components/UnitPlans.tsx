@@ -161,15 +161,17 @@ const ALIGN_TOP = "object-top";
 // ../PlanTurn.island.tsx from the loaded picture where it does not.
 function PlanFigure({ plan, alt, drawn, boxRatio, className, boxClassName = "relative size-full", alignEnd = false, alignTop = false }: PlanFigureProps): ReactNode {
   const turnable = !alignTop;
-  const orientation = turnable ? planOrientation(planRatio(plan.image.value), boxRatio) : null;
+  // A PDF plan is sized by its first page, its preview.
+  const media = plan.media.value;
+  const orientation = turnable ? planOrientation(planRatio(media?.option === "image" ? media.value : media?.option === "document" ? media.value.poster : null), boxRatio) : null;
   const fit = `size-full ${TURNED} ${alignEnd ? ALIGN_END : alignTop ? ALIGN_TOP : ""}`;
   return (
     <Slot.Object slot={plan} as="figure" className={drawn ? `group/plan ${className}` : "hidden"} data-plan-orientation={orientation ?? undefined}>
       <div className={`${boxClassName} overflow-hidden [container-type:size]`}>
-        <Slot.Image slot={plan.image} alt={alt} frame={false} fit="contain" className={plan.image.present ? fit : `concrete-image-frame ${fit}`} />
-        {plan.image.present ? null : <MediaPlaceholder icon={<PlanGlyph className="size-20" />} label="Floor plan coming soon" className="pointer-events-none absolute inset-0 text-ink-dim" />}
+        <Slot.Image slot={plan.media} alt={alt} frame={false} fit="contain" className={plan.media.present ? fit : `concrete-image-frame ${fit}`} />
+        {plan.media.present ? null : <MediaPlaceholder icon={<PlanGlyph className="size-20" />} label="Floor plan coming soon" className="pointer-events-none absolute inset-0 text-ink-dim" />}
       </div>
-      {drawn && turnable && plan.image.value ? <PlanTurn src={slotAddress(plan.image)} boxRatio={boxRatio} /> : null}
+      {drawn && turnable && plan.media.value ? <PlanTurn src={slotAddress(plan.media)} boxRatio={boxRatio} /> : null}
     </Slot.Object>
   );
 }

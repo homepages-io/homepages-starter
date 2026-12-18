@@ -12,7 +12,7 @@
   "uploads": [
     {
       "id": "exterior-front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -32,7 +32,7 @@
     },
     {
       "id": "entrance",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -52,7 +52,7 @@
     },
     {
       "id": "s100-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -72,7 +72,7 @@
     },
     {
       "id": "s100-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -92,7 +92,7 @@
     },
     {
       "id": "s100-office-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -112,7 +112,7 @@
     },
     {
       "id": "s100-office-4",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -132,7 +132,7 @@
     },
     {
       "id": "s100-reception",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -152,7 +152,7 @@
     },
     {
       "id": "s100-file-room",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -172,7 +172,7 @@
     },
     {
       "id": "s100-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -192,7 +192,7 @@
     },
     {
       "id": "s100-restroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:09.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -212,7 +212,7 @@
     },
     {
       "id": "s110-reception",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:10.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -232,7 +232,7 @@
     },
     {
       "id": "s110-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:11.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -252,7 +252,7 @@
     },
     {
       "id": "s110-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:12.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -272,7 +272,7 @@
     },
     {
       "id": "s110-office-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:13.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -292,7 +292,7 @@
     },
     {
       "id": "s110-office-4",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:14.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -312,7 +312,7 @@
     },
     {
       "id": "s110-office-5",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:15.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -332,7 +332,7 @@
     },
     {
       "id": "s110-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:16.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -352,7 +352,7 @@
     },
     {
       "id": "s110-restroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:17.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -372,7 +372,7 @@
     },
     {
       "id": "s120-reception",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:18.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -392,7 +392,7 @@
     },
     {
       "id": "s120-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:19.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -412,7 +412,7 @@
     },
     {
       "id": "s120-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:20.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -432,7 +432,7 @@
     },
     {
       "id": "s120-office-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:21.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -452,7 +452,7 @@
     },
     {
       "id": "s120-office-4",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:22.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -472,7 +472,7 @@
     },
     {
       "id": "s120-office-5",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:23.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -492,7 +492,7 @@
     },
     {
       "id": "s120-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:24.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -512,7 +512,7 @@
     },
     {
       "id": "s120-restroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:25.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -532,7 +532,7 @@
     },
     {
       "id": "s130-reception",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:26.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -552,7 +552,7 @@
     },
     {
       "id": "s130-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:27.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -572,7 +572,7 @@
     },
     {
       "id": "s130-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:28.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -592,7 +592,7 @@
     },
     {
       "id": "s130-office-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:29.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -612,7 +612,7 @@
     },
     {
       "id": "s130-office-4",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:30.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -632,7 +632,7 @@
     },
     {
       "id": "s130-office-5",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:31.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -652,7 +652,7 @@
     },
     {
       "id": "s130-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:32.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -672,7 +672,7 @@
     },
     {
       "id": "s130-file-room",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:33.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -692,7 +692,7 @@
     },
     {
       "id": "s130-service-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:34.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -712,7 +712,7 @@
     },
     {
       "id": "s140-lobby",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:35.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -732,7 +732,7 @@
     },
     {
       "id": "s140-lobby-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:36.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -752,7 +752,7 @@
     },
     {
       "id": "s140-reception-window",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:37.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -772,7 +772,7 @@
     },
     {
       "id": "s140-front-office",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:38.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -792,7 +792,7 @@
     },
     {
       "id": "s140-front-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:39.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -812,7 +812,7 @@
     },
     {
       "id": "s140-conference",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:40.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -832,7 +832,7 @@
     },
     {
       "id": "s140-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:41.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -852,7 +852,7 @@
     },
     {
       "id": "s140-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:42.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -872,7 +872,7 @@
     },
     {
       "id": "s140-restroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:43.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -892,7 +892,7 @@
     },
     {
       "id": "s150-hall",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:44.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -912,7 +912,7 @@
     },
     {
       "id": "s150-office-1",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:45.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -932,7 +932,7 @@
     },
     {
       "id": "s150-office-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:46.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -952,7 +952,7 @@
     },
     {
       "id": "s150-office-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:47.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -972,7 +972,7 @@
     },
     {
       "id": "s150-office-4",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:48.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -992,7 +992,7 @@
     },
     {
       "id": "s150-office-5",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:49.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -1012,7 +1012,7 @@
     },
     {
       "id": "s150-office-6",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:50.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -1032,7 +1032,7 @@
     },
     {
       "id": "s150-breakroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:51.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -1052,7 +1052,7 @@
     },
     {
       "id": "s150-restroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:52.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -1072,7 +1072,7 @@
     },
     {
       "id": "s150-storage",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:53.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -1092,7 +1092,7 @@
     },
     {
       "id": "plan-suite-100",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:54.000Z",
       "mime": "image/png",
       "value": {
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "plan-suite-110",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:55.000Z",
       "mime": "image/png",
       "value": {
@@ -1132,7 +1132,7 @@
     },
     {
       "id": "plan-suite-120",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:56.000Z",
       "mime": "image/png",
       "value": {
@@ -1152,7 +1152,7 @@
     },
     {
       "id": "plan-suite-130",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:57.000Z",
       "mime": "image/png",
       "value": {
@@ -1172,7 +1172,7 @@
     },
     {
       "id": "plan-suite-140",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:58.000Z",
       "mime": "image/png",
       "value": {
@@ -1192,7 +1192,7 @@
     },
     {
       "id": "plan-suite-150",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:59.000Z",
       "mime": "image/png",
       "value": {
@@ -1213,186 +1213,186 @@
   ],
   "property_media": [
     {
-      "media": "exterior-front"
+      "id": "exterior-front"
     },
     {
-      "media": "entrance"
+      "id": "entrance"
     },
     {
-      "media": "s100-office-1"
+      "id": "s100-office-1"
     },
     {
-      "media": "s100-office-2"
+      "id": "s100-office-2"
     },
     {
-      "media": "s100-office-3"
+      "id": "s100-office-3"
     },
     {
-      "media": "s100-office-4"
+      "id": "s100-office-4"
     },
     {
-      "media": "s100-reception"
+      "id": "s100-reception"
     },
     {
-      "media": "s100-file-room"
+      "id": "s100-file-room"
     },
     {
-      "media": "s100-kitchen"
+      "id": "s100-kitchen"
     },
     {
-      "media": "s100-restroom"
+      "id": "s100-restroom"
     },
     {
-      "media": "s110-reception"
+      "id": "s110-reception"
     },
     {
-      "media": "s110-office-1"
+      "id": "s110-office-1"
     },
     {
-      "media": "s110-office-2"
+      "id": "s110-office-2"
     },
     {
-      "media": "s110-office-3"
+      "id": "s110-office-3"
     },
     {
-      "media": "s110-office-4"
+      "id": "s110-office-4"
     },
     {
-      "media": "s110-office-5"
+      "id": "s110-office-5"
     },
     {
-      "media": "s110-kitchen"
+      "id": "s110-kitchen"
     },
     {
-      "media": "s110-restroom"
+      "id": "s110-restroom"
     },
     {
-      "media": "s120-reception"
+      "id": "s120-reception"
     },
     {
-      "media": "s120-office-1"
+      "id": "s120-office-1"
     },
     {
-      "media": "s120-office-2"
+      "id": "s120-office-2"
     },
     {
-      "media": "s120-office-3"
+      "id": "s120-office-3"
     },
     {
-      "media": "s120-office-4"
+      "id": "s120-office-4"
     },
     {
-      "media": "s120-office-5"
+      "id": "s120-office-5"
     },
     {
-      "media": "s120-kitchen"
+      "id": "s120-kitchen"
     },
     {
-      "media": "s120-restroom"
+      "id": "s120-restroom"
     },
     {
-      "media": "s130-reception"
+      "id": "s130-reception"
     },
     {
-      "media": "s130-office-1"
+      "id": "s130-office-1"
     },
     {
-      "media": "s130-office-2"
+      "id": "s130-office-2"
     },
     {
-      "media": "s130-office-3"
+      "id": "s130-office-3"
     },
     {
-      "media": "s130-office-4"
+      "id": "s130-office-4"
     },
     {
-      "media": "s130-office-5"
+      "id": "s130-office-5"
     },
     {
-      "media": "s130-kitchen"
+      "id": "s130-kitchen"
     },
     {
-      "media": "s130-file-room"
+      "id": "s130-file-room"
     },
     {
-      "media": "s130-service-closet"
+      "id": "s130-service-closet"
     },
     {
-      "media": "s140-lobby"
+      "id": "s140-lobby"
     },
     {
-      "media": "s140-lobby-2"
+      "id": "s140-lobby-2"
     },
     {
-      "media": "s140-reception-window"
+      "id": "s140-reception-window"
     },
     {
-      "media": "s140-front-office"
+      "id": "s140-front-office"
     },
     {
-      "media": "s140-front-office-2"
+      "id": "s140-front-office-2"
     },
     {
-      "media": "s140-conference"
+      "id": "s140-conference"
     },
     {
-      "media": "s140-office-1"
+      "id": "s140-office-1"
     },
     {
-      "media": "s140-office-2"
+      "id": "s140-office-2"
     },
     {
-      "media": "s140-restroom"
+      "id": "s140-restroom"
     },
     {
-      "media": "s150-hall"
+      "id": "s150-hall"
     },
     {
-      "media": "s150-office-1"
+      "id": "s150-office-1"
     },
     {
-      "media": "s150-office-2"
+      "id": "s150-office-2"
     },
     {
-      "media": "s150-office-3"
+      "id": "s150-office-3"
     },
     {
-      "media": "s150-office-4"
+      "id": "s150-office-4"
     },
     {
-      "media": "s150-office-5"
+      "id": "s150-office-5"
     },
     {
-      "media": "s150-office-6"
+      "id": "s150-office-6"
     },
     {
-      "media": "s150-breakroom"
+      "id": "s150-breakroom"
     },
     {
-      "media": "s150-restroom"
+      "id": "s150-restroom"
     },
     {
-      "media": "s150-storage"
+      "id": "s150-storage"
     }
   ],
   "floor_plans": [
     {
-      "media": "plan-suite-100"
+      "id": "plan-suite-100"
     },
     {
-      "media": "plan-suite-110"
+      "id": "plan-suite-110"
     },
     {
-      "media": "plan-suite-120"
+      "id": "plan-suite-120"
     },
     {
-      "media": "plan-suite-130"
+      "id": "plan-suite-130"
     },
     {
-      "media": "plan-suite-140"
+      "id": "plan-suite-140"
     },
     {
-      "media": "plan-suite-150"
+      "id": "plan-suite-150"
     }
   ],
   "commercial_spaces": [
@@ -1406,35 +1406,35 @@
       "floor_plans": [
         {
           "id": "plan-suite-100",
-          "image": {
-            "media": "plan-suite-100"
+          "media": {
+            "id": "plan-suite-100"
           }
         }
       ],
       "photos": [
         {
-          "media": "s100-office-1"
+          "id": "s100-office-1"
         },
         {
-          "media": "s100-office-2"
+          "id": "s100-office-2"
         },
         {
-          "media": "s100-office-3"
+          "id": "s100-office-3"
         },
         {
-          "media": "s100-office-4"
+          "id": "s100-office-4"
         },
         {
-          "media": "s100-reception"
+          "id": "s100-reception"
         },
         {
-          "media": "s100-file-room"
+          "id": "s100-file-room"
         },
         {
-          "media": "s100-kitchen"
+          "id": "s100-kitchen"
         },
         {
-          "media": "s100-restroom"
+          "id": "s100-restroom"
         }
       ]
     },
@@ -1448,35 +1448,35 @@
       "floor_plans": [
         {
           "id": "plan-suite-110",
-          "image": {
-            "media": "plan-suite-110"
+          "media": {
+            "id": "plan-suite-110"
           }
         }
       ],
       "photos": [
         {
-          "media": "s110-reception"
+          "id": "s110-reception"
         },
         {
-          "media": "s110-office-1"
+          "id": "s110-office-1"
         },
         {
-          "media": "s110-office-2"
+          "id": "s110-office-2"
         },
         {
-          "media": "s110-office-3"
+          "id": "s110-office-3"
         },
         {
-          "media": "s110-office-4"
+          "id": "s110-office-4"
         },
         {
-          "media": "s110-office-5"
+          "id": "s110-office-5"
         },
         {
-          "media": "s110-kitchen"
+          "id": "s110-kitchen"
         },
         {
-          "media": "s110-restroom"
+          "id": "s110-restroom"
         }
       ]
     },
@@ -1490,35 +1490,35 @@
       "floor_plans": [
         {
           "id": "plan-suite-120",
-          "image": {
-            "media": "plan-suite-120"
+          "media": {
+            "id": "plan-suite-120"
           }
         }
       ],
       "photos": [
         {
-          "media": "s120-reception"
+          "id": "s120-reception"
         },
         {
-          "media": "s120-office-1"
+          "id": "s120-office-1"
         },
         {
-          "media": "s120-office-2"
+          "id": "s120-office-2"
         },
         {
-          "media": "s120-office-3"
+          "id": "s120-office-3"
         },
         {
-          "media": "s120-office-4"
+          "id": "s120-office-4"
         },
         {
-          "media": "s120-office-5"
+          "id": "s120-office-5"
         },
         {
-          "media": "s120-kitchen"
+          "id": "s120-kitchen"
         },
         {
-          "media": "s120-restroom"
+          "id": "s120-restroom"
         }
       ]
     },
@@ -1532,38 +1532,38 @@
       "floor_plans": [
         {
           "id": "plan-suite-130",
-          "image": {
-            "media": "plan-suite-130"
+          "media": {
+            "id": "plan-suite-130"
           }
         }
       ],
       "photos": [
         {
-          "media": "s130-reception"
+          "id": "s130-reception"
         },
         {
-          "media": "s130-office-1"
+          "id": "s130-office-1"
         },
         {
-          "media": "s130-office-2"
+          "id": "s130-office-2"
         },
         {
-          "media": "s130-office-3"
+          "id": "s130-office-3"
         },
         {
-          "media": "s130-office-4"
+          "id": "s130-office-4"
         },
         {
-          "media": "s130-office-5"
+          "id": "s130-office-5"
         },
         {
-          "media": "s130-kitchen"
+          "id": "s130-kitchen"
         },
         {
-          "media": "s130-file-room"
+          "id": "s130-file-room"
         },
         {
-          "media": "s130-service-closet"
+          "id": "s130-service-closet"
         }
       ]
     },
@@ -1577,38 +1577,38 @@
       "floor_plans": [
         {
           "id": "plan-suite-140",
-          "image": {
-            "media": "plan-suite-140"
+          "media": {
+            "id": "plan-suite-140"
           }
         }
       ],
       "photos": [
         {
-          "media": "s140-lobby"
+          "id": "s140-lobby"
         },
         {
-          "media": "s140-lobby-2"
+          "id": "s140-lobby-2"
         },
         {
-          "media": "s140-reception-window"
+          "id": "s140-reception-window"
         },
         {
-          "media": "s140-front-office"
+          "id": "s140-front-office"
         },
         {
-          "media": "s140-front-office-2"
+          "id": "s140-front-office-2"
         },
         {
-          "media": "s140-conference"
+          "id": "s140-conference"
         },
         {
-          "media": "s140-office-1"
+          "id": "s140-office-1"
         },
         {
-          "media": "s140-office-2"
+          "id": "s140-office-2"
         },
         {
-          "media": "s140-restroom"
+          "id": "s140-restroom"
         }
       ]
     },
@@ -1622,54 +1622,54 @@
       "floor_plans": [
         {
           "id": "plan-suite-150",
-          "image": {
-            "media": "plan-suite-150"
+          "media": {
+            "id": "plan-suite-150"
           }
         }
       ],
       "photos": [
         {
-          "media": "s150-hall"
+          "id": "s150-hall"
         },
         {
-          "media": "s150-office-1"
+          "id": "s150-office-1"
         },
         {
-          "media": "s150-office-2"
+          "id": "s150-office-2"
         },
         {
-          "media": "s150-office-3"
+          "id": "s150-office-3"
         },
         {
-          "media": "s150-office-4"
+          "id": "s150-office-4"
         },
         {
-          "media": "s150-office-5"
+          "id": "s150-office-5"
         },
         {
-          "media": "s150-office-6"
+          "id": "s150-office-6"
         },
         {
-          "media": "s150-breakroom"
+          "id": "s150-breakroom"
         },
         {
-          "media": "s150-restroom"
+          "id": "s150-restroom"
         },
         {
-          "media": "s150-storage"
+          "id": "s150-storage"
         }
       ]
     }
   ],
   "contacts": [
     {
-      "row_id": "walt-brannock"
+      "id": "walt-brannock"
     },
     {
-      "row_id": "june-harada"
+      "id": "june-harada"
     }
   ],
   "hero": {
-    "media": "exterior-front"
+    "id": "exterior-front"
   }
 }

@@ -15,19 +15,19 @@ const row: PoiValue = {
   distance_m: 2400,
   rating: null,
   review_count: null,
-  type_label: null,
-  price_level: null,
-  website_uri: null,
-  google_maps_uri: null,
-  summary: null,
+  type_label: "",
+  price_level: "",
+  website_uri: "",
+  google_maps_uri: "",
+  summary: "",
   photo: null,
-  photo_credit: null,
+  photo_credit: "",
 };
 
 void test("isNamed drops a row whose name was cleared", () => {
   assert.equal(isNamed(row), true);
   assert.equal(isNamed({ ...row, name: "" }), false);
-  assert.equal(isNamed({ ...row, name: null }), false);
+  assert.equal(isNamed({ ...row, name: "" }), false);
 });
 
 void test("isMappable takes a named row with a finite pair, and nothing else", () => {

@@ -1,13 +1,16 @@
-import type { ImageValue } from "@homepages/concrete";
+import type { ImageValue, MediaValue } from "@homepages/concrete";
 
 /** One floor of a unit: its plan image and the floor the agent named, if any. */
 export type UnitPlan = { image: ImageValue; floor: string | null };
 
-/** A unit's floor plans in display order, one image per floor; a plan with no image is dropped. */
+/** A unit's floor plans in display order, one image per floor (a PDF's its first page, its preview); a plan with no image is dropped. */
 export function unitPlans(
-  floorPlans: ReadonlyArray<{ image: ImageValue | null; floor: string | null }> | null | undefined,
+  floorPlans: ReadonlyArray<{ media: MediaValue | null; floor: string | null }> | null | undefined,
 ): UnitPlan[] {
-  return (floorPlans ?? []).flatMap((plan) => (plan.image ? [{ image: plan.image, floor: plan.floor }] : []));
+  return (floorPlans ?? []).flatMap(({ media, floor }) => {
+    const image = media?.option === "image" ? media.value : media?.option === "document" ? media.value.poster : null;
+    return image ? [{ image, floor }] : [];
+  });
 }
 
 /** `null` is what `<Image>` reads as absent media, so an unresolvable plan draws its empty box. */

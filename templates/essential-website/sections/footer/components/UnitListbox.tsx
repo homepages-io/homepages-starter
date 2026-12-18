@@ -34,7 +34,7 @@ export function UnitListbox({ unitOptions, state, onChange, listId }: {
   const rootRef = useRef<HTMLDivElement>(null);
   const stateRef = useRef(state);
   const selected = state.selectedIndex === null ? undefined : units[state.selectedIndex];
-  const selectedLabel = state.selectedIndex === null ? "" : unitLabel(selected?.name.value ?? "", state.selectedIndex);
+  const selectedLabel = state.selectedIndex === null ? "" : unitLabel(selected?.name.value || "", state.selectedIndex);
 
   stateRef.current = state;
 

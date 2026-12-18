@@ -55,9 +55,9 @@ edit in the playground.
 
 | Section or piece | What it demonstrates |
 |---|---|
-| `sections/cover` | a hidden display variant computed from the unit count, each case's figures gated by `when`; the first unit as a `row`; building-wide ranges and a compact starting price (`lib/unit-figures.ts`) |
+| `sections/cover` | a hidden display variant computed from the unit count, each case's figures gated by `when`; the first unit as a rule (a `compute()` returning it); building-wide ranges and a compact starting price (`lib/unit-figures.ts`) |
 | `sections/vision` | a two-tone paragraph: two writes in one `object`, the lead in ink and the continuation dimmed |
-| `sections/unit` | visibility computed from its own floor-plan slot; a row's members as stat cards (`components/StatCard.tsx`); a free-crop plan in a well, with its null state |
+| `sections/unit` | visibility computed from its own floor-plan slot; the first unit's members as stat cards (`components/StatCard.tsx`); a free-crop plan in a well, with its null state |
 | `sections/photo` | a fill-picked variant (captioned or clean) whose brief shares one question with the photo's pick |
 | `sections/gallery` | three fixed picks in a grid, each with its own brief; visibility from those three slots, any one empty hiding the grid |
 | `sections/amenities` | three fixed `object` cards (photo, name, blurb) over an open `list` of rows |

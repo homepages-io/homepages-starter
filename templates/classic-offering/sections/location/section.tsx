@@ -28,7 +28,7 @@ const lng = number({ decimals: true, source: facts.address.longitude, hidden: tr
 
 // Design-stage briefs throughout: worded properly once the pages are signed off.
 const type = select({
-  from: TYPES,
+  values: TYPES,
   source: fill.pick({
     reads: PROPERTY,
     brief:
@@ -50,7 +50,7 @@ const map_pick = text.short({
 });
 const map = select({
   label: "Main map",
-  from: MAP_OPTIONS,
+  values: MAP_OPTIONS,
   source: compute({ reads: [map_pick] }, (pick) => MAPS.find((m) => m === pick?.trim().toLowerCase()) ?? "auto"),
 });
 
@@ -109,7 +109,7 @@ export const Location = section(
       // A property with no point has no map and no figures: the page drops out. `visible`
       // leads, so a failed compute leaves it shown.
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [lat, lng] }, (la, ln) => (typeof la === "number" && typeof ln === "number" ? "visible" : "hidden")),
       }),
       variant: type,
@@ -149,7 +149,7 @@ export const Location = section(
                     "One sentence under this talking point, from the materials only. Never a price; never a minute or a count the figures above print; never a competitor of the lead tenant; never a limit on the space's use; no superlative the materials don't make.",
                 }),
               }),
-              icon: select({ label: "Icon", from: ICON_OPTIONS, source: fill.pick({ reads: [el], brief: "The icon that fits this talking point." }) }),
+              icon: select({ label: "Icon", values: ICON_OPTIONS, source: fill.pick({ reads: [el], brief: "The icon that fits this talking point." }) }),
             },
           });
         },

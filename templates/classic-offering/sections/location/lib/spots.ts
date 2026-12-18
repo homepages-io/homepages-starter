@@ -16,14 +16,14 @@ type Mappable = PoiValue & Coord & { name: string };
 
 /** Whether a row can be mapped: named, with a finite pair (a cleared or bad row reaches here). */
 function mappable(row: PoiValue): row is Mappable {
-  return row.name !== null && row.name !== "" && Number.isFinite(row.lat) && Number.isFinite(row.lng);
+  return row.name !== "" && Number.isFinite(row.lat) && Number.isFinite(row.lng);
 }
 
 /** Every mappable place, kind by kind, each list in its own order. */
 export function spotsOf(center: Coord, lists: Record<Kind, readonly PoiValue[]>): Spot[] {
   return KINDS.flatMap((kind) =>
     lists[kind].filter(mappable).map((row, index) => ({
-      key: `${kind}:${row.id ?? String(index)}`,
+      key: `${kind}:${row.id || String(index)}`,
       kind,
       name: row.name,
       lat: row.lat,

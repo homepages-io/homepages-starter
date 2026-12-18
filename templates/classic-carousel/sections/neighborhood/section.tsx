@@ -4,7 +4,7 @@
 // a card's names and the pins come from one `pois` field and cannot disagree.
 import "./styles.css";
 
-import { compute, facts, fill, list, number, object, poi, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, list, number, object, poi, Section, section, select, Slot, text } from "@homepages/concrete";
 import type { LucideIcon } from "lucide-react";
 // Per-icon modules, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import GraduationCap from "lucide-react/dist/esm/icons/graduation-cap.mjs";
@@ -52,14 +52,9 @@ const places = (label: string, placeholder: string, brief: string) =>
 const blurb = (label: string, brief: string) =>
   text.short({ label, cap: 109, source: fill.write({ reads: PROPERTY, brief }) });
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // Two number slots because a {lat,lng} object maps to no slot type. Hidden: where
 // the property is is no editorial choice, and a hidden slot needs no marker.
@@ -75,14 +70,13 @@ export const Neighborhood = section(
       // A property that never geocoded would publish a blank frame over three cards, so
       // the slide hides. `visible` leads the cases so a failed compute leaves it shown.
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [map_center_lat, map_center_lng] }, (latitude, longitude) =>
           typeof latitude === "number" && typeof longitude === "number" ? "visible" : "hidden",
         ),
       }),
     },
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       title: text.short({

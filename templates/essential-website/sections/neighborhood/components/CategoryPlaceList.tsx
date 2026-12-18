@@ -36,14 +36,14 @@ export function CategoryPlaceList({
     <ul id={panelId} aria-hidden={!open}>
       {rows.map(({ value }, index) => (
         <li
-          key={value.id ?? index}
+          key={value.id || index}
           className="relative h-13 before:absolute before:inset-x-0 before:top-0 before:border-t before:border-divider first:before:hidden"
         >
           <button
             type="button"
             onClick={() => {
               // A place with no id has no pin to open.
-              if (value.id !== null) onSelect(category, value.id);
+              if (value.id !== "") onSelect(category, value.id);
             }}
             className="flex h-full w-full items-center justify-between gap-3 px-4 text-left text-small leading-[1.4] outline-none transition-colors hover:bg-divider focus-visible:bg-divider bp1440:px-5"
           >

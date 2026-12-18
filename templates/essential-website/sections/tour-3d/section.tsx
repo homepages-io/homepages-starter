@@ -65,11 +65,11 @@ export const Tour3D = section(
     label: "3D tour",
     display: {
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [entries] }, (rows) => ((rows ?? []).length > 0 ? "visible" : "hidden")),
       }),
       variant: select({
-        from: ["photo", "thumbnail"],
+        values: ["photo", "thumbnail"],
         source: compute({ reads: [entries] }, (rows) =>
           (rows ?? []).some((row) => row.tour?.poster != null) ? "thumbnail" : "photo",
         ),

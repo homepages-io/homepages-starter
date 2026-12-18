@@ -14,7 +14,7 @@
   "uploads": [
     {
       "id": "exterior-front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -34,7 +34,7 @@
     },
     {
       "id": "entry",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -54,7 +54,7 @@
     },
     {
       "id": "foyer",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -74,7 +74,7 @@
     },
     {
       "id": "living-room",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -94,7 +94,7 @@
     },
     {
       "id": "living-dining",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -114,7 +114,7 @@
     },
     {
       "id": "dining",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -134,7 +134,7 @@
     },
     {
       "id": "dining-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -154,7 +154,7 @@
     },
     {
       "id": "kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -174,7 +174,7 @@
     },
     {
       "id": "kitchen-range",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -194,7 +194,7 @@
     },
     {
       "id": "kitchen-sink",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:09.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -214,7 +214,7 @@
     },
     {
       "id": "laundry",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:10.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -234,7 +234,7 @@
     },
     {
       "id": "primary-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:11.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -254,7 +254,7 @@
     },
     {
       "id": "primary-bedroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:12.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -274,7 +274,7 @@
     },
     {
       "id": "primary-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:13.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -294,7 +294,7 @@
     },
     {
       "id": "primary-bath-tub",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:14.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -314,7 +314,7 @@
     },
     {
       "id": "bedroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:15.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -334,7 +334,7 @@
     },
     {
       "id": "bath-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:16.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -354,7 +354,7 @@
     },
     {
       "id": "bedroom-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:17.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -374,7 +374,7 @@
     },
     {
       "id": "bath-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:18.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -394,7 +394,7 @@
     },
     {
       "id": "covered-patio",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:19.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -414,7 +414,7 @@
     },
     {
       "id": "patio-seating",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:20.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -434,7 +434,7 @@
     },
     {
       "id": "patio-view",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:21.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -454,7 +454,7 @@
     },
     {
       "id": "lake-view",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:22.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -474,7 +474,7 @@
     },
     {
       "id": "cove",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:23.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -494,7 +494,7 @@
     },
     {
       "id": "plan",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:24.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -514,7 +514,7 @@
     },
     {
       "id": "condo-tour",
-      "kind": "video",
+      "option": "video",
       "added_at": "2026-01-01T00:00:25.000Z",
       "url": "https://www.youtube.com/watch?v=xEfQqm0h_cs",
       "value": {
@@ -542,7 +542,7 @@
     },
     {
       "id": "hoa-fact-sheet",
-      "kind": "document",
+      "option": "document",
       "added_at": "2026-01-01T00:00:26.000Z",
       "mime": "application/pdf",
       "value": {
@@ -568,89 +568,89 @@
   ],
   "property_media": [
     {
-      "media": "exterior-front"
+      "id": "exterior-front"
     },
     {
-      "media": "entry"
+      "id": "entry"
     },
     {
-      "media": "foyer"
+      "id": "foyer"
     },
     {
-      "media": "living-room"
+      "id": "living-room"
     },
     {
-      "media": "living-dining"
+      "id": "living-dining"
     },
     {
-      "media": "dining"
+      "id": "dining"
     },
     {
-      "media": "dining-kitchen"
+      "id": "dining-kitchen"
     },
     {
-      "media": "kitchen"
+      "id": "kitchen"
     },
     {
-      "media": "kitchen-range"
+      "id": "kitchen-range"
     },
     {
-      "media": "kitchen-sink"
+      "id": "kitchen-sink"
     },
     {
-      "media": "laundry"
+      "id": "laundry"
     },
     {
-      "media": "primary-bedroom"
+      "id": "primary-bedroom"
     },
     {
-      "media": "primary-bedroom-2"
+      "id": "primary-bedroom-2"
     },
     {
-      "media": "primary-bath"
+      "id": "primary-bath"
     },
     {
-      "media": "primary-bath-tub"
+      "id": "primary-bath-tub"
     },
     {
-      "media": "bedroom-2"
+      "id": "bedroom-2"
     },
     {
-      "media": "bath-2"
+      "id": "bath-2"
     },
     {
-      "media": "bedroom-3"
+      "id": "bedroom-3"
     },
     {
-      "media": "bath-3"
+      "id": "bath-3"
     },
     {
-      "media": "covered-patio"
+      "id": "covered-patio"
     },
     {
-      "media": "patio-seating"
+      "id": "patio-seating"
     },
     {
-      "media": "patio-view"
+      "id": "patio-view"
     },
     {
-      "media": "lake-view"
+      "id": "lake-view"
     },
     {
-      "media": "cove"
+      "id": "cove"
     },
     {
-      "media": "condo-tour"
+      "id": "condo-tour"
     }
   ],
   "floor_plans": [
     {
-      "media": "plan"
+      "id": "plan"
     }
   ],
   "property_documents": [
     {
-      "media": "hoa-fact-sheet"
+      "id": "hoa-fact-sheet"
     }
   ],
   "units": [
@@ -664,8 +664,8 @@
       "floor_plans": [
         {
           "id": "plan",
-          "image": {
-            "media": "plan"
+          "media": {
+            "id": "plan"
           }
         }
       ]
@@ -673,10 +673,10 @@
   ],
   "contacts": [
     {
-      "row_id": "corinne-haverty"
+      "id": "corinne-haverty"
     },
     {
-      "row_id": "wade-pruett"
+      "id": "wade-pruett"
     }
   ],
   "comparables": [

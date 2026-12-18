@@ -57,7 +57,7 @@ function MosaicRow({ group, onOpen }: { group: readonly PhotoRow[]; onOpen: (ind
     const photo = row.photo.value;
     const width = photo?.width ?? 0;
     const height = photo?.height ?? 0;
-    return loadedRatios[photo?.url ?? ""] ?? (width > 0 && height > 0 ? width / height : 1);
+    return loadedRatios[photo?.url || ""] ?? (width > 0 && height > 0 ? width / height : 1);
   }));
 
   return (
@@ -81,7 +81,7 @@ function MosaicRow({ group, onOpen }: { group: readonly PhotoRow[]; onOpen: (ind
             onLoad={paired ? (event) => {
               const { naturalWidth, naturalHeight } = event.currentTarget;
               if (!naturalWidth || !naturalHeight) return;
-              const url = row.photo.value?.url ?? "";
+              const url = row.photo.value?.url || "";
               const ratio = naturalWidth / naturalHeight;
               setLoadedRatios((current) => current[url] === ratio ? current : { ...current, [url]: ratio });
             } : undefined}

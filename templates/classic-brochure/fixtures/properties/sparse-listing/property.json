@@ -12,7 +12,7 @@
   "uploads": [
     {
       "id": "front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -32,7 +32,7 @@
     },
     {
       "id": "living-room",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -52,7 +52,7 @@
     },
     {
       "id": "living-room-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -72,7 +72,7 @@
     },
     {
       "id": "fireplace",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -92,7 +92,7 @@
     },
     {
       "id": "living-dining",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -112,7 +112,7 @@
     },
     {
       "id": "family-room",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -132,7 +132,7 @@
     },
     {
       "id": "kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -152,7 +152,7 @@
     },
     {
       "id": "bathroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -172,7 +172,7 @@
     },
     {
       "id": "bathroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -193,31 +193,31 @@
   ],
   "property_media": [
     {
-      "media": "front"
+      "id": "front"
     },
     {
-      "media": "living-room"
+      "id": "living-room"
     },
     {
-      "media": "living-room-2"
+      "id": "living-room-2"
     },
     {
-      "media": "fireplace"
+      "id": "fireplace"
     },
     {
-      "media": "living-dining"
+      "id": "living-dining"
     },
     {
-      "media": "family-room"
+      "id": "family-room"
     },
     {
-      "media": "kitchen"
+      "id": "kitchen"
     },
     {
-      "media": "bathroom"
+      "id": "bathroom"
     },
     {
-      "media": "bathroom-2"
+      "id": "bathroom-2"
     }
   ],
   "units": [
@@ -231,7 +231,7 @@
   ],
   "contacts": [
     {
-      "row_id": "marisol-ferrer"
+      "id": "marisol-ferrer"
     }
   ]
 }

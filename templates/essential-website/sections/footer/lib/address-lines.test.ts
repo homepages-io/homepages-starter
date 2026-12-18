@@ -6,14 +6,14 @@ import type { AddressValue } from "@homepages/concrete";
 import { addressLine, addressLines } from "./address-lines";
 
 const place = (parts: Partial<AddressValue>): AddressValue => ({
-  street: null,
-  unit: null,
-  city: null,
-  state: null,
-  postal: null,
+  street: "",
+  unit: "",
+  city: "",
+  state: "",
+  postal: "",
   latitude: null,
   longitude: null,
-  source: null,
+  source: "",
   ...parts,
 });
 

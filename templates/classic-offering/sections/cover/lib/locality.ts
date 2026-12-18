@@ -10,7 +10,7 @@ import type { AddressValue } from "@homepages/concrete";
  */
 export function localityLine(address: AddressValue | null): string | null {
   if (address === null) return null;
-  const city = (address.city ?? "").trim();
+  const city = (address.city || "").trim();
   const region = [address.state, address.postal].map((p) => (p ?? "").trim()).filter(Boolean).join(" ");
   return [city, region].filter(Boolean).join(", ") || null;
 }

@@ -13,7 +13,7 @@
   "uploads": [
     {
       "id": "exterior-front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -33,7 +33,7 @@
     },
     {
       "id": "a-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -53,7 +53,7 @@
     },
     {
       "id": "a-living-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -73,7 +73,7 @@
     },
     {
       "id": "a-kitchen-bar",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -93,7 +93,7 @@
     },
     {
       "id": "a-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -113,7 +113,7 @@
     },
     {
       "id": "a-kitchen-wide",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -133,7 +133,7 @@
     },
     {
       "id": "a-bedroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -153,7 +153,7 @@
     },
     {
       "id": "a-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -173,7 +173,7 @@
     },
     {
       "id": "a-bedroom-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -193,7 +193,7 @@
     },
     {
       "id": "a-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:09.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -213,7 +213,7 @@
     },
     {
       "id": "a-bath-vanity",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:10.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -233,7 +233,7 @@
     },
     {
       "id": "b-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:11.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -253,7 +253,7 @@
     },
     {
       "id": "b-kitchen-peninsula",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:12.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -273,7 +273,7 @@
     },
     {
       "id": "b-kitchen-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:13.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -293,7 +293,7 @@
     },
     {
       "id": "b-kitchen-range",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:14.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -313,7 +313,7 @@
     },
     {
       "id": "b-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:15.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -333,7 +333,7 @@
     },
     {
       "id": "b-bedroom-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:16.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -353,7 +353,7 @@
     },
     {
       "id": "b-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:17.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -373,7 +373,7 @@
     },
     {
       "id": "b-bath-vanity",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:18.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -393,7 +393,7 @@
     },
     {
       "id": "plan-unit-a",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:19.000Z",
       "mime": "image/png",
       "value": {
@@ -413,7 +413,7 @@
     },
     {
       "id": "plan-unit-b",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:20.000Z",
       "mime": "image/png",
       "value": {
@@ -433,7 +433,7 @@
     },
     {
       "id": "rent-roll",
-      "kind": "document",
+      "option": "document",
       "added_at": "2026-01-01T00:00:21.000Z",
       "mime": "application/pdf",
       "value": {
@@ -458,7 +458,7 @@
     },
     {
       "id": "offering-summary",
-      "kind": "document",
+      "option": "document",
       "added_at": "2026-01-01T00:00:22.000Z",
       "mime": "application/pdf",
       "value": {
@@ -483,7 +483,7 @@
     },
     {
       "id": "fact-sheet",
-      "kind": "document",
+      "option": "document",
       "added_at": "2026-01-01T00:00:23.000Z",
       "mime": "application/pdf",
       "value": {
@@ -509,80 +509,80 @@
   ],
   "property_media": [
     {
-      "media": "exterior-front"
+      "id": "exterior-front"
     },
     {
-      "media": "a-living"
+      "id": "a-living"
     },
     {
-      "media": "a-living-kitchen"
+      "id": "a-living-kitchen"
     },
     {
-      "media": "a-kitchen-bar"
+      "id": "a-kitchen-bar"
     },
     {
-      "media": "a-kitchen"
+      "id": "a-kitchen"
     },
     {
-      "media": "a-kitchen-wide"
+      "id": "a-kitchen-wide"
     },
     {
-      "media": "a-bedroom-2"
+      "id": "a-bedroom-2"
     },
     {
-      "media": "a-bedroom"
+      "id": "a-bedroom"
     },
     {
-      "media": "a-bedroom-closet"
+      "id": "a-bedroom-closet"
     },
     {
-      "media": "a-bath"
+      "id": "a-bath"
     },
     {
-      "media": "a-bath-vanity"
+      "id": "a-bath-vanity"
     },
     {
-      "media": "b-kitchen"
+      "id": "b-kitchen"
     },
     {
-      "media": "b-kitchen-peninsula"
+      "id": "b-kitchen-peninsula"
     },
     {
-      "media": "b-kitchen-living"
+      "id": "b-kitchen-living"
     },
     {
-      "media": "b-kitchen-range"
+      "id": "b-kitchen-range"
     },
     {
-      "media": "b-bedroom"
+      "id": "b-bedroom"
     },
     {
-      "media": "b-bedroom-closet"
+      "id": "b-bedroom-closet"
     },
     {
-      "media": "b-bath"
+      "id": "b-bath"
     },
     {
-      "media": "b-bath-vanity"
+      "id": "b-bath-vanity"
     }
   ],
   "floor_plans": [
     {
-      "media": "plan-unit-a"
+      "id": "plan-unit-a"
     },
     {
-      "media": "plan-unit-b"
+      "id": "plan-unit-b"
     }
   ],
   "property_documents": [
     {
-      "media": "offering-summary"
+      "id": "offering-summary"
     },
     {
-      "media": "fact-sheet"
+      "id": "fact-sheet"
     },
     {
-      "media": "rent-roll"
+      "id": "rent-roll"
     }
   ],
   "units": [
@@ -601,41 +601,41 @@
       "floor_plans": [
         {
           "id": "plan-unit-a",
-          "image": {
-            "media": "plan-unit-a"
+          "media": {
+            "id": "plan-unit-a"
           }
         }
       ],
       "photos": [
         {
-          "media": "a-living"
+          "id": "a-living"
         },
         {
-          "media": "a-living-kitchen"
+          "id": "a-living-kitchen"
         },
         {
-          "media": "a-kitchen-bar"
+          "id": "a-kitchen-bar"
         },
         {
-          "media": "a-kitchen"
+          "id": "a-kitchen"
         },
         {
-          "media": "a-kitchen-wide"
+          "id": "a-kitchen-wide"
         },
         {
-          "media": "a-bedroom-2"
+          "id": "a-bedroom-2"
         },
         {
-          "media": "a-bedroom"
+          "id": "a-bedroom"
         },
         {
-          "media": "a-bedroom-closet"
+          "id": "a-bedroom-closet"
         },
         {
-          "media": "a-bath"
+          "id": "a-bath"
         },
         {
-          "media": "a-bath-vanity"
+          "id": "a-bath-vanity"
         }
       ]
     },
@@ -652,35 +652,35 @@
       "floor_plans": [
         {
           "id": "plan-unit-b",
-          "image": {
-            "media": "plan-unit-b"
+          "media": {
+            "id": "plan-unit-b"
           }
         }
       ],
       "photos": [
         {
-          "media": "b-kitchen"
+          "id": "b-kitchen"
         },
         {
-          "media": "b-kitchen-peninsula"
+          "id": "b-kitchen-peninsula"
         },
         {
-          "media": "b-kitchen-living"
+          "id": "b-kitchen-living"
         },
         {
-          "media": "b-kitchen-range"
+          "id": "b-kitchen-range"
         },
         {
-          "media": "b-bedroom"
+          "id": "b-bedroom"
         },
         {
-          "media": "b-bedroom-closet"
+          "id": "b-bedroom-closet"
         },
         {
-          "media": "b-bath"
+          "id": "b-bath"
         },
         {
-          "media": "b-bath-vanity"
+          "id": "b-bath-vanity"
         }
       ]
     },
@@ -698,7 +698,7 @@
   ],
   "contacts": [
     {
-      "row_id": "graham-keough"
+      "id": "graham-keough"
     }
   ],
   "comparables": [

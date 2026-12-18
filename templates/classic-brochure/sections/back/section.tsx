@@ -1,4 +1,4 @@
-import { bindItems, compute, type CropConfig, email, facts, fill, image, type ItemBinding, list, object, phone, row, Section, section, Slot, text, url } from "@homepages/concrete";
+import { bindItems, compute, type CropConfig, email, facts, fill, image, type ItemBinding, list, object, phone, Section, section, Slot, text, url } from "@homepages/concrete";
 import type { ReactNode } from "react";
 
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
@@ -27,9 +27,9 @@ const DISCLAIMER =
 const BIO_BRIEF =
   "The line under this agent's name and title on the brochure's back cover, carrying on from them, read by a buyer or renter: the track record and strengths the agent brings, in about fifteen words, in the form \"<experience>, with <strengths> and <the market they know>.\" Every figure in it comes from the agent's own bio. With no bio it is empty.";
 
-// The QR's fallback when the property has no site: the first contact's website. Hidden: the
-// contact is chosen in the agents list, and this row only reads where that person's site is.
-const lead = row({ label: "Lead contact", from: facts.contacts, hidden: true });
+// The QR's fallback when the property has no site: the first contact's website. A rule, not a
+// slot: the contact is chosen in the agents list, and this only reads where that person's site is.
+const lead = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // Declared first: the printed link computes from it.
 const link = url({ label: "QR destination", source: compute({ reads: [facts.site_url, lead.website] }, (site, agentSite) => qrDestination(site, agentSite)) });
@@ -39,13 +39,11 @@ const contacts = list({
   source: facts.contacts,
   label: "Agents",
   max: 2,
-  item: (el) => {
-    const contact = row({ label: "Agent", from: facts.contacts, source: el });
+  item: (contact) => {
     const name = text.short({ label: "Name", source: contact.name });
     return object({
       label: name,
       fields: {
-        contact,
         name,
         title: text.short({ label: "Title", source: contact.title }),
         phone: phone({ label: "Phone", source: contact.phone }),
@@ -68,7 +66,6 @@ export const Back = section(
     label: "Back cover",
     required: true,
     slots: {
-      lead,
       contacts,
       info: object({
         label: compute(() => "Explore"),

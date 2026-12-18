@@ -52,7 +52,7 @@ export const Cover = section(
       // The logo case when the pick found a mark; the user may switch either way. `address`
       // leads, so a failed compute lands on the case every property can draw.
       variant: select({
-        from: ["address", "logo"],
+        values: ["address", "logo"],
         source: compute({ reads: [propertyLogo] }, (logo) => (logo ? "logo" : "address")),
       }),
     },

@@ -26,7 +26,7 @@ const caption = (n: number) => text.short({ label: `Photo ${String(n)} caption`,
 
 type Suite = typeof Suite1;
 const mirror = (s: Suite, k: number) => {
-  const code = text.short({ label: "Suite", hidden: true, source: compute({ reads: [s.slots.name] }, (v) => (v ?? "").replace(/^(suite|unit|space)\s+/i, "")) });
+  const code = text.short({ label: "Suite", hidden: true, source: compute({ reads: [s.slots.name] }, (v) => (v || "").replace(/^(suite|unit|space)\s+/i, "")) });
   return object({
     label: compute(() => `Row ${String(k)}`),
     hidden: true,
@@ -50,7 +50,7 @@ export const Availability = section(
     label: "Availability",
     display: {
       visibility: select({
-        from: ["hidden", "visible"],
+        values: ["hidden", "visible"],
         source: compute({ reads: [facts.commercial_spaces.label] }, (labels) => (labels.length > 1 ? "visible" : "hidden")),
       }),
     },
@@ -61,7 +61,7 @@ export const Availability = section(
         cap: 44,
         source: compute({ reads: [facts.commercial_spaces.label, Suite1.slots.available, Suite2.slots.available, facts.listing_intent] }, (labels, a, b, intent) => {
           const n = labels.length;
-          const now = /^now$/i.test(a ?? "") && /^now$/i.test(b ?? "");
+          const now = /^now$/i.test(a || "") && /^now$/i.test(b || "");
           const many = `${WORDS[n] ?? String(n)} suites`;
           return intent === "for_rent" ? `${many} available${now ? " now" : ""}` : `${many} offered with the building`;
         }),

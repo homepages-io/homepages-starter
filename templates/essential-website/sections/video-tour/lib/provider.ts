@@ -37,7 +37,7 @@ const VIMEO_EVENTS = ["play", "pause", "ended", "timeupdate"] as const;
 
 /** A linked video's provider: the resolver's declared id first, else the host. */
 export function linkProvider(value: VideoValue | null | undefined): Provider {
-  if (!value || value.provider === null || !value.url) return "other";
+  if (!value || value.provider === "" || !value.url) return "other";
   const hint = (value.provider || (URL.canParse(value.url) ? new URL(value.url).hostname : "")).toLowerCase();
   if (hint.includes("youtube") || hint.includes("youtu.be")) return "youtube";
   if (hint.includes("vimeo")) return "vimeo";

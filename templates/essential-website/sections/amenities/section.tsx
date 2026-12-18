@@ -20,7 +20,7 @@ import { AMENITY_ICON_OPTIONS, HIGHLIGHT_IMAGE_OPTIONS, HIGHLIGHT_SUBJECTS, ICON
 // key like an amenity's icon, and each card's copy is written from the still it shows.
 const photo = select({
   label: "Photo",
-  from: HIGHLIGHT_IMAGE_OPTIONS,
+  values: HIGHLIGHT_IMAGE_OPTIONS,
 });
 const title = text.short({
   label: "Title",
@@ -61,7 +61,7 @@ const highlightFeatures = list({
 // the cost that the editor offers each glyph to one row.
 const icon = select({
   label: "Icon",
-  from: AMENITY_ICON_OPTIONS,
+  values: AMENITY_ICON_OPTIONS,
 });
 const label = text.short({
   label: "Label",

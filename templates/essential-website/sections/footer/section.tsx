@@ -1,13 +1,13 @@
 import "./styles.css";
 
-import { address, compute, email, facts, fill, image, list, object, phone, row, Section, section, text, url } from "@homepages/concrete";
+import { address, compute, email, facts, fill, image, list, object, phone, Section, section, text, url } from "@homepages/concrete";
 import { PROPERTY } from "@/fill-reads";
 
-import { Header } from "@/sections/header/section";
 import FooterMotion from "./FooterMotion.island";
 
-// The header's agent, mirrored: the page shows one primary contact.
-const agent = row({ label: "Agent", from: facts.contacts, source: Header.slots.agent, hidden: true });
+// The primary contact: the first of `facts.contacts`, so the page follows the user's
+// order in Details. The header and each section showing the agent state this same rule.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // The closing band: the lead form, the office's contact details, the listing
 // representation and the social profiles.
@@ -21,7 +21,6 @@ export const Footer = section(
     label: "Footer",
     required: true,
     slots: {
-      agent,
       heading: object({
         label: compute(() => "Heading"),
         fields: {
@@ -45,11 +44,14 @@ export const Footer = section(
         hidden: true,
         min: 0,
         source: compute({ reads: [facts.units] }, (units) => units),
-        item: (el) => {
-          const unit = row({ label: "Unit", from: facts.units, source: el });
-          const name = text.short({ label: "Unit name", cap: 80, hidden: true, source: unit.label });
-          return object({ label: name, fields: { unit, name } });
-        },
+        // The list follows its source, so the item states the table its element is one of.
+        item: (el) =>
+          object({
+            label: compute({ reads: [el] }, (unit) => unit?.label || null),
+            from: facts.units,
+            source: el,
+            fields: (unit) => ({ name: text.short({ label: "Unit name", cap: 80, hidden: true, source: unit.label }) }),
+          }),
       }),
       contact_details: object({
         label: compute(() => "Contact details"),

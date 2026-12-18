@@ -2,7 +2,7 @@
 // line and the agent's site in a URL bar. No website to point at hides the slide, since
 // the URL is its whole call to action. The headline's cap is the most the slide holds
 // between the header and the footer; its own length is its brief's.
-import { compute, facts, fill, image, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, Section, section, select, Slot, text } from "@homepages/concrete";
 
 import { SlideFooter } from "@/components/SlideFooter";
 import { SlideHeader } from "@/components/SlideHeader";
@@ -10,14 +10,9 @@ import { PROPERTY } from "@/fill-reads";
 import { displayUrl } from "@/lib/format";
 import { bandCity, bandName } from "@/lib/wordmark";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // The agent's own site: the property has no site fact of its own.
 const site_url = text.short({ label: "Website", cap: 57, source: agent.website });
@@ -30,12 +25,11 @@ export const Tour = section(
     display: {
       // The printed URL, so a website the user clears hides the slide.
       visibility: select({
-        from: ["visible", "hidden"],
-        source: compute({ reads: [site_url] }, (website) => ((website ?? "").trim() !== "" ? "visible" : "hidden")),
+        values: ["visible", "hidden"],
+        source: compute({ reads: [site_url] }, (website) => ((website || "").trim() !== "" ? "visible" : "hidden")),
       }),
     },
     slots: {
-      agent,
       backdrop: image({
         label: "Backdrop photo",
         crop: { mode: "locked", aspect: 1080 / 1350, aspectLabel: "4:5" },

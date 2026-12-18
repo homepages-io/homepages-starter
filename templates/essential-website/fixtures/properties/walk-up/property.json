@@ -12,7 +12,7 @@
   "uploads": [
     {
       "id": "exterior-front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -32,7 +32,7 @@
     },
     {
       "id": "facade",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -52,7 +52,7 @@
     },
     {
       "id": "lobby",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -72,7 +72,7 @@
     },
     {
       "id": "lobby-stair",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -92,7 +92,7 @@
     },
     {
       "id": "stair-hall",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -112,7 +112,7 @@
     },
     {
       "id": "201-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -132,7 +132,7 @@
     },
     {
       "id": "201-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -152,7 +152,7 @@
     },
     {
       "id": "201-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -172,7 +172,7 @@
     },
     {
       "id": "206-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -192,7 +192,7 @@
     },
     {
       "id": "206-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:09.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -212,7 +212,7 @@
     },
     {
       "id": "206-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:10.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -232,7 +232,7 @@
     },
     {
       "id": "208-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:11.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -252,7 +252,7 @@
     },
     {
       "id": "208-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:12.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -272,7 +272,7 @@
     },
     {
       "id": "208-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:13.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -292,7 +292,7 @@
     },
     {
       "id": "306-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:14.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -312,7 +312,7 @@
     },
     {
       "id": "306-closet",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:15.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -332,7 +332,7 @@
     },
     {
       "id": "306-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:16.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -352,7 +352,7 @@
     },
     {
       "id": "409-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:17.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -372,7 +372,7 @@
     },
     {
       "id": "409-balcony",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:18.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -392,7 +392,7 @@
     },
     {
       "id": "409-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:19.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -412,7 +412,7 @@
     },
     {
       "id": "409-hall",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:20.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -432,7 +432,7 @@
     },
     {
       "id": "409-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:21.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -452,7 +452,7 @@
     },
     {
       "id": "409-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:22.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -472,7 +472,7 @@
     },
     {
       "id": "411-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:23.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -492,7 +492,7 @@
     },
     {
       "id": "411-dining",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:24.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -512,7 +512,7 @@
     },
     {
       "id": "411-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:25.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -532,7 +532,7 @@
     },
     {
       "id": "411-bedroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:26.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -552,7 +552,7 @@
     },
     {
       "id": "411-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:27.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -572,7 +572,7 @@
     },
     {
       "id": "plan-studio-a",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:28.000Z",
       "mime": "image/png",
       "value": {
@@ -592,7 +592,7 @@
     },
     {
       "id": "plan-studio-b",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:29.000Z",
       "mime": "image/png",
       "value": {
@@ -612,7 +612,7 @@
     },
     {
       "id": "plan-one-bed",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:30.000Z",
       "mime": "image/png",
       "value": {
@@ -632,7 +632,7 @@
     },
     {
       "id": "plan-two-bed",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:31.000Z",
       "mime": "image/png",
       "value": {
@@ -653,102 +653,102 @@
   ],
   "property_media": [
     {
-      "media": "exterior-front"
+      "id": "exterior-front"
     },
     {
-      "media": "facade"
+      "id": "facade"
     },
     {
-      "media": "lobby"
+      "id": "lobby"
     },
     {
-      "media": "lobby-stair"
+      "id": "lobby-stair"
     },
     {
-      "media": "stair-hall"
+      "id": "stair-hall"
     },
     {
-      "media": "201-living"
+      "id": "201-living"
     },
     {
-      "media": "201-kitchen"
+      "id": "201-kitchen"
     },
     {
-      "media": "201-closet"
+      "id": "201-closet"
     },
     {
-      "media": "206-living"
+      "id": "206-living"
     },
     {
-      "media": "206-closet"
+      "id": "206-closet"
     },
     {
-      "media": "206-kitchen"
+      "id": "206-kitchen"
     },
     {
-      "media": "208-living"
+      "id": "208-living"
     },
     {
-      "media": "208-kitchen"
+      "id": "208-kitchen"
     },
     {
-      "media": "208-bath"
+      "id": "208-bath"
     },
     {
-      "media": "306-living"
+      "id": "306-living"
     },
     {
-      "media": "306-closet"
+      "id": "306-closet"
     },
     {
-      "media": "306-kitchen"
+      "id": "306-kitchen"
     },
     {
-      "media": "409-living"
+      "id": "409-living"
     },
     {
-      "media": "409-balcony"
+      "id": "409-balcony"
     },
     {
-      "media": "409-kitchen"
+      "id": "409-kitchen"
     },
     {
-      "media": "409-hall"
+      "id": "409-hall"
     },
     {
-      "media": "409-bedroom"
+      "id": "409-bedroom"
     },
     {
-      "media": "409-bath"
+      "id": "409-bath"
     },
     {
-      "media": "411-living"
+      "id": "411-living"
     },
     {
-      "media": "411-dining"
+      "id": "411-dining"
     },
     {
-      "media": "411-bedroom"
+      "id": "411-bedroom"
     },
     {
-      "media": "411-bedroom-2"
+      "id": "411-bedroom-2"
     },
     {
-      "media": "411-bath"
+      "id": "411-bath"
     }
   ],
   "floor_plans": [
     {
-      "media": "plan-studio-a"
+      "id": "plan-studio-a"
     },
     {
-      "media": "plan-studio-b"
+      "id": "plan-studio-b"
     },
     {
-      "media": "plan-one-bed"
+      "id": "plan-one-bed"
     },
     {
-      "media": "plan-two-bed"
+      "id": "plan-two-bed"
     }
   ],
   "units": [
@@ -762,20 +762,20 @@
       "floor_plans": [
         {
           "id": "plan-studio-a",
-          "image": {
-            "media": "plan-studio-a"
+          "media": {
+            "id": "plan-studio-a"
           }
         }
       ],
       "photos": [
         {
-          "media": "201-living"
+          "id": "201-living"
         },
         {
-          "media": "201-kitchen"
+          "id": "201-kitchen"
         },
         {
-          "media": "201-closet"
+          "id": "201-closet"
         }
       ]
     },
@@ -789,20 +789,20 @@
       "floor_plans": [
         {
           "id": "plan-studio-b",
-          "image": {
-            "media": "plan-studio-b"
+          "media": {
+            "id": "plan-studio-b"
           }
         }
       ],
       "photos": [
         {
-          "media": "206-living"
+          "id": "206-living"
         },
         {
-          "media": "206-closet"
+          "id": "206-closet"
         },
         {
-          "media": "206-kitchen"
+          "id": "206-kitchen"
         }
       ]
     },
@@ -816,20 +816,20 @@
       "floor_plans": [
         {
           "id": "plan-studio-b",
-          "image": {
-            "media": "plan-studio-b"
+          "media": {
+            "id": "plan-studio-b"
           }
         }
       ],
       "photos": [
         {
-          "media": "208-living"
+          "id": "208-living"
         },
         {
-          "media": "208-kitchen"
+          "id": "208-kitchen"
         },
         {
-          "media": "208-bath"
+          "id": "208-bath"
         }
       ]
     },
@@ -843,20 +843,20 @@
       "floor_plans": [
         {
           "id": "plan-studio-b",
-          "image": {
-            "media": "plan-studio-b"
+          "media": {
+            "id": "plan-studio-b"
           }
         }
       ],
       "photos": [
         {
-          "media": "306-living"
+          "id": "306-living"
         },
         {
-          "media": "306-closet"
+          "id": "306-closet"
         },
         {
-          "media": "306-kitchen"
+          "id": "306-kitchen"
         }
       ]
     },
@@ -870,8 +870,8 @@
       "floor_plans": [
         {
           "id": "plan-one-bed",
-          "image": {
-            "media": "plan-one-bed"
+          "media": {
+            "id": "plan-one-bed"
           }
         }
       ]
@@ -886,8 +886,8 @@
       "floor_plans": [
         {
           "id": "plan-two-bed",
-          "image": {
-            "media": "plan-two-bed"
+          "media": {
+            "id": "plan-two-bed"
           }
         }
       ]
@@ -902,29 +902,29 @@
       "floor_plans": [
         {
           "id": "plan-one-bed",
-          "image": {
-            "media": "plan-one-bed"
+          "media": {
+            "id": "plan-one-bed"
           }
         }
       ],
       "photos": [
         {
-          "media": "409-living"
+          "id": "409-living"
         },
         {
-          "media": "409-balcony"
+          "id": "409-balcony"
         },
         {
-          "media": "409-kitchen"
+          "id": "409-kitchen"
         },
         {
-          "media": "409-hall"
+          "id": "409-hall"
         },
         {
-          "media": "409-bedroom"
+          "id": "409-bedroom"
         },
         {
-          "media": "409-bath"
+          "id": "409-bath"
         }
       ]
     },
@@ -938,39 +938,39 @@
       "floor_plans": [
         {
           "id": "plan-two-bed",
-          "image": {
-            "media": "plan-two-bed"
+          "media": {
+            "id": "plan-two-bed"
           }
         }
       ],
       "photos": [
         {
-          "media": "411-living"
+          "id": "411-living"
         },
         {
-          "media": "411-dining"
+          "id": "411-dining"
         },
         {
-          "media": "411-bedroom"
+          "id": "411-bedroom"
         },
         {
-          "media": "411-bedroom-2"
+          "id": "411-bedroom-2"
         },
         {
-          "media": "411-bath"
+          "id": "411-bath"
         }
       ]
     }
   ],
   "contacts": [
     {
-      "row_id": "monique-albright"
+      "id": "monique-albright"
     },
     {
-      "row_id": "rohan-desai"
+      "id": "rohan-desai"
     },
     {
-      "row_id": "marisol-ibarra"
+      "id": "marisol-ibarra"
     }
   ],
   "comparables": [
@@ -1066,6 +1066,6 @@
     }
   ],
   "hero": {
-    "media": "exterior-front"
+    "id": "exterior-front"
   }
 }

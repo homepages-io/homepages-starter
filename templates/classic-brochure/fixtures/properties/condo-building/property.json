@@ -13,7 +13,7 @@
   "uploads": [
     {
       "id": "exterior-front",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:00.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -33,7 +33,7 @@
     },
     {
       "id": "facade-detail",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:01.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -53,7 +53,7 @@
     },
     {
       "id": "lobby",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:02.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -73,7 +73,7 @@
     },
     {
       "id": "ph501-living",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:03.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -93,7 +93,7 @@
     },
     {
       "id": "ph501-fireplace",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:04.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -113,7 +113,7 @@
     },
     {
       "id": "ph501-dining",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:05.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -133,7 +133,7 @@
     },
     {
       "id": "ph501-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:06.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -153,7 +153,7 @@
     },
     {
       "id": "ph501-stair",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:07.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -173,7 +173,7 @@
     },
     {
       "id": "ph501-primary-bedroom",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:08.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -193,7 +193,7 @@
     },
     {
       "id": "ph501-primary-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:09.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -213,7 +213,7 @@
     },
     {
       "id": "ph501-bedroom-2",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:10.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -233,7 +233,7 @@
     },
     {
       "id": "ph501-bedroom-3",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:11.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -253,7 +253,7 @@
     },
     {
       "id": "ph501-bath",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:12.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -273,7 +273,7 @@
     },
     {
       "id": "r302-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:13.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -293,7 +293,7 @@
     },
     {
       "id": "r302-kitchen-window",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:14.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -313,7 +313,7 @@
     },
     {
       "id": "r302-backsplash",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:15.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -333,7 +333,7 @@
     },
     {
       "id": "roof-lounge",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:16.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -353,7 +353,7 @@
     },
     {
       "id": "lounge-kitchen",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:17.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -373,7 +373,7 @@
     },
     {
       "id": "lounge-table",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:18.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -393,7 +393,7 @@
     },
     {
       "id": "roof-deck",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:19.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -413,7 +413,7 @@
     },
     {
       "id": "crane-cove-park",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:20.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -433,7 +433,7 @@
     },
     {
       "id": "crane-cove-shore",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:21.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -453,7 +453,7 @@
     },
     {
       "id": "pier-70-cranes",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:22.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -473,7 +473,7 @@
     },
     {
       "id": "american-industrial-center",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:23.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -493,7 +493,7 @@
     },
     {
       "id": "pier-70-power-house",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:24.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -513,7 +513,7 @@
     },
     {
       "id": "pier-70-building-36",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:25.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -533,7 +533,7 @@
     },
     {
       "id": "plan-s",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:26.000Z",
       "mime": "image/png",
       "value": {
@@ -553,7 +553,7 @@
     },
     {
       "id": "plan-a",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:27.000Z",
       "mime": "image/png",
       "value": {
@@ -573,7 +573,7 @@
     },
     {
       "id": "plan-b",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:28.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -593,7 +593,7 @@
     },
     {
       "id": "plan-c",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:29.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -613,7 +613,7 @@
     },
     {
       "id": "plan-d",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:30.000Z",
       "mime": "image/jpeg",
       "value": {
@@ -633,7 +633,7 @@
     },
     {
       "id": "plan-ph501-lower",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:31.000Z",
       "mime": "image/png",
       "value": {
@@ -653,7 +653,7 @@
     },
     {
       "id": "plan-ph501-upper",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:32.000Z",
       "mime": "image/png",
       "value": {
@@ -673,7 +673,7 @@
     },
     {
       "id": "plan-ph502-lower",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:33.000Z",
       "mime": "image/png",
       "value": {
@@ -693,7 +693,7 @@
     },
     {
       "id": "plan-ph502-upper",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:34.000Z",
       "mime": "image/png",
       "value": {
@@ -713,7 +713,7 @@
     },
     {
       "id": "walkthrough",
-      "kind": "video",
+      "option": "video",
       "added_at": "2026-01-01T00:00:35.000Z",
       "mime": "video/mp4",
       "poster_at_ms": 1000,
@@ -742,7 +742,7 @@
     },
     {
       "id": "dogpatch-condo-tour",
-      "kind": "video",
+      "option": "video",
       "added_at": "2026-01-01T00:00:36.000Z",
       "url": "https://www.youtube.com/watch?v=bYSBW3Fbeqc",
       "value": {
@@ -770,7 +770,7 @@
     },
     {
       "id": "tour-model-flat",
-      "kind": "tour",
+      "option": "tour",
       "added_at": "2026-01-01T00:00:37.000Z",
       "url": "https://my.matterport.com/show/?m=HRtW6kFuYxF",
       "value": {
@@ -796,7 +796,7 @@
     },
     {
       "id": "tour-penthouse",
-      "kind": "tour",
+      "option": "tour",
       "added_at": "2026-01-01T00:00:38.000Z",
       "url": "https://my.matterport.com/show/?m=SpGkLzN2wjH",
       "value": {
@@ -822,7 +822,7 @@
     },
     {
       "id": "brochure",
-      "kind": "document",
+      "option": "document",
       "added_at": "2026-01-01T00:00:39.000Z",
       "mime": "application/pdf",
       "value": {
@@ -847,7 +847,7 @@
     },
     {
       "id": "618-twentieth-logo-light",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:40.000Z",
       "mime": "image/png",
       "value": {
@@ -867,7 +867,7 @@
     },
     {
       "id": "618-twentieth-logo-dark",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:41.000Z",
       "mime": "image/png",
       "value": {
@@ -887,7 +887,7 @@
     },
     {
       "id": "larkspur-finch-logo-light",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:42.000Z",
       "mime": "image/png",
       "value": {
@@ -907,7 +907,7 @@
     },
     {
       "id": "larkspur-finch-logo",
-      "kind": "image",
+      "option": "image",
       "added_at": "2026-01-01T00:00:43.000Z",
       "mime": "image/png",
       "value": {
@@ -928,128 +928,128 @@
   ],
   "property_media": [
     {
-      "media": "exterior-front"
+      "id": "exterior-front"
     },
     {
-      "media": "facade-detail"
+      "id": "facade-detail"
     },
     {
-      "media": "lobby"
+      "id": "lobby"
     },
     {
-      "media": "ph501-living"
+      "id": "ph501-living"
     },
     {
-      "media": "ph501-fireplace"
+      "id": "ph501-fireplace"
     },
     {
-      "media": "ph501-dining"
+      "id": "ph501-dining"
     },
     {
-      "media": "ph501-kitchen"
+      "id": "ph501-kitchen"
     },
     {
-      "media": "ph501-stair"
+      "id": "ph501-stair"
     },
     {
-      "media": "ph501-primary-bedroom"
+      "id": "ph501-primary-bedroom"
     },
     {
-      "media": "ph501-primary-bath"
+      "id": "ph501-primary-bath"
     },
     {
-      "media": "ph501-bedroom-2"
+      "id": "ph501-bedroom-2"
     },
     {
-      "media": "ph501-bedroom-3"
+      "id": "ph501-bedroom-3"
     },
     {
-      "media": "ph501-bath"
+      "id": "ph501-bath"
     },
     {
-      "media": "r302-kitchen"
+      "id": "r302-kitchen"
     },
     {
-      "media": "r302-kitchen-window"
+      "id": "r302-kitchen-window"
     },
     {
-      "media": "r302-backsplash"
+      "id": "r302-backsplash"
     },
     {
-      "media": "roof-lounge"
+      "id": "roof-lounge"
     },
     {
-      "media": "lounge-kitchen"
+      "id": "lounge-kitchen"
     },
     {
-      "media": "lounge-table"
+      "id": "lounge-table"
     },
     {
-      "media": "roof-deck"
+      "id": "roof-deck"
     },
     {
-      "media": "crane-cove-park"
+      "id": "crane-cove-park"
     },
     {
-      "media": "crane-cove-shore"
+      "id": "crane-cove-shore"
     },
     {
-      "media": "pier-70-cranes"
+      "id": "pier-70-cranes"
     },
     {
-      "media": "american-industrial-center"
+      "id": "american-industrial-center"
     },
     {
-      "media": "pier-70-power-house"
+      "id": "pier-70-power-house"
     },
     {
-      "media": "pier-70-building-36"
+      "id": "pier-70-building-36"
     },
     {
-      "media": "walkthrough"
+      "id": "walkthrough"
     },
     {
-      "media": "dogpatch-condo-tour"
+      "id": "dogpatch-condo-tour"
     },
     {
-      "media": "tour-model-flat"
+      "id": "tour-model-flat"
     },
     {
-      "media": "tour-penthouse"
+      "id": "tour-penthouse"
     }
   ],
   "floor_plans": [
     {
-      "media": "plan-s"
+      "id": "plan-s"
     },
     {
-      "media": "plan-a"
+      "id": "plan-a"
     },
     {
-      "media": "plan-b"
+      "id": "plan-b"
     },
     {
-      "media": "plan-c"
+      "id": "plan-c"
     },
     {
-      "media": "plan-d"
+      "id": "plan-d"
     },
     {
-      "media": "plan-ph501-lower"
+      "id": "plan-ph501-lower"
     },
     {
-      "media": "plan-ph501-upper"
+      "id": "plan-ph501-upper"
     },
     {
-      "media": "plan-ph502-lower"
+      "id": "plan-ph502-lower"
     },
     {
-      "media": "plan-ph502-upper"
+      "id": "plan-ph502-upper"
     }
   ],
   "property_documents": [
     {
-      "media": "brochure"
+      "id": "brochure"
     }
   ],
   "units": [
@@ -1064,8 +1064,8 @@
       "floor_plans": [
         {
           "id": "plan-s",
-          "image": {
-            "media": "plan-s"
+          "media": {
+            "id": "plan-s"
           }
         }
       ]
@@ -1081,8 +1081,8 @@
       "floor_plans": [
         {
           "id": "plan-a",
-          "image": {
-            "media": "plan-a"
+          "media": {
+            "id": "plan-a"
           }
         }
       ]
@@ -1098,8 +1098,8 @@
       "floor_plans": [
         {
           "id": "plan-c",
-          "image": {
-            "media": "plan-c"
+          "media": {
+            "id": "plan-c"
           }
         }
       ]
@@ -1115,8 +1115,8 @@
       "floor_plans": [
         {
           "id": "plan-s",
-          "image": {
-            "media": "plan-s"
+          "media": {
+            "id": "plan-s"
           }
         }
       ]
@@ -1132,20 +1132,20 @@
       "floor_plans": [
         {
           "id": "plan-a",
-          "image": {
-            "media": "plan-a"
+          "media": {
+            "id": "plan-a"
           }
         }
       ],
       "photos": [
         {
-          "media": "r302-kitchen"
+          "id": "r302-kitchen"
         },
         {
-          "media": "r302-kitchen-window"
+          "id": "r302-kitchen-window"
         },
         {
-          "media": "r302-backsplash"
+          "id": "r302-backsplash"
         }
       ]
     },
@@ -1160,8 +1160,8 @@
       "floor_plans": [
         {
           "id": "plan-d",
-          "image": {
-            "media": "plan-d"
+          "media": {
+            "id": "plan-d"
           }
         }
       ]
@@ -1177,8 +1177,8 @@
       "floor_plans": [
         {
           "id": "plan-b",
-          "image": {
-            "media": "plan-b"
+          "media": {
+            "id": "plan-b"
           }
         }
       ]
@@ -1194,8 +1194,8 @@
       "floor_plans": [
         {
           "id": "plan-b",
-          "image": {
-            "media": "plan-b"
+          "media": {
+            "id": "plan-b"
           }
         }
       ]
@@ -1211,8 +1211,8 @@
       "floor_plans": [
         {
           "id": "plan-a",
-          "image": {
-            "media": "plan-a"
+          "media": {
+            "id": "plan-a"
           }
         }
       ]
@@ -1231,49 +1231,49 @@
       "floor_plans": [
         {
           "id": "plan-ph501-lower",
-          "image": {
-            "media": "plan-ph501-lower"
-          },
-          "floor": "Lower Level"
+          "floor": "Lower Level",
+          "media": {
+            "id": "plan-ph501-lower"
+          }
         },
         {
           "id": "plan-ph501-upper",
-          "image": {
-            "media": "plan-ph501-upper"
-          },
-          "floor": "Upper Level"
+          "floor": "Upper Level",
+          "media": {
+            "id": "plan-ph501-upper"
+          }
         }
       ],
       "photos": [
         {
-          "media": "ph501-living"
+          "id": "ph501-living"
         },
         {
-          "media": "ph501-fireplace"
+          "id": "ph501-fireplace"
         },
         {
-          "media": "ph501-dining"
+          "id": "ph501-dining"
         },
         {
-          "media": "ph501-kitchen"
+          "id": "ph501-kitchen"
         },
         {
-          "media": "ph501-stair"
+          "id": "ph501-stair"
         },
         {
-          "media": "ph501-primary-bedroom"
+          "id": "ph501-primary-bedroom"
         },
         {
-          "media": "ph501-primary-bath"
+          "id": "ph501-primary-bath"
         },
         {
-          "media": "ph501-bedroom-2"
+          "id": "ph501-bedroom-2"
         },
         {
-          "media": "ph501-bedroom-3"
+          "id": "ph501-bedroom-3"
         },
         {
-          "media": "ph501-bath"
+          "id": "ph501-bath"
         }
       ]
     },
@@ -1291,36 +1291,36 @@
       "floor_plans": [
         {
           "id": "plan-ph502-lower",
-          "image": {
-            "media": "plan-ph502-lower"
-          },
-          "floor": "Lower Level"
+          "floor": "Lower Level",
+          "media": {
+            "id": "plan-ph502-lower"
+          }
         },
         {
           "id": "plan-ph502-upper",
-          "image": {
-            "media": "plan-ph502-upper"
-          },
-          "floor": "Upper Level"
+          "floor": "Upper Level",
+          "media": {
+            "id": "plan-ph502-upper"
+          }
         }
       ]
     }
   ],
   "contacts": [
     {
-      "row_id": "maren-solberg"
+      "id": "maren-solberg"
     },
     {
-      "row_id": "julian-arce"
+      "id": "julian-arce"
     },
     {
-      "row_id": "owen-takeda"
+      "id": "owen-takeda"
     },
     {
-      "row_id": "leyla-haddad"
+      "id": "leyla-haddad"
     },
     {
-      "row_id": "desmond-carrow"
+      "id": "desmond-carrow"
     }
   ],
   "comparables": [

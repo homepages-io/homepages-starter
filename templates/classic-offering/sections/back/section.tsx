@@ -1,4 +1,4 @@
-import { bindItems, compute, type CropConfig, email, facts, fill, image, list, object, phone, row, Section, section, Slot, text, url } from "@homepages/concrete";
+import { bindItems, compute, type CropConfig, email, facts, fill, image, list, object, phone, Section, section, Slot, text, url } from "@homepages/concrete";
 
 import { EqualHousing } from "../../components/EqualHousing";
 import { Icon } from "../../components/Icon";
@@ -20,7 +20,8 @@ import { Suite6 } from "../suite-6/section";
 
 const PHOTO_CROP = { mode: "free" } as const satisfies CropConfig;
 
-const lead = row({ label: "Contact", from: facts.contacts, hidden: true });
+// The first contact, whose brokerage the mark and the legal line name: a rule, not a slot.
+const lead = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 /** "thecorbel.homepages.io" from the site address, for the legal line. */
 const host = (site: string | null): string | null => {
@@ -49,14 +50,13 @@ export const Back = section(
     label: "Back cover",
     required: true,
     slots: {
-      lead,
       logo: image({ label: "Brokerage logo", source: lead.logo_light, crop: { mode: "free" } }),
       name: text.short({ label: "Property name", hidden: true, source: Cover.slots.cover.fields.name }),
       locality: text.short({ label: "City, state and ZIP", hidden: true, source: compute({ reads: [facts.address] }, (address) => localityLine(address)) }),
       closing: text.medium({
         label: "Closing line",
         cap: 110,
-        source: compute({ reads: [Cover.slots.cover.fields.name] }, (name) => `To tour ${name ?? "the property"} or ask about terms, contact the team.`),
+        source: compute({ reads: [Cover.slots.cover.fields.name] }, (name) => `To tour ${name || "the property"} or ask about terms, contact the team.`),
       }),
       tours: url({ label: "Tours link", source: compute({ reads: [facts.site_url] }, (site) => anchor(site, "tours")) }),
       tour_label: text.short({
@@ -69,7 +69,7 @@ export const Back = section(
       }),
       plans: url({ label: "Floor plans link", source: compute({ reads: [facts.site_url] }, (site) => anchor(site, "plans")) }),
       tour: url({ label: "Showing link", source: compute({ reads: [facts.site_url] }, (site) => anchor(site, "showing")) }),
-      host: text.short({ label: "Web address", hidden: true, source: compute({ reads: [facts.site_url] }, (site) => (site ?? "").replace(/^https?:\/\//, "").replace(/\/$/, "")) }),
+      host: text.short({ label: "Web address", hidden: true, source: compute({ reads: [facts.site_url] }, (site) => (site || "").replace(/^https?:\/\//, "").replace(/\/$/, "")) }),
       listing: url({ label: "Listing link", source: facts.site_url }),
       photo: image({
         label: "Photo",
@@ -81,13 +81,11 @@ export const Back = section(
         label: "Team",
         max: 3,
         source: facts.contacts,
-        item: (el) => {
-          const contact = row({ label: "Contact", from: facts.contacts, source: el });
+        item: (contact) => {
           const name = text.short({ label: "Name", source: contact.name });
           return object({
             label: name,
             fields: {
-              contact,
               headshot: image({ label: "Portrait", source: contact.headshot }),
               name,
               title: text.short({ label: "Role", source: contact.title }),

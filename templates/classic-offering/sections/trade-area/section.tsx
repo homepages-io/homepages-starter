@@ -27,7 +27,7 @@ export const TradeArea = section(
       // A property with no point has no rings to count: the page drops out. `visible`
       // leads, so a failed compute leaves it shown.
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [lat, lng] }, (la, ln) => (typeof la === "number" && typeof ln === "number" ? "visible" : "hidden")),
       }),
     },

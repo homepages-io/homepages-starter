@@ -61,7 +61,7 @@ type NeighborhoodBindings = SlotBindingMap<typeof Neighborhood.schema>;
 type MappedPlace = PoiValue & { id: string; lat: number; lng: number };
 
 function mappedPlaces(rows: readonly { value: PoiValue }[]): MappedPlace[] {
-  return rows.map((row) => row.value).filter((place): place is MappedPlace => place.id !== null && place.lat !== null && place.lng !== null);
+  return rows.map((row) => row.value).filter((place): place is MappedPlace => place.id !== "" && place.lat !== null && place.lng !== null);
 }
 
 // A public `pk.` token: Mapbox GL reads it in the browser.
@@ -333,7 +333,7 @@ export default function NeighborhoodMap({
       const button = document.createElement("button");
       button.type = "button";
       button.className = `flex size-full items-center justify-center rounded-full shadow-map-pin-mobile outline-none transition-colors focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-ink bp1440:shadow-map-pin ${active ? "bg-blue hover:bg-blue" : "bg-background hover:bg-divider"}`;
-      button.setAttribute("aria-label", `Show ${place.name ?? "place"}`);
+      button.setAttribute("aria-label", `Show ${place.name || "place"}`);
       button.setAttribute("aria-pressed", String(active));
       const image = document.createElement("img");
       image.src = CATEGORY_ICONS[category];
@@ -424,7 +424,7 @@ function createActivePoiCard(place: PoiValue, sectionId: string, reduceMotion: b
   name.textContent = place.name;
   const closeButton = document.createElement("button");
   closeButton.type = "button";
-  closeButton.setAttribute("aria-label", `Close ${place.name ?? "place"}`);
+  closeButton.setAttribute("aria-label", `Close ${place.name || "place"}`);
   closeButton.className =
     "-mr-1 -mt-0.5 flex size-6 shrink-0 items-center justify-center text-ink outline-none transition-colors hover:bg-divider focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-ink";
   closeButton.innerHTML =

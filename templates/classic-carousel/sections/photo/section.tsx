@@ -2,7 +2,7 @@
 // clean is a taste call on the photo at hand, so the fill seeds it and the user can
 // overturn it; the caption's fields gate on the captioned case. Each caption line's cap is
 // the most its one line holds.
-import { compute, facts, fill, image, object, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, object, Section, section, select, Slot, text } from "@homepages/concrete";
 // Per-icon module, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import ImageIcon from "lucide-react/dist/esm/icons/image.mjs";
 
@@ -19,14 +19,9 @@ import { bandCity, bandName } from "@/lib/wordmark";
 const HERO_INTERIOR =
   "single strongest interior photo — a hero room with depth and natural light, not a detail shot";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 const photo = image({
   label: "Photo",
@@ -42,11 +37,11 @@ export const Photo = section(
     required: true,
     display: {
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [photo] }, (picked) => (picked ? "visible" : "hidden")),
       }),
       variant: select({
-        from: ["captioned", "clean"],
+        values: ["captioned", "clean"],
         source: fill.pick({
           // A fill sees exactly its own reads, so the pool it judges is named here.
           reads: [...PROPERTY, facts.property_media],
@@ -55,7 +50,6 @@ export const Photo = section(
       }),
     },
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       photo,

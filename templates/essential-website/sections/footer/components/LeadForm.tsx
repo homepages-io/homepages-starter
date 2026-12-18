@@ -86,7 +86,7 @@ export function LeadForm({ unitOptions, phase, reduceMotion, sectionId }: {
   const asksUnit = units.length > 1;
   const chosenUnit = listbox.selectedIndex === null
     ? ""
-    : unitLabel(units[listbox.selectedIndex]?.name.value ?? "", listbox.selectedIndex);
+    : unitLabel(units[listbox.selectedIndex]?.name.value || "", listbox.selectedIndex);
   const selectedUnit = asksUnit ? chosenUnit : soleUnitLabel(units.map((item) => unitLabel(item.name.value, item.index)));
 
   function toggleRole(role: AdvisorRole): void {

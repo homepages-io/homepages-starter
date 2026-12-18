@@ -1,4 +1,4 @@
-import { bindItems, compute, facts, fill, list, number, object, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { bindItems, compute, facts, fill, list, number, object, Section, section, select, Slot, text } from "@homepages/concrete";
 
 import { ArrowIcon } from "@/components/icons";
 import { MediaPlaceholder } from "@/components/MediaPlaceholder";
@@ -23,7 +23,7 @@ import { bannerText, FEATURE_ROWS, formatBeds, type TableLayout, TABLE_ROWS, tab
 
 const FEATURES_BRIEF = `Choose six to eight finishes and features best supported by the facts, those the facts clearly show first, and for each the icon a reader would read as that feature; where none suits it exactly, the one closest in subject. A feature is something a buyer would seek out on a spec sheet: never a room every home has, never beds, baths, square footage or price, and never the location: the places nearby belong to the neighborhood panel. Every row a different subject. Each icon, with the features it suits: ${ICON_GUIDE}.`;
 
-const icon = select({ label: "Icon", from: ICON_OPTIONS });
+const icon = select({ label: "Icon", values: ICON_OPTIONS });
 // A feature's column is 208 wide: the title keeps one line, its description two.
 const featureTitle = text.short({
   label: "Feature",
@@ -39,13 +39,11 @@ const units = list({
   source: facts.units,
   label: "Residences",
   when: ["few", "many"],
-  item: (el) => {
-    const unit = row({ label: "Unit", from: facts.units, source: el });
+  item: (unit) => {
     const name = text.short({ label: "Residence", source: unit.label });
     return object({
       label: name,
       fields: {
-        unit,
         name,
         beds: number({ label: "Beds", maxDigits: 4, source: unit.beds }),
         baths: number({ label: "Baths", decimals: true, maxDigits: 4, source: unit.baths }),
@@ -64,7 +62,7 @@ export const Middle = section(
       // The banner's table past seven units, the table alone from two; the user may switch
       // any way. `single` leads, so a failed compute lands on the case every property can draw.
       variant: select({
-        from: ["single", "few", "many"],
+        values: ["single", "few", "many"],
         source: compute({ reads: [units] }, (rows) => tableCase(rows?.length ?? 0)),
       }),
     },

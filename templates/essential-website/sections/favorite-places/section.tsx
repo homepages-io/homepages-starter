@@ -1,14 +1,14 @@
 import "./styles.css";
 
-import { compute, facts, fill, image, object, row, Section, section, select, text } from "@homepages/concrete";
+import { compute, facts, fill, image, object, Section, section, select, text } from "@homepages/concrete";
 
-import { Header } from "@/sections/header/section";
 import FavoritePlacesMotion from "./FavoritePlacesMotion.island";
 import { LISTING_ICON_OPTIONS, type ListingIcon } from "./lib/icon-options";
 import { localReadTitle } from "./lib/local-read-title";
 
-// The header's agent, mirrored: the page shows one primary contact.
-const agent = row({ label: "Agent", from: facts.contacts, source: Header.slots.agent, hidden: true });
+// The primary contact: the first of `facts.contacts`, so the page follows the user's
+// order in Details. The header and each section showing the agent state this same rule.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // Every text's cap is the most the section holds before something breaks, all at their caps
 // at once: the cards are a fixed height at 768, where a summary past 1.12 times the 220 it
@@ -24,7 +24,7 @@ const localCard = (category: string, icon: ListingIcon, summary: ReturnType<type
     label: title,
     fields: {
       title,
-      icon: select({ label: "Icon", from: LISTING_ICON_OPTIONS, source: compute(() => icon) }),
+      icon: select({ label: "Icon", values: LISTING_ICON_OPTIONS, source: compute(() => icon) }),
       summary: text.long({ label: "Summary", cap: 246, source: summary }),
     },
   });
@@ -37,7 +37,6 @@ export const FavoritePlaces = section(
     key: "favorite-places",
     label: "Favorite Places",
     slots: {
-      agent,
       section_title: text.medium({
         label: "Section title",
         cap: 100,

@@ -1,4 +1,4 @@
-import { bindItems, compute, type CropConfig, facts, fill, image, list, object, row, Section, section, Slot, text } from "@homepages/concrete";
+import { bindItems, compute, type CropConfig, facts, fill, image, list, object, Section, section, Slot, text } from "@homepages/concrete";
 
 import DropEmptyPages from "../../components/DropEmptyPages.island";
 import { MediaPlaceholder } from "../../components/MediaPlaceholder";
@@ -17,7 +17,8 @@ import { localityLine } from "./lib/locality";
 
 const PHOTO_CROP = { mode: "locked", aspect: 644 / 816, aspectLabel: "Cover" } as const satisfies CropConfig;
 
-const contact = row({ label: "Contact", from: facts.contacts, hidden: true });
+// The first contact, whose brokerage mark the panel prints: a rule, not a slot.
+const contact = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 export const Cover = section(
   {
@@ -25,7 +26,6 @@ export const Cover = section(
     label: "Cover",
     required: true,
     slots: {
-      contact,
       logo: image({ label: "Brokerage logo", source: contact.logo_light, crop: { mode: "free" } }),
       photo: image({
         label: "Cover photo",

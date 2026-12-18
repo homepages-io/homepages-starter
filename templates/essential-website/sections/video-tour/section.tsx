@@ -62,7 +62,7 @@ export const VideoTour = section(
     label: "Video Tour",
     display: {
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [videos] }, (rows) => ((rows ?? []).length > 0 ? "visible" : "hidden")),
       }),
     },

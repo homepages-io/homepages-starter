@@ -3,21 +3,16 @@
 // split point is content, not presentation; they edit as one `object`. Both halves' caps
 // are the most the slide holds above its footer, both at their caps at once; their own
 // lengths are their briefs'.
-import { compute, facts, fill, object, row, Section, section, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, object, Section, section, Slot, text } from "@homepages/concrete";
 
 import { SlideFooter } from "@/components/SlideFooter";
 import { SlideHeader } from "@/components/SlideHeader";
 import { PROPERTY } from "@/fill-reads";
 import { bandCity, bandName } from "@/lib/wordmark";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 export const Vision = section(
   {
@@ -25,7 +20,6 @@ export const Vision = section(
     label: "The Vision",
     required: true,
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       statement_block: object({

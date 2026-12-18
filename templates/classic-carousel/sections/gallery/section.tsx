@@ -1,7 +1,7 @@
 // The three-photo grid: one wide shot over a two-up pair. Three slots, not a list, since
 // each has its own fixed box and its own pick brief. An empty slot among the three hides
 // the slide: a grid with holes is worse than no grid.
-import { compute, facts, fill, image, row, Section, section, select, Slot, text } from "@homepages/concrete";
+import { compute, facts, fill, image, Section, section, select, Slot, text } from "@homepages/concrete";
 // Per-icon modules, not the `lucide-react` barrel: see ../../lucide-icons.d.ts.
 import Images from "lucide-react/dist/esm/icons/images.mjs";
 
@@ -10,14 +10,9 @@ import { SlideFooter } from "@/components/SlideFooter";
 import { SlideHeader } from "@/components/SlideHeader";
 import { bandCity, bandName } from "@/lib/wordmark";
 
-// The primary contact, the first row in the user's order in Details. Hidden: a top-level
-// row draws no marker to choose another with.
-const agent = row({
-  label: "Agent",
-  hidden: true,
-  from: facts.contacts,
-  source: compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null),
-});
+// The primary contact, the first in the user's order in Details: a rule, not a slot, so
+// nobody chooses another here.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 const photo_main = image({
   label: "Wide photo",
@@ -47,12 +42,11 @@ export const Gallery = section(
     required: true,
     display: {
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [photo_main, photo_left, photo_right] }, (main, left, right) => (main && left && right ? "visible" : "hidden")),
       }),
     },
     slots: {
-      agent,
       name: text.short({ label: "Property name", required: true, cap: 35, source: compute({ reads: [facts.address], requires: [facts.address.street] }, bandName) }),
       city: text.short({ label: "City", required: true, cap: 22, source: compute({ reads: [facts.address.city], requires: [facts.address.city] }, bandCity) }),
       photo_main,

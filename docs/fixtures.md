@@ -93,15 +93,16 @@ section.
 Every value is in its one form, the form a section receives. A photo, a video, a tour, a
 document and a place are each their parts. A file is named by its `url`, its address
 under its property's folder (`media/exterior-front.jpg`). A link is named by the link
-itself. In the property document, an upload is its value with its `id` and `kind`
-beside it. A pick (`property_media`, `hero`, a unit's plan) is the upload's id. A
-contact's headshot is its value.
+itself. In the property document, an upload is its value with its `id` and the media
+type it holds as `option` beside it. A pick (`property_media`, `hero`, a unit's plan) is
+the upload's id. A contact's headshot is its value, its type stated as `kind`: it holds
+one media type, never a choice.
 
 ```json
 {
   "uploads": [
-    { "id": "exterior-front", "kind": "image", "url": "media/exterior-front.jpg", "account": "The building at dusk" },
-    { "id": "walkthrough", "kind": "video", "url": "media/walkthrough.mp4", "poster": { "url": "media/walkthrough-poster.jpg" } }
+    { "id": "exterior-front", "option": "image", "url": "media/exterior-front.jpg", "account": "The building at dusk" },
+    { "id": "walkthrough", "option": "video", "url": "media/walkthrough.mp4", "poster": { "url": "media/walkthrough-poster.jpg" } }
   ],
   "property_media": ["exterior-front", "walkthrough"],
   "hero": "exterior-front"

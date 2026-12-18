@@ -92,7 +92,7 @@ export const Left = section(
       // Starts from how many grid boxes the picks filled; the user may switch to any layout.
       // `one` leads, so a failed compute lands on the case every property can draw.
       variant: select({
-        from: ["one", "three", "five"],
+        values: ["one", "three", "five"],
         source: compute({ reads: [wide, photoA, photoB, photoC, photoD] }, (...grid) => photoLayout(grid)),
       }),
     },

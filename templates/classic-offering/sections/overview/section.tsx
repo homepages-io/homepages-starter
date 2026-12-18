@@ -55,7 +55,7 @@ export const Overview = section(
             fields: {
               lead,
               detail: text.short({ label: "Detail", cap: 64, source: fill.write({ reads: [...PROPERTY, el], brief: `The detail under this highlight, on one line. ${NO_PRICE}` }) }),
-              icon: select({ label: "Icon", from: ICON_OPTIONS, source: fill.pick({ reads: [el], brief: "The icon that fits this highlight." }) }),
+              icon: select({ label: "Icon", values: ICON_OPTIONS, source: fill.pick({ reads: [el], brief: "The icon that fits this highlight." }) }),
             },
           });
         },

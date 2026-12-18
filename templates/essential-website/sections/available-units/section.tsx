@@ -1,36 +1,22 @@
 import "./styles.css";
 
-import {
-  compute,
-  email,
-  facts,
-  fill,
-  image,
-  list,
-  number,
-  object,
-  row,
-  Section,
-  section,
-  text,
-} from "@homepages/concrete";
+import { compute, email, facts, fill, floorPlan, image, list, number, object, Section, section, text } from "@homepages/concrete";
 import { PROPERTY } from "@/fill-reads";
 
-import { Header } from "@/sections/header/section";
 import UnitBrowser from "./UnitBrowser.island";
 
-// The header's agent, mirrored: the page shows one primary contact.
-const agent = row({ label: "Agent", from: facts.contacts, source: Header.slots.agent, hidden: true });
+// The primary contact: the first of `facts.contacts`, so the page follows the user's
+// order in Details. The header and each section showing the agent state this same rule.
+const agent = compute({ reads: [facts.contacts] }, (contacts) => contacts[0] ?? null);
 
 // Hoisted, so the section title can count it.
 const units = list({
   source: facts.units,
   label: "Available units",
   required: true,
-  item: (el) => {
-    // The property unit this card stands for: its stats are that unit's facts. The name
-    // below is the card's own text, so the two fields carry different labels.
-    const unit = row({ label: "Linked unit", from: facts.units, source: el });
+  // The property unit this card stands for: its stats are that unit's facts. The name
+  // below is the card's own text.
+  item: (unit) => {
     const RESIDENCE = [
       ...PROPERTY,
       unit.label,
@@ -48,7 +34,6 @@ const units = list({
     return object({
       label: unit_label,
       fields: {
-        unit,
         unit_label,
         beds: number({
           label: "Bedrooms",
@@ -75,16 +60,7 @@ const units = list({
         floor_plans: list({
           label: "Floor plans",
           source: unit.floor_plans,
-          item: (entry) => {
-            const plan = row({ label: "Plan", from: unit.floor_plans, source: entry, hidden: true });
-            return object({
-              fields: {
-                plan,
-                image: image({ label: "Floor plan", source: plan.image }),
-                floor: text.short({ label: "Floor", source: plan.floor }),
-              },
-            });
-          },
+          item: floorPlan(),
         }),
         // The two decisions below describe one residence, so each reads RESIDENCE.
         // Clamped to three lines behind a Read more (components/UnitDescription.tsx), about
@@ -122,7 +98,6 @@ export const AvailableUnits = section(
     key: "available-units",
     label: "Available units",
     slots: {
-      agent,
       // A one-unit property has no "available residences": its one card is its floor
       // plans. It counts this section's rows, so a residence removed here rewords it.
       section_title: text.medium({

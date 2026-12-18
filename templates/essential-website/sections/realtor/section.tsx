@@ -1,6 +1,6 @@
 import "./styles.css";
 
-import { compute, facts, fill, image, list, object, row, Section, section, select, text, url } from "@homepages/concrete";
+import { compute, facts, fill, image, list, object, Section, section, select, text, url } from "@homepages/concrete";
 import { PROPERTY } from "@/fill-reads";
 
 import { FavoritePlaces } from "@/sections/favorite-places/section";
@@ -10,8 +10,7 @@ const team_members = list({
   source: facts.contacts,
   label: "Team members",
   required: true,
-  item: (el) => {
-    const contact = row({ label: "Contact", from: facts.contacts, source: el });
+  item: (contact) => {
     const name = text.short({
       label: "Name",
       cap: 80,
@@ -21,7 +20,6 @@ const team_members = list({
     return object({
       label: name,
       fields: {
-        contact,
         headshot: image({
           label: "Headshot",
           // Free: the frame follows the member count (portrait in the carousel, square solo,
@@ -46,7 +44,7 @@ const team_members = list({
           label: "Quote",
           cap: 170,
           source: fill.write({
-            // A bound row's fill sees only its reads, so the member's own facts are
+            // A list item's fill sees only its reads, so the member's own facts are
             // listed. The favorite-places line is read so this one takes another
             // subject; that section imports nothing of this one, so it is acyclic.
             reads: [contact.name, contact.title, contact.bio, ...PROPERTY, FavoritePlaces.slots.agent_recommendation.fields.agent_quote],
@@ -94,7 +92,7 @@ export const Realtor = section(
     label: "Realtor",
     display: {
       visibility: select({
-        from: ["visible", "hidden"],
+        values: ["visible", "hidden"],
         source: compute({ reads: [team_members] }, (rows) => ((rows ?? []).length > 0 ? "visible" : "hidden")),
       }),
     },

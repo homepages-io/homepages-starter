@@ -12,13 +12,13 @@
     "test": "node --import tsx --test \"lib/**/*.test.ts\" \"sections/**/*.test.ts\" \"sections/**/*.test.tsx\""
   },
   "dependencies": {
-    "@homepages/concrete": "^17.0.0",
+    "@homepages/concrete": "^18.0.0",
     "mapbox-gl": "^3.35.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@homepages/cli": "^17.0.0",
+    "@homepages/cli": "^18.0.0",
     "@types/node": "^22.20.2",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
